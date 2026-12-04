@@ -1,5 +1,5 @@
 // Video "Gọi điện tư vấn khách đầu tư căn hộ biển" — dựng theo phong cách kênh mẫu @thaytranduc
-// + bộ chữ PC01–PC40. Nguồn: public/nguon/goi-dien-tu-van/ (lam-viec.mp4 = bản 1080×1920 30fps không tiếng,
+// + bộ chữ PC01–PC40. Nguồn: public/nguon/goi-dien-tu-van/ (lam-viec-dep.mp4 = bản 1080×1920 30fps không tiếng đã làm sáng người + tối nền bằng scripts/mau/lam-dep-nhan-vat.py,
 // giong.wav = giọng đã lọc + chuẩn −16 LUFS, nhac-nen.wav = nhạc tự tổng hợp scripts/nhac/tao-nhac-nen.py).
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
@@ -157,10 +157,10 @@ export const GoiDienTuVan: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <NenPunch hieuUng={HIEU_UNG}>
         <Sequence durationInFrames={HOOK_DAI} name="Teaser (câu đắt nhất)">
-          <Video src={staticFile(NGUON + "lam-viec.mp4")} trimBefore={Math.round(HOOK_TU * FPS)} muted />
+          <Video src={staticFile(NGUON + "lam-viec-dep.mp4")} trimBefore={Math.round(HOOK_TU * FPS)} muted />
         </Sequence>
         <Sequence from={HOOK_DAI} durationInFrames={THAN_DAI} name="Thân bài">
-          <Video src={staticFile(NGUON + "lam-viec.mp4")} muted />
+          <Video src={staticFile(NGUON + "lam-viec-dep.mp4")} muted />
         </Sequence>
       </NenPunch>
       {BROLL.map((c, i) => (
