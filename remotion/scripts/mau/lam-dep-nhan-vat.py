@@ -22,14 +22,6 @@ def xu_ly(bgr, mask_cu):
     rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)
     m = seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB, data=rgb)).confidence_masks[0].numpy_view()
     m = cv2.resize(m.squeeze(), (w, h))
-    # chỉ giữ người chính: vùng liền khối chứa điểm giữa khung (bỏ người đi ngang phía sau)
-    n, nhan = cv2.connectedComponents((m > 0.5).astype(np.uint8))
-    if n > 1:
-        c = nhan[int(h * 0.45), w // 2]
-        if c == 0:
-            c = 1 + int(np.argmax(np.bincount(nhan.ravel())[1:]))
-        giu = cv2.dilate((nhan == c).astype(np.uint8), np.ones((25, 25), np.uint8)).astype(np.float32)
-        m = m * cv2.GaussianBlur(giu, (0, 0), 8)
     m = cv2.GaussianBlur(m, (0, 0), 6)
     if mask_cu is not None:
         m = 0.6 * m + 0.4 * mask_cu  # mượt theo thời gian, tránh viền nháy
