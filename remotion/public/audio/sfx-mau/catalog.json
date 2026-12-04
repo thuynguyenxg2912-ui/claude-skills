@@ -1,0 +1,375 @@
+{
+ "nguon": "Video mẫu người dùng gửi 2026-12-04 (Anh_S_c_nh_video_no_watermark.mp4) — giấy phép gốc chưa rõ, chỉ dùng cho kênh của người dùng",
+ "sounds": [
+  {
+   "id": "mau-notification",
+   "ten": "Notification",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/notification.wav",
+   "durationMs": 479,
+   "dinhMs": 28,
+   "lufsTucThoiMax": -12.0,
+   "gainDb": 0.0
+  },
+  {
+   "id": "mau-mouse-click",
+   "ten": "Mouse Click",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/mouse-click.wav",
+   "durationMs": 477,
+   "dinhMs": 134,
+   "lufsTucThoiMax": -22.5,
+   "gainDb": 10.5
+  },
+  {
+   "id": "mau-keyboard-typing",
+   "ten": "Keyboard Typing",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/keyboard-typing.wav",
+   "durationMs": 528,
+   "dinhMs": 288,
+   "lufsTucThoiMax": -24.3,
+   "gainDb": 12
+  },
+  {
+   "id": "mau-toggle",
+   "ten": "Toggle",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/toggle.wav",
+   "durationMs": 80,
+   "dinhMs": 10,
+   "lufsTucThoiMax": -23.7,
+   "gainDb": 11.7
+  },
+  {
+   "id": "mau-glitch",
+   "ten": "Glitch",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/glitch.wav",
+   "durationMs": 748,
+   "dinhMs": 504,
+   "lufsTucThoiMax": -10.9,
+   "gainDb": -1.1
+  },
+  {
+   "id": "mau-digital-loading",
+   "ten": "Digital Loading",
+   "nhom": "cong-nghe",
+   "file": "audio/sfx-mau/digital-loading.wav",
+   "durationMs": 2575,
+   "dinhMs": 1771,
+   "lufsTucThoiMax": -11.2,
+   "gainDb": -0.8
+  },
+  {
+   "id": "mau-woosh-1",
+   "ten": "Woosh #1",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/woosh-1.wav",
+   "durationMs": 300,
+   "dinhMs": 65,
+   "lufsTucThoiMax": -14.7,
+   "gainDb": 2.7
+  },
+  {
+   "id": "mau-woosh-2",
+   "ten": "Woosh #2",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/woosh-2.wav",
+   "durationMs": 587,
+   "dinhMs": 232,
+   "lufsTucThoiMax": -15.2,
+   "gainDb": 3.2
+  },
+  {
+   "id": "mau-deep-woosh",
+   "ten": "Deep Woosh",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/deep-woosh.wav",
+   "durationMs": 1119,
+   "dinhMs": 264,
+   "lufsTucThoiMax": -11.1,
+   "gainDb": -0.9
+  },
+  {
+   "id": "mau-camera-shutter",
+   "ten": "Camera Shutter",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/camera-shutter.wav",
+   "durationMs": 932,
+   "dinhMs": 69,
+   "lufsTucThoiMax": -15.6,
+   "gainDb": 3.6
+  },
+  {
+   "id": "mau-film-burn",
+   "ten": "Film Burn",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/film-burn.wav",
+   "durationMs": 740,
+   "dinhMs": 48,
+   "lufsTucThoiMax": -21.7,
+   "gainDb": 9.7
+  },
+  {
+   "id": "mau-reverse-playback",
+   "ten": "Reverse Playback",
+   "nhom": "chuyen-canh",
+   "file": "audio/sfx-mau/reverse-playback.wav",
+   "durationMs": 1522,
+   "dinhMs": 503,
+   "lufsTucThoiMax": -12.0,
+   "gainDb": 0.0
+  },
+  {
+   "id": "mau-metallic-rise",
+   "ten": "Metallic Rise",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/metallic-rise.wav",
+   "durationMs": 1515,
+   "dinhMs": 1308,
+   "lufsTucThoiMax": -12.2,
+   "gainDb": 0.2
+  },
+  {
+   "id": "mau-boom",
+   "ten": "Boom",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/boom.wav",
+   "durationMs": 1539,
+   "dinhMs": 14,
+   "lufsTucThoiMax": -10.2,
+   "gainDb": -1.8
+  },
+  {
+   "id": "mau-hit",
+   "ten": "Hit",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/hit.wav",
+   "durationMs": 1483,
+   "dinhMs": 155,
+   "lufsTucThoiMax": -13.3,
+   "gainDb": 1.3
+  },
+  {
+   "id": "mau-remembering-woosh",
+   "ten": "Remembering Woosh",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/remembering-woosh.wav",
+   "durationMs": 1700,
+   "dinhMs": 272,
+   "lufsTucThoiMax": -13.6,
+   "gainDb": 1.6
+  },
+  {
+   "id": "mau-downer",
+   "ten": "Downer",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/downer.wav",
+   "durationMs": 1346,
+   "dinhMs": 991,
+   "lufsTucThoiMax": -3.6,
+   "gainDb": -8.4
+  },
+  {
+   "id": "mau-heartbeat",
+   "ten": "Heartbeat",
+   "nhom": "dien-anh",
+   "file": "audio/sfx-mau/heartbeat.wav",
+   "durationMs": 2274,
+   "dinhMs": 164,
+   "lufsTucThoiMax": -16.1,
+   "gainDb": 4.1
+  },
+  {
+   "id": "mau-brushing",
+   "ten": "Brushing",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/brushing.wav",
+   "durationMs": 1289,
+   "dinhMs": 250,
+   "lufsTucThoiMax": -12.3,
+   "gainDb": 0.3
+  },
+  {
+   "id": "mau-deck-brushing",
+   "ten": "Deck Brushing",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/deck-brushing.wav",
+   "durationMs": 819,
+   "dinhMs": 542,
+   "lufsTucThoiMax": -21.6,
+   "gainDb": 9.6
+  },
+  {
+   "id": "mau-sponge",
+   "ten": "Sponge",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/sponge.wav",
+   "durationMs": 1284,
+   "dinhMs": 758,
+   "lufsTucThoiMax": -11.8,
+   "gainDb": -0.2
+  },
+  {
+   "id": "mau-boiling-juicy-dishes",
+   "ten": "Boiling Juicy Dishes",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/boiling-juicy-dishes.wav",
+   "durationMs": 1181,
+   "dinhMs": 404,
+   "lufsTucThoiMax": -20.0,
+   "gainDb": 8.0
+  },
+  {
+   "id": "mau-stir-ice-glass",
+   "ten": "Stir Ice in the Glass",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/stir-ice-glass.wav",
+   "durationMs": 1045,
+   "dinhMs": 155,
+   "lufsTucThoiMax": -16.3,
+   "gainDb": 4.3
+  },
+  {
+   "id": "mau-stir-coffee-tea",
+   "ten": "Stir Coffee and Tea",
+   "nhom": "hanh-dong",
+   "file": "audio/sfx-mau/stir-coffee-tea.wav",
+   "durationMs": 3096,
+   "dinhMs": 1572,
+   "lufsTucThoiMax": -15.9,
+   "gainDb": 3.9
+  },
+  {
+   "id": "mau-pop",
+   "ten": "Pop",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/pop.wav",
+   "durationMs": 79,
+   "dinhMs": 15,
+   "lufsTucThoiMax": -17.3,
+   "gainDb": 5.3
+  },
+  {
+   "id": "mau-running",
+   "ten": "Running",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/running.wav",
+   "durationMs": 1411,
+   "dinhMs": 1239,
+   "lufsTucThoiMax": -15.9,
+   "gainDb": 3.9
+  },
+  {
+   "id": "mau-punch",
+   "ten": "Punch",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/punch.wav",
+   "durationMs": 440,
+   "dinhMs": 125,
+   "lufsTucThoiMax": -9.8,
+   "gainDb": -2.2
+  },
+  {
+   "id": "mau-womp-womp",
+   "ten": "Womp Womp",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/womp-womp.wav",
+   "durationMs": 3284,
+   "dinhMs": 366,
+   "lufsTucThoiMax": -8.7,
+   "gainDb": -3.3
+  },
+  {
+   "id": "mau-blinking",
+   "ten": "Blinking",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/blinking.wav",
+   "durationMs": 1247,
+   "dinhMs": 9,
+   "lufsTucThoiMax": -21.1,
+   "gainDb": 9.1
+  },
+  {
+   "id": "mau-slide-whistle",
+   "ten": "Slide Whistle",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/slide-whistle.wav",
+   "durationMs": 894,
+   "dinhMs": 148,
+   "lufsTucThoiMax": -5.0,
+   "gainDb": -7.0
+  },
+  {
+   "id": "mau-boing",
+   "ten": "Boing",
+   "nhom": "hoat-hinh",
+   "file": "audio/sfx-mau/boing.wav",
+   "durationMs": 1143,
+   "dinhMs": 8,
+   "lufsTucThoiMax": -8.0,
+   "gainDb": -4.0
+  },
+  {
+   "id": "mau-coin-collect",
+   "ten": "Coin Collect",
+   "nhom": "game",
+   "file": "audio/sfx-mau/coin-collect.wav",
+   "durationMs": 722,
+   "dinhMs": 139,
+   "lufsTucThoiMax": -4.1,
+   "gainDb": -7.9
+  },
+  {
+   "id": "mau-power-up",
+   "ten": "Power Up",
+   "nhom": "game",
+   "file": "audio/sfx-mau/power-up.wav",
+   "durationMs": 663,
+   "dinhMs": 45,
+   "lufsTucThoiMax": -9.6,
+   "gainDb": -2.4
+  },
+  {
+   "id": "mau-level-up",
+   "ten": "Level Up",
+   "nhom": "game",
+   "file": "audio/sfx-mau/level-up.wav",
+   "durationMs": 986,
+   "dinhMs": 542,
+   "lufsTucThoiMax": -8.8,
+   "gainDb": -3.2
+  },
+  {
+   "id": "mau-health-low-beeps",
+   "ten": "Health Low Beeps",
+   "nhom": "game",
+   "file": "audio/sfx-mau/health-low-beeps.wav",
+   "durationMs": 1756,
+   "dinhMs": 1489,
+   "lufsTucThoiMax": -5.0,
+   "gainDb": -7.0
+  },
+  {
+   "id": "mau-pixelated-explosion",
+   "ten": "Pixelated Explosions",
+   "nhom": "game",
+   "file": "audio/sfx-mau/pixelated-explosion.wav",
+   "durationMs": 1165,
+   "dinhMs": 324,
+   "lufsTucThoiMax": -11.7,
+   "gainDb": -0.3
+  },
+  {
+   "id": "mau-level-complete",
+   "ten": "Level Complete",
+   "nhom": "game",
+   "file": "audio/sfx-mau/level-complete.wav",
+   "durationMs": 1542,
+   "dinhMs": 684,
+   "lufsTucThoiMax": -12.0,
+   "gainDb": 0.0
+  }
+ ]
+}

@@ -6,7 +6,7 @@ import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from
 import { Audio, Video } from "@remotion/media";
 import { NenPunch, type HieuUngNen } from "../keyword-mix/KeywordMix";
 import { layPhongCach } from "../keyword-mix/danh-muc";
-import { AmKeyword, type DiemAm } from "../keyword-mix/am-keyword";
+import { AmMau, type DiemAmMau } from "../keyword-mix/am-mau";
 import { NhomThe, PhuDeHoa, TuNhan, barlow, bvp } from "./phong-cach-tran-duc";
 import loiNoi from "./loi-noi.json";
 
@@ -144,10 +144,12 @@ const Hook: React.FC = () => {
 };
 
 export const GoiDienTuVan: React.FC = () => {
-  const diemAm: DiemAm[] = [
-    { tai: 2, suKien: "title.major" },
+  // âm lấy từ bộ sfx-mau (video mẫu người dùng gửi); đỉnh âm trùng đúng frame chữ/cảnh chạm
+  const diemAm: DiemAmMau[] = [
+    { tai: 2, suKien: "hook.open" },
     { tai: HOOK_DAI - 3, suKien: "transition.section" },
-    ...CUE.flatMap((c): DiemAm[] =>
+    ...BROLL.map((b): DiemAmMau => ({ tai: o(b.tu) - 2, suKien: "broll.cut", them: -4 })),
+    ...CUE.flatMap((c): DiemAmMau[] =>
       c.loai === "the"
         ? c.diem.map((d) => ({ tai: o(d) + 3, suKien: "ui.panel" }))
         : [{ tai: o(c.tu) + 3, suKien: c.am ?? "keyword.pop" }],
@@ -226,7 +228,7 @@ export const GoiDienTuVan: React.FC = () => {
       </Sequence>
       <Audio src={staticFile(NGUON + "nhac-nen.wav")}
         volume={(f) => 10 ** (-13 / 20) * interpolate(f, [0, 20, TONG_FRAME - 45, TONG_FRAME], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
-      <AmKeyword diem={diemAm} fps={FPS} amLuongDb={-3} />
+      <AmMau diem={diemAm} fps={FPS} amLuongDb={-3} />
     </AbsoluteFill>
   );
 };
