@@ -17,6 +17,7 @@ Dự án: `C:\REMOTION` (Remotion 4.0.530). Mọi thứ đã cài sẵn, chỉ v
 | Tra theo mã | `layPhongCach("PC05")` trong `src/keyword-mix/danh-muc.ts` |
 | Âm hiệu ứng to rõ | `<AmKeyword>` trong `src/keyword-mix/am-keyword.tsx`, âm ở `public/audio/sfx-hien-dai/` |
 | Trộn chữ TikTok + nền punch-in + phụ đề karaoke nhỏ | `src/keyword-mix/KeywordMix.tsx` |
+| Video mẫu + bảng ảnh 40 kiểu + bảng chọn nhanh cho BĐS | `remotion/docs/mau-40-kieu-chu/` (README.md, bang-40-kieu.jpg) — mở ảnh để nhìn hình dáng trước khi chọn |
 | Xem tất cả mẫu | Studio → `PhongCach-BoSuuTap`; video `xem-mau-40-phong-cach_720p.mp4` trong gói cài |
 
 ## Cách dùng trong một video
