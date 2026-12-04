@@ -1,0 +1,49 @@
+{
+  "name": "xuong-video-remotion",
+  "version": "1.0.0",
+  "description": "Xưởng dựng video bằng Remotion",
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "sfx:build": "python scripts/sfx/xay-thu-vien.py",
+    "sfx:check": "python scripts/sfx/kiem-thu-vien.py",
+    "sfx:docs": "python scripts/sfx/viet-tai-lieu.py",
+    "sfx:test": "node --no-warnings --test scripts/sfx/ke-hoach.test.mts",
+    "xuat": "node scripts/xuat.mjs"
+  },
+  "repository": {},
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@remotion/animation-utils": "4.0.530",
+    "@remotion/cli": "^4.0.0",
+    "@remotion/google-fonts": "4.0.530",
+    "@remotion/install-whisper-cpp": "4.0.530",
+    "@remotion/layout-utils": "4.0.530",
+    "@remotion/light-leaks": "4.0.530",
+    "@remotion/media": "4.0.530",
+    "@remotion/motion-blur": "4.0.530",
+    "@remotion/noise": "4.0.530",
+    "@remotion/sfx": "4.0.530",
+    "@remotion/shapes": "4.0.530",
+    "@remotion/transitions": "4.0.530",
+    "@remotion/zod-types": "^4.0.0",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "^4.0.0",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "^4.0.0",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.39.5",
+    "prettier": "3.8.1",
+    "typescript": "5.9.3"
+  },
+  "private": true,
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

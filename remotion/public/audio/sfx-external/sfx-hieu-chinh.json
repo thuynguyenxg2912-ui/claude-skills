@@ -1,0 +1,1003 @@
+{
+ "version": 1,
+ "generatedBy": "scripts/sfx/hieu-chinh-ngoai.py",
+ "sounds": {
+  "ext-impact-footstep-carpet-000": {
+   "syncPointMs": 4.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.458,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 1.7,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -27.7,
+   "roles": [
+    "scene.footstep"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chỉ dùng cho cảnh có bước chân; không gắn vào chữ."
+  },
+  "ext-impact-footstep-concrete-000": {
+   "syncPointMs": 1.2,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.208,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 1.6,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -27.6,
+   "roles": [
+    "scene.footstep"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chỉ dùng cho cảnh có bước chân; không gắn vào chữ."
+  },
+  "ext-impact-footstep-grass-000": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.104,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 1.7,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -27.7,
+   "roles": [
+    "scene.footstep"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chỉ dùng cho cảnh có bước chân; không gắn vào chữ."
+  },
+  "ext-impact-footstep-snow-000": {
+   "syncPointMs": 12.6,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 16.604,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -3.4,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -22.6,
+   "roles": [
+    "scene.footstep"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chỉ dùng cho cảnh có bước chân; không gắn vào chữ."
+  },
+  "ext-impact-footstep-wood-000": {
+   "syncPointMs": 2.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.125,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -1.5,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -24.5,
+   "roles": [
+    "scene.footstep"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chỉ dùng cho cảnh có bước chân; không gắn vào chữ."
+  },
+  "ext-impact-impactbell-heavy-000": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.083,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.3,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -20.7,
+   "roles": [
+    "title.major"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "bell-soft",
+   "trueStereo": false,
+   "note": "Đuôi chuông ~1,5 s — dùng thưa. Trùng file gốc với `bell-soft` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-impact-impactgeneric-light-000": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.0,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -1.2,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -24.8,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "impact-soft",
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc. Trùng file gốc với `impact-soft` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-impact-impactglass-light-000": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.0,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.6,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.4,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactglass-medium-000": {
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.104,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -1.4,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -24.6,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactmetal-light-000": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.021,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -8.1,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -17.9,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactmetal-medium-000": {
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.104,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.1,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.9,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactmining-000": {
+   "syncPointMs": 13.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 10.188,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.7,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -18.3,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactplank-medium-000": {
+   "syncPointMs": 8.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 8.271,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.8,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.2,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactplate-light-000": {
+   "syncPointMs": 9.2,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 7.792,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -2.3,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -23.7,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactplate-medium-000": {
+   "syncPointMs": 10.7,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.833,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -2.7,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -23.3,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactpunch-medium-000": {
+   "syncPointMs": 29.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 30.979,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.4,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -18.6,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactsoft-medium-000": {
+   "syncPointMs": 4.2,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.896,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.6,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.4,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impacttin-medium-000": {
+   "syncPointMs": 1.8,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.042,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -0.2,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -25.8,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc."
+  },
+  "ext-impact-impactwood-light-000": {
+   "syncPointMs": 1.2,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.042,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -2.0,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -24.0,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "tap-wood",
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc. Trùng file gốc với `tap-wood` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-impact-impactwood-medium-000": {
+   "syncPointMs": 1.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.229,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -2.1,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -23.9,
+   "roles": [
+    "title.major",
+    "material"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "impact-low",
+   "trueStereo": false,
+   "note": "Âm vật liệu — tiêu đề chọn lọc. Trùng file gốc với `impact-low` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-interface-back-001": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.042,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 0.3,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -28.3,
+   "roles": [
+    "list.item"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-interface-bong-001": {
+   "syncPointMs": 1.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.542,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.4,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -22.6,
+   "roles": [
+    "keyword.pop"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "pop-deep",
+   "trueStereo": false,
+   "note": " Trùng file gốc với `pop-deep` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-interface-click-001": {
+   "syncPointMs": 1.8,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.0,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 3.9,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -31.9,
+   "roles": [
+    "list.item"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-interface-close-001": {
+   "syncPointMs": 1.3,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.062,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -12.1,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -15.9,
+   "roles": [
+    "ui.panel"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Mở/đóng khung, phóng/thu."
+  },
+  "ext-interface-confirmation-001": {
+   "syncPointMs": 1.3,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.146,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -14.7,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -13.3,
+   "roles": [
+    "result.positive"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "chime-warm",
+   "trueStereo": false,
+   "note": " Trùng file gốc với `chime-warm` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-interface-drop-001": {
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.021,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -23.8,
+   "roles": [
+    "keyword.pop"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-interface-glass-001": {
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.021,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -8.5,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -19.5,
+   "roles": [
+    "keyword.pop",
+    "cta.reveal"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "ding-short",
+   "trueStereo": false,
+   "note": " Trùng file gốc với `ding-short` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-interface-maximize-001": {
+   "syncPointMs": 257.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 252.979,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -16.4,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -11.6,
+   "roles": [
+    "ui.panel"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Mở/đóng khung, phóng/thu."
+  },
+  "ext-interface-minimize-001": {
+   "syncPointMs": 1.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.417,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -16.4,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -11.6,
+   "roles": [
+    "ui.panel"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Mở/đóng khung, phóng/thu."
+  },
+  "ext-interface-open-001": {
+   "syncPointMs": 146.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 142.708,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -12.0,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -16.0,
+   "roles": [
+    "ui.panel"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Mở/đóng khung, phóng/thu."
+  },
+  "ext-interface-pluck-001": {
+   "syncPointMs": 1.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 5.0,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -3.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -24.8,
+   "roles": [
+    "keyword.pop"
+   ],
+   "autoSelect": false,
+   "duplicateOf": "pop-crisp",
+   "trueStereo": false,
+   "note": " Trùng file gốc với `pop-crisp` của bộ 40 — không đưa vào tự chọn."
+  },
+  "ext-interface-scroll-001": {
+   "syncPointMs": 0.0,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 903.354,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": -9.3,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -18.7,
+   "roles": [
+    "list.scroll"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Chuỗi tách lặp 1 s — cho danh sách cuộn."
+  },
+  "ext-interface-switch-001": {
+   "syncPointMs": 108.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 112.354,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -6.7,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -21.3,
+   "roles": [
+    "list.item"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-swishes-swish-1": {
+   "syncPointMs": 59.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 59.562,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -6.1,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -20.9,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-2": {
+   "syncPointMs": 39.3,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 39.646,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.7,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -21.3,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-3": {
+   "syncPointMs": 69.3,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 52.167,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": -10.6,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -16.4,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-4": {
+   "syncPointMs": 67.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 65.146,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -19.8,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-5": {
+   "syncPointMs": 44.7,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 46.938,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.1,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -19.9,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-6": {
+   "syncPointMs": 50.8,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 48.75,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -6.9,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -20.1,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-7": {
+   "syncPointMs": 53.2,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 50.812,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -9.5,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -17.5,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-8": {
+   "syncPointMs": 76.8,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 77.479,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.7,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -19.3,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-9": {
+   "syncPointMs": 79.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 77.271,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.9,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -19.1,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-swishes-swish-10": {
+   "syncPointMs": 22.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 24.25,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -21.8,
+   "roles": [
+    "keyword.slide",
+    "transition.section"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-books-bookflip1": {
+   "syncPointMs": 143.6,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 567.625,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": 2.8,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -28.8,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip2": {
+   "syncPointMs": 330.0,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 334.021,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.7,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -20.3,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip3": {
+   "syncPointMs": 934.8,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 1356.958,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": -0.6,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -25.4,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip4": {
+   "syncPointMs": 429.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 432.479,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": 6,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -34.5,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip5": {
+   "syncPointMs": 140.1,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 178.333,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": 6,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -34.7,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip6": {
+   "syncPointMs": 371.1,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 720.0,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": 1.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -27.2,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-books-bookflip7": {
+   "syncPointMs": 1015.0,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 14424.083,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": -7.2,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -18.8,
+   "roles": [
+    "ambience"
+   ],
+   "autoSelect": false,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Tràng lật sách 21 s — không dùng làm tiếng nhấn; cắt đoạn khi cần nền."
+  },
+  "ext-books-bookflip8": {
+   "syncPointMs": 137.6,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 530.396,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": 0.8,
+   "packDefaultGainDb": -7,
+   "momentaryMaxLufs": -26.8,
+   "roles": [
+    "document.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": ""
+  },
+  "ext-musicui-chimes": {
+   "syncPointMs": 4.8,
+   "syncPointMethod": "onset-30pct",
+   "catalogSyncPointMs": 188.0,
+   "syncPointStatus": "measured from waveform; not listened — differs from pack estimate by >1 frame",
+   "gainDb": -9.0,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -18.0,
+   "roles": [
+    "result.positive",
+    "notify"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": "Có cao độ — nghe lại khi có nhạc nền."
+  },
+  "ext-musicui-click-1": {
+   "syncPointMs": 24.6,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 26.333,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -4.0,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -23.0,
+   "roles": [
+    "keyword.pop",
+    "list.item",
+    "cta.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-musicui-click-2": {
+   "syncPointMs": 10.9,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 14.375,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.0,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -20.0,
+   "roles": [
+    "keyword.pop",
+    "list.item",
+    "cta.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-musicui-click-3": {
+   "syncPointMs": 37.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 26.708,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.9,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.1,
+   "roles": [
+    "keyword.pop",
+    "list.item",
+    "cta.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-musicui-click-4": {
+   "syncPointMs": 5.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 9.417,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -5.1,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -21.9,
+   "roles": [
+    "keyword.pop",
+    "list.item",
+    "cta.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-musicui-ding": {
+   "syncPointMs": 4.4,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 6.833,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -7.8,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -19.2,
+   "roles": [
+    "result.positive",
+    "notify"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": "Có cao độ — nghe lại khi có nhạc nền."
+  },
+  "ext-musicui-ding-deep": {
+   "syncPointMs": 20.1,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 19.896,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -14.8,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -12.2,
+   "roles": [
+    "logo.outro",
+    "title.major"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": "Đuôi ~1,9 s."
+  },
+  "ext-musicui-dum": {
+   "syncPointMs": 66.6,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 70.625,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -0.3,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -26.7,
+   "roles": [
+    "title.major",
+    "number.reveal"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": true,
+   "note": ""
+  },
+  "ext-kalimba-kalimba": {
+   "syncPointMs": 161.5,
+   "syncPointMethod": "envelope-peak",
+   "catalogSyncPointMs": 162.583,
+   "syncPointStatus": "measured from waveform; not listened",
+   "gainDb": -10.8,
+   "packDefaultGainDb": -10,
+   "momentaryMaxLufs": -16.2,
+   "roles": [
+    "result.positive"
+   ],
+   "autoSelect": true,
+   "duplicateOf": null,
+   "trueStereo": false,
+   "note": "Có cao độ — nghe lại khi có nhạc nền."
+  }
+ }
+}

@@ -1,0 +1,20 @@
+import { Composition } from "remotion";
+import { AUDITION_EXT_FRAMES, AUDITION_FRAMES, SfxAudition, SfxAuditionExternal } from "./sfx/SfxAudition";
+import { DEMO_FPS, DEMO_FRAMES, KeywordSfxDemo } from "./sfx/KeywordSfxDemo";
+import { DEMO2_FPS, DEMO2_FRAMES, KeywordSfxDemo2 } from "./sfx/KeywordSfxDemo2";
+import { KeywordKitCompositions } from "./keyword-kit/Compositions";
+import { BST_FPS, BST_FRAMES, BoSuuTapPhongCach } from "./keyword-mix/BoSuuTap";
+
+// Mỗi video mới: tạo thư mục src/<TenVideo>/ rồi đăng ký thêm một <Composition> ở đây.
+export const RemotionRoot: React.FC = () => {
+  return (
+    <>
+      <KeywordKitCompositions />
+      <Composition id="PhongCach-BoSuuTap" component={BoSuuTapPhongCach} durationInFrames={BST_FRAMES} fps={BST_FPS} width={1080} height={1920} />
+      <Composition id="KeywordSfxDemo2" component={KeywordSfxDemo2} durationInFrames={DEMO2_FRAMES} fps={DEMO2_FPS} width={1080} height={1920} />
+      <Composition id="KeywordSfxDemo" component={KeywordSfxDemo} durationInFrames={DEMO_FRAMES} fps={DEMO_FPS} width={1080} height={1920} />
+      <Composition id="SfxAudition" component={SfxAudition} durationInFrames={AUDITION_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="SfxAuditionExternal" component={SfxAuditionExternal} durationInFrames={AUDITION_EXT_FRAMES} fps={30} width={1920} height={1080} />
+    </>
+  );
+};

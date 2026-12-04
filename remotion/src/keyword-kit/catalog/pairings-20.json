@@ -1,0 +1,1899 @@
+[
+  {
+    "id": "P01",
+    "name": "Nhãn nhỏ + tiêu đề lớn + giải thích",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T01",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "HƯỚNG NGHIỆP",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T01",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "HIỂU ĐIỂM MẠNH",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T01",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Bắt đầu từ điều bạn làm tốt",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T01",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "none",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "pop",
+    "sound": {
+      "family": "pop",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Nhãn nhỏ + tiêu đề lớn + giải thích",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P02",
+    "name": "Chữ mảnh + chữ đậm",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T21",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "Bắt đầu bằng việc",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T21",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "HIỂU CHÍNH MÌNH",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T21",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Rồi mới lựa chọn hướng đi",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T21",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "side-bar",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "slide-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Chữ mảnh + chữ đậm",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P03",
+    "name": "Serif chính + sans phụ",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T04",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 4200,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "GÓC NHÌN",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T04",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "Chọn hướng phù hợp",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T04",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Lora"
+      },
+      {
+        "role": "support",
+        "text": "Một quyết định cần sự thấu hiểu",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T04",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "none",
+    "useCase": "Trích dẫn và câu chuyện trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "pop",
+    "sound": {
+      "family": "pop",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Serif chính + sans phụ",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P04",
+    "name": "Sans chính + serif phụ",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T02",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "TỪ HÔM NAY",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T02",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "KHÁM PHÁ BẢN THÂN",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T02",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Mỗi người có một thế mạnh riêng",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T02",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Lora"
+      }
+    ],
+    "decoration": "corner",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "slide-right",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Sans chính + serif phụ",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P05",
+    "name": "Mono nhãn + sans tiêu đề",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T06",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "BƯỚC 01",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T06",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Source Code Pro"
+      },
+      {
+        "role": "headline",
+        "text": "XÁC ĐỊNH MỤC TIÊU",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T06",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Be Vietnam Pro"
+      },
+      {
+        "role": "support",
+        "text": "Ghi lại điều bạn mong muốn",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T06",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "pill",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "rise",
+    "sound": {
+      "family": "click",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Mono nhãn + sans tiêu đề",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P06",
+    "name": "Con số lớn + đơn vị + mô tả",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T07",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "LỘ TRÌNH",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T07",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "3",
+        "x": 110,
+        "y": 330,
+        "width": 260,
+        "height": 180,
+        "fontSize": 130,
+        "styleId": "T07",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Hiểu mình • Khám phá • Lựa chọn",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T07",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "unit",
+        "text": "BƯỚC",
+        "x": 400,
+        "y": 360,
+        "width": 370,
+        "height": 130,
+        "fontSize": 63,
+        "styleId": "T07",
+        "delayMs": 240,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "none",
+    "useCase": "Con số và dữ kiện trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support",
+      "unit"
+    ],
+    "motionIntent": "pop",
+    "sound": {
+      "family": "pop",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Con số lớn + đơn vị + mô tả",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P07",
+    "name": "Từ khóa tô nền + câu dẫn",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T15",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "TẬP TRUNG VÀO",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T15",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "ĐIỂM MẠNH",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T15",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Để chọn hướng phù hợp",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T15",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "band",
+    "useCase": "Tô nền và gạch nhấn trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "wipe-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Từ khóa tô nền + câu dẫn",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P08",
+    "name": "Chữ viền + chữ đặc",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T08",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "TÌM HIỂU",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T08",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Be Vietnam Pro",
+        "outline": true
+      },
+      {
+        "role": "headline",
+        "text": "KHÔNG VỘI VÀNG",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T08",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null,
+        "treatment": "plain"
+      },
+      {
+        "role": "support",
+        "text": "Cân nhắc điều kiện thực tế",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T08",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "band",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "wipe-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Chữ viền + chữ đặc",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P09",
+    "name": "Hai vế so sánh cân bằng",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T02",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 4200,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "SỞ THÍCH",
+        "x": 90,
+        "y": 350,
+        "width": 330,
+        "height": 140,
+        "fontSize": 43,
+        "styleId": "T02",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "NĂNG LỰC",
+        "x": 480,
+        "y": 350,
+        "width": 330,
+        "height": 140,
+        "fontSize": 43,
+        "styleId": "T02",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Cùng quan trọng khi chọn nghề",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T02",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "side-bar",
+    "useCase": "So sánh và lựa chọn trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "slide-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Hai vế so sánh cân bằng",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P10",
+    "name": "Câu hỏi nhỏ + trả lời lớn",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T03",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "BẮT ĐẦU TỪ ĐÂU?",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T03",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "TỪ CHÍNH BẠN",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T03",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Ghi lại ba điều bạn làm tốt",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T03",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "rule",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "underline",
+    "sound": {
+      "family": "paper",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Câu hỏi nhỏ + trả lời lớn",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P11",
+    "name": "Trích dẫn + nguồn",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T20",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 4200,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "“",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 52,
+        "styleId": "T20",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "Hiểu mình trước\nkhi chọn hướng",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 47,
+        "styleId": "T20",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Câu minh họa • không gán người thật",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T20",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "corner",
+    "useCase": "Trích dẫn và câu chuyện trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "slide-right",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Trích dẫn + nguồn",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P12",
+    "name": "Tiêu đề + ba bước",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T17",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 4200,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "headline",
+        "text": "LỘ TRÌNH 3 BƯỚC",
+        "x": 100,
+        "y": 195,
+        "width": 700,
+        "height": 100,
+        "fontSize": 43,
+        "styleId": "T17",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "step-1",
+        "text": "01  HIỂU MÌNH",
+        "x": 95,
+        "y": 330,
+        "width": 710,
+        "height": 85,
+        "fontSize": 36,
+        "styleId": "T17",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "step-2",
+        "text": "02  KHÁM PHÁ",
+        "x": 100,
+        "y": 445,
+        "width": 700,
+        "height": 85,
+        "fontSize": 36,
+        "styleId": "T17",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "step-3",
+        "text": "03  LỰA CHỌN",
+        "x": 100,
+        "y": 560,
+        "width": 700,
+        "height": 85,
+        "fontSize": 36,
+        "styleId": "T17",
+        "delayMs": 760,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "side-bar",
+    "useCase": "Danh sách và quy trình trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "headline",
+      "step-1",
+      "step-2",
+      "step-3"
+    ],
+    "motionIntent": "slide-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Tiêu đề + ba bước",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P13",
+    "name": "Nhãn chương + tiêu đề + số",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T23",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "CHƯƠNG",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T23",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "HIỂU BẢN THÂN",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T23",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Một hành trình có định hướng",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T23",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "chapter-number",
+        "text": "01",
+        "x": 100,
+        "y": 110,
+        "width": 700,
+        "height": 100,
+        "fontSize": 68,
+        "styleId": "T23",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "side-bar",
+    "useCase": "Mở đầu và chuyển phần trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support",
+      "chapter-number"
+    ],
+    "motionIntent": "slide-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Nhãn chương + tiêu đề + số",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P14",
+    "name": "Thông điệp + đường gạch + chú thích",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T19",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "ĐIỀU CẦN NHỚ",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T19",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "MỖI NGƯỜI MỘT THẾ MẠNH",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T19",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Dành thời gian để khám phá",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T19",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "rule",
+    "useCase": "Tô nền và gạch nhấn trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "underline",
+    "sound": {
+      "family": "paper",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Thông điệp + đường gạch + chú thích",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P15",
+    "name": "Slab tiêu đề + mono nhãn",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T25",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "GHI CHÚ 01",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T25",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Source Code Pro"
+      },
+      {
+        "role": "headline",
+        "text": "MỤC TIÊU RÕ RÀNG",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T25",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null,
+        "fontFamily": "Roboto Slab"
+      },
+      {
+        "role": "support",
+        "text": "Từng bước thực hiện",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T25",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "column",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "blur",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Slab tiêu đề + mono nhãn",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P16",
+    "name": "Chữ trái + chú giải phải",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T05",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "ĐIỂM MẠNH",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T05",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "HIỂU MÌNH",
+        "x": 80,
+        "y": 325,
+        "width": 360,
+        "height": 210,
+        "fontSize": 62,
+        "styleId": "T05",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "left",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Năng lực được thể hiện qua trải nghiệm",
+        "x": 485,
+        "y": 340,
+        "width": 330,
+        "height": 200,
+        "fontSize": 31,
+        "styleId": "T05",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "left",
+        "decoration": null
+      }
+    ],
+    "decoration": "column",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "blur",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Chữ trái + chú giải phải",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P17",
+    "name": "CTA nền màu + hướng dẫn",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T26",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "BƯỚC TIẾP THEO",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T26",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "BẮT ĐẦU HÔM NAY",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T26",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Viết ra ba điểm mạnh của bạn",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T26",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "band",
+    "useCase": "CTA và kết luận trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "wipe-left",
+    "sound": {
+      "family": "whoosh",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "CTA nền màu + hướng dẫn",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P18",
+    "name": "Hai dòng lệch tầng",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T22",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "HIỂU MÌNH",
+        "x": 75,
+        "y": 280,
+        "width": 570,
+        "height": 115,
+        "fontSize": 53,
+        "styleId": "T22",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "left",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "CHỌN HƯỚNG",
+        "x": 250,
+        "y": 420,
+        "width": 570,
+        "height": 115,
+        "fontSize": 55,
+        "styleId": "T22",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "right",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Đi từng bước phù hợp",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T22",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "double-rule",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "tilt",
+    "sound": {
+      "family": "pop",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Hai dòng lệch tầng",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P19",
+    "name": "Kết quả + điều kiện phía dưới",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T27",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 3400,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "MỤC TIÊU",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T27",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "HƯỚNG ĐI RÕ RÀNG",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T27",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "Cần đánh giá năng lực và điều kiện thực tế",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T27",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "footer",
+    "useCase": "Cụm chữ chính phụ trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "fade",
+    "sound": {
+      "family": "none",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Kết quả + điều kiện phía dưới",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  },
+  {
+    "id": "P20",
+    "name": "Lời kết serif + chữ ký nhỏ",
+    "group": "pairing",
+    "groupName": "20 cách phối chữ",
+    "styleId": "T30",
+    "designWidth": 900,
+    "designHeight": 900,
+    "durationMs": 4200,
+    "exitMs": 260,
+    "layers": [
+      {
+        "role": "eyebrow",
+        "text": "CÙNG BẠN",
+        "x": 100,
+        "y": 235,
+        "width": 700,
+        "height": 80,
+        "fontSize": 25,
+        "styleId": "T30",
+        "delayMs": 0,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "headline",
+        "text": "Hiểu mình để tiến bước",
+        "x": 95,
+        "y": 345,
+        "width": 710,
+        "height": 180,
+        "fontSize": 61,
+        "styleId": "T30",
+        "delayMs": 140,
+        "entranceMs": 360,
+        "motion": "rise",
+        "align": "center",
+        "decoration": null
+      },
+      {
+        "role": "support",
+        "text": "CHIA SẺ • THẤU HIỂU • ĐỒNG HÀNH",
+        "x": 100,
+        "y": 565,
+        "width": 700,
+        "height": 110,
+        "fontSize": 25,
+        "styleId": "T30",
+        "delayMs": 520,
+        "entranceMs": 360,
+        "motion": "fade",
+        "align": "center",
+        "decoration": null
+      }
+    ],
+    "decoration": "footer",
+    "useCase": "Trích dẫn và câu chuyện trong video giáo dục, chia sẻ hoặc thương hiệu",
+    "readingOrder": [
+      "eyebrow",
+      "headline",
+      "support"
+    ],
+    "motionIntent": "fade",
+    "sound": {
+      "family": "none",
+      "visualAccentMs": 460,
+      "resolvedSoundId": null,
+      "note": "Tra catalog SFX thực tế. Không tự giả định filename. Chỉ một âm chính cho cụm; quote mặc định im lặng."
+    },
+    "limits": {
+      "maxHeadlineLines": 3,
+      "minMainFontPxAt1080": 48,
+      "replaceTextByRole": true,
+      "avoidFace": true
+    },
+    "responsive": {
+      "portrait": "centered 900-design area, scale=min(width*.84,height*.60)/900",
+      "landscape": "centered area, scale=min(width*.84,height*.82)/900; review subject position",
+      "square": "centered area, scale=min(width*.86,height*.86)/900"
+    },
+    "contentWarning": "Nội dung minh họa, không phải số liệu/cam kết chương trình; không bỏ từ phủ định hoặc điều kiện.",
+    "pairingRules": {
+      "hierarchy": "Nhãn 0.35–0.5× headline; support 0.35–0.45× headline, tùy độ dài.",
+      "fontLimit": 2,
+      "entryOrder": "eyebrow → headline → support",
+      "soundPolicy": "Một âm chính ở headline; trích dẫn/kết luận cảm xúc có thể im lặng.",
+      "usage": "Lời kết serif + chữ ký nhỏ",
+      "avoid": "Không thay đổi nhiều font trong cùng video; không giảm chú thích điều kiện đến mức khó đọc."
+    }
+  }
+]

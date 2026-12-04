@@ -1,0 +1,104 @@
+{
+ "ghiChu": "Tự tổng hợp bằng scripts/sfx/tao-am-keyword-hien-dai.py (numpy), không có bản quyền bên thứ ba. gainDb đưa độ to ngắn hạn về ~-14 LUFS (ngang giọng nói).",
+ "sounds": [
+  {
+   "id": "kw-whoosh-hit",
+   "file": "audio/sfx-hien-dai/kw-whoosh-hit.wav",
+   "suKien": "keyword.pop",
+   "moTa": "Whoosh ngắn + tiếng trầm thụp khi chữ chạm vào",
+   "durationMs": 620,
+   "momentaryMaxLufs": -13.3,
+   "gainDb": -0.7
+  },
+  {
+   "id": "kw-swipe",
+   "file": "audio/sfx-hien-dai/kw-swipe.wav",
+   "suKien": "keyword.slide",
+   "moTa": "Vuốt gió nhanh, sáng — cho dòng phụ, chữ trượt",
+   "durationMs": 220,
+   "momentaryMaxLufs": -9.8,
+   "gainDb": -4.2
+  },
+  {
+   "id": "kw-bass-hit",
+   "file": "audio/sfx-hien-dai/kw-bass-hit.wav",
+   "suKien": "title.major",
+   "moTa": "Tiếng trầm boom có lực — tiêu đề, con số lớn",
+   "durationMs": 800,
+   "momentaryMaxLufs": -10.7,
+   "gainDb": -3.3
+  },
+  {
+   "id": "kw-shimmer",
+   "file": "audio/sfx-hien-dai/kw-shimmer.wav",
+   "suKien": "keyword.highlight",
+   "moTa": "Lấp lánh — chữ phát sáng, vàng sang, spa",
+   "durationMs": 1120,
+   "momentaryMaxLufs": -4.7,
+   "gainDb": -9.3
+  },
+  {
+   "id": "kw-glitch",
+   "file": "audio/sfx-hien-dai/kw-glitch.wav",
+   "suKien": "warning",
+   "moTa": "Glitch kỹ thuật số — cảnh báo, gạch ngang, tách màu RGB",
+   "durationMs": 312,
+   "momentaryMaxLufs": -9.5,
+   "gainDb": -4.5
+  },
+  {
+   "id": "kw-type",
+   "file": "audio/sfx-hien-dai/kw-type.wav",
+   "suKien": "ui.type",
+   "moTa": "Gõ phím mềm — lặp theo từng ký tự (giảm âm lượng khi lặp)",
+   "durationMs": 60,
+   "momentaryMaxLufs": -22.3,
+   "gainDb": 0.0
+  },
+  {
+   "id": "kw-riser-hit",
+   "file": "audio/sfx-hien-dai/kw-riser-hit.wav",
+   "suKien": "number.reveal",
+   "moTa": "Dâng lên rồi đập — đếm số, công bố",
+   "durationMs": 990,
+   "momentaryMaxLufs": -12.5,
+   "gainDb": -1.5
+  },
+  {
+   "id": "kw-ui-tap",
+   "file": "audio/sfx-hien-dai/kw-ui-tap.wav",
+   "suKien": "ui.panel",
+   "moTa": "Chạm giao diện sạch, hiện đại — bong bóng, nút, khung, dấu tích",
+   "durationMs": 180,
+   "momentaryMaxLufs": -17.5,
+   "gainDb": 0.0
+  },
+  {
+   "id": "kw-bloom",
+   "file": "audio/sfx-hien-dai/kw-bloom.wav",
+   "suKien": "keyword.bloom",
+   "moTa": "Nở sáng: hơi thở dâng lên rồi ngân — chữ mờ sang nét",
+   "durationMs": 720,
+   "momentaryMaxLufs": -10.6,
+   "gainDb": -3.4
+  },
+  {
+   "id": "kw-list",
+   "file": "audio/sfx-hien-dai/kw-list.wav",
+   "suKien": "list.item",
+   "moTa": "Mục danh sách: vuốt nhỏ + chạm",
+   "durationMs": 190,
+   "momentaryMaxLufs": -14.1,
+   "gainDb": 0.0
+  },
+  {
+   "id": "kw-cta",
+   "file": "audio/sfx-hien-dai/kw-cta.wav",
+   "suKien": "cta.reveal",
+   "moTa": "Kêu gọi hành động: trầm + lấp lánh",
+   "durationMs": 1170,
+   "momentaryMaxLufs": -5.6,
+   "gainDb": -8.4
+  }
+ ]
+}

@@ -1,0 +1,1786 @@
+{
+ "version": 1,
+ "generatedBy": "scripts/sfx/xay-thu-vien.py",
+ "sampleRate": 48000,
+ "gainNote": "defaultGainDb cân theo độ to ngắn hạn (momentary max) về ~-26 LUFS; là mức khởi điểm, cần nghe lại trong bản mix có giọng.",
+ "sounds": [
+  {
+   "id": "pop-soft",
+   "displayName": "Pop mềm",
+   "category": "pop",
+   "file": "audio/sfx/pop/pop-soft.wav",
+   "status": "ready",
+   "description": "Bật nhẹ, mềm, ngắn.",
+   "tags": [
+    "pop",
+    "nhe"
+   ],
+   "suggestedUses": [
+    "keyword phụ",
+    "chip nhỏ hiện ra"
+   ],
+   "avoidUses": [
+    "cảnh báo",
+    "tiêu đề lớn"
+   ],
+   "durationMs": 139.9,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -0.7,
+   "minGapMs": 180,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "pluck_002.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:c977fe249ff42d1c93a552b33abc13a8399df3879fa510475426e5c4bbac1da9",
+   "originalFile": "kenney_interface-sounds/Audio/pluck_002.ogg",
+   "outputFileHash": "sha256:1969d4e4737dc833a38760236bb07c9151cf4744a7173d279de6cea58f5baf08",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. Chỉnh đỉnh +1.0 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -23.1,
+    "momentaryMaxLufs": -25.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 2.7e-05
+   }
+  },
+  {
+   "id": "pop-crisp",
+   "displayName": "Pop giòn",
+   "category": "pop",
+   "file": "audio/sfx/pop/pop-crisp.wav",
+   "status": "ready",
+   "description": "Bật rõ, dứt khoát, nhiều cao tần.",
+   "tags": [
+    "pop",
+    "ro"
+   ],
+   "suggestedUses": [
+    "keyword chính bật lên"
+   ],
+   "avoidUses": [
+    "đoạn cảm xúc trầm"
+   ],
+   "durationMs": 99.5,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.4,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -0.3,
+   "minGapMs": 180,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "pluck_001.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:be97ec4893a02d6eccfb678daa76c83e34cb2583b834ec2593d2641def739fa4",
+   "originalFile": "kenney_interface-sounds/Audio/pluck_001.ogg",
+   "outputFileHash": "sha256:cf0a572fe73f42256292830750c2aef645c766d33b3118d0ec73367bd6c3977a",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. Chỉnh đỉnh +0.4 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -21.8,
+    "momentaryMaxLufs": -25.7,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 3.6e-05
+   }
+  },
+  {
+   "id": "pop-warm",
+   "displayName": "Pop ấm",
+   "category": "pop",
+   "file": "audio/sfx/pop/pop-warm.wav",
+   "status": "ready",
+   "description": "Bật ấm, ít chói (trọng tâm ~750 Hz).",
+   "tags": [
+    "pop",
+    "am"
+   ],
+   "suggestedUses": [
+    "keyword khi đang có thoại",
+    "thẻ thông tin"
+   ],
+   "avoidUses": [],
+   "durationMs": 188.2,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -2.6,
+   "minGapMs": 180,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "drop_003.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:43d086d50f90493a98cd2e09aa6dbf150d164f1578e1ec768d21cb185571ad87",
+   "originalFile": "kenney_interface-sounds/Audio/drop_003.ogg",
+   "outputFileHash": "sha256:d4232f59966a9fa0166484c466509e5a54f667cd01930b60fa3f304ff14faf72",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.11,
+    "rmsDb": -19.6,
+    "momentaryMaxLufs": -23.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 5.8e-05
+   }
+  },
+  {
+   "id": "pop-bubble",
+   "displayName": "Pop bong bóng",
+   "category": "pop",
+   "file": "audio/sfx/pop/pop-bubble.wav",
+   "status": "ready",
+   "description": "Bong bóng nhẹ, thân thiện.",
+   "tags": [
+    "pop",
+    "than-thien"
+   ],
+   "suggestedUses": [
+    "nội dung cho học sinh",
+    "icon xuất hiện"
+   ],
+   "avoidUses": [
+    "nội dung nghiêm trọng"
+   ],
+   "durationMs": 283.8,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.3,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -3.1,
+   "minGapMs": 200,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "drop_004.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:10738707f9300f9b963ceba46d5da2ed4a221faf7d39484a643c2d3bc151c5f2",
+   "originalFile": "kenney_interface-sounds/Audio/drop_004.ogg",
+   "outputFileHash": "sha256:51b022eec22dfaed460b6f148eff86ebc245456b3f55d4021a9a2c7ed1d49466",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -20.8,
+    "momentaryMaxLufs": -22.9,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 4e-05
+   }
+  },
+  {
+   "id": "pop-deep",
+   "displayName": "Pop trầm",
+   "category": "pop",
+   "file": "audio/sfx/pop/pop-deep.wav",
+   "status": "ready",
+   "description": "Bật trầm, gọn (~230 Hz).",
+   "tags": [
+    "pop",
+    "tram"
+   ],
+   "suggestedUses": [
+    "con số lớn",
+    "ô số liệu"
+   ],
+   "avoidUses": [
+    "dồn dập nhiều lần"
+   ],
+   "durationMs": 119.9,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.5,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -3.3,
+   "minGapMs": 220,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "bong_001.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:d21d0f0b782445db579d11e2506b24cd1ac9d664ee33aeaf807761aa7b6fd710",
+   "originalFile": "kenney_interface-sounds/Audio/bong_001.ogg",
+   "outputFileHash": "sha256:0a5cefc843094c54d5e86342ec10803ae211a54dbcd2409011c18474cd820dfc",
+   "processingNotes": "Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -16.3,
+    "momentaryMaxLufs": -22.7,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -0.000718
+   }
+  },
+  {
+   "id": "click-soft",
+   "displayName": "Click nhẹ",
+   "category": "click",
+   "file": "audio/sfx/click/click-soft.wav",
+   "status": "ready",
+   "description": "Tách nhẹ, rất ngắn.",
+   "tags": [
+    "click",
+    "nhe"
+   ],
+   "suggestedUses": [
+    "mục danh sách",
+    "tick chọn"
+   ],
+   "avoidUses": [],
+   "durationMs": 11.6,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": 1.6,
+   "minGapMs": 120,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "click_002.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:adcd1f4adc35f1b41bc1b5bbefeff7aa44f2f3f0d96d3199b544140c7c1e761c",
+   "originalFile": "kenney_interface-sounds/Audio/click_002.ogg",
+   "outputFileHash": "sha256:122b13c687da16ff51f34e4cc56b37b44f0347ec27e087ebc9c053d10d37b02c",
+   "processingNotes": "Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -16.4,
+    "momentaryMaxLufs": -29.6,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.00363
+   }
+  },
+  {
+   "id": "click-dry",
+   "displayName": "Click khô",
+   "category": "click",
+   "file": "audio/sfx/click/click-dry.wav",
+   "status": "ready",
+   "description": "Click chuột khô, ít vang.",
+   "tags": [
+    "click",
+    "chuot"
+   ],
+   "suggestedUses": [
+    "mô phỏng thao tác máy tính",
+    "nút CTA"
+   ],
+   "avoidUses": [],
+   "durationMs": 155.5,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 104.5,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": 0.3,
+   "minGapMs": 120,
+   "sourceType": "downloaded",
+   "sourcePage": "https://www.remotion.dev/docs/sfx/mouse-click",
+   "creator": "Pixeliota",
+   "licenseName": "CC0 1.0 Universal (ghi trên trang tài liệu @remotion/sfx)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "Mouse Click Sound.mp3 by Pixeliota — freesound.org/s/678248 — License: Creative Commons 0",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:887a9259203cafa24ad90274029d574ba29438bcdc87e6f384e4472f85736348",
+   "originalFile": "https://remotion.media/mouse-click.wav",
+   "outputFileHash": "sha256:18435126345bfb176e7790a582df96e451349e37a6f377d4ef5017d4f86ce713",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -2.61,
+    "rmsDb": -27.5,
+    "momentaryMaxLufs": -28.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 3.1e-05
+   }
+  },
+  {
+   "id": "tick-light",
+   "displayName": "Tích sáng",
+   "category": "click",
+   "file": "audio/sfx/click/tick-light.wav",
+   "status": "ready",
+   "description": "Tích nhỏ, sáng.",
+   "tags": [
+    "tick",
+    "danh-sach"
+   ],
+   "suggestedUses": [
+    "dấu tích danh sách",
+    "highlight nhẹ"
+   ],
+   "avoidUses": [],
+   "durationMs": 20.3,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": 1.0,
+   "minGapMs": 120,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "tick_002.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:869442f54214be902ec7437f79e400dc91c1bfd90d18a6dd2d5b7e41ffbf457b",
+   "originalFile": "kenney_interface-sounds/Audio/tick_002.ogg",
+   "outputFileHash": "sha256:e87844f3b69484c7336c68127827db9a8c3bf8bda9e2b2482e42f3fa1ab22696",
+   "processingNotes": "Chỉnh đỉnh +1.1 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -19.0,
+    "momentaryMaxLufs": -29.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 3.5e-05
+   }
+  },
+  {
+   "id": "tap-wood",
+   "displayName": "Gõ gỗ",
+   "category": "click",
+   "file": "audio/sfx/click/tap-wood.wav",
+   "status": "ready",
+   "description": "Gõ gỗ nhẹ, ấm.",
+   "tags": [
+    "go",
+    "am"
+   ],
+   "suggestedUses": [
+    "mục danh sách trong video ấm áp",
+    "nhịp đếm"
+   ],
+   "avoidUses": [],
+   "durationMs": 153.8,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.2,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -3.0,
+   "minGapMs": 150,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactWood_light_000.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:eb45e35b4bed784d3f120de4afec4b0d6ac09d9e143cce8cfcb7d739e1b1f3c3",
+   "originalFile": "kenney_impact-sounds/Audio/impactWood_light_000.ogg",
+   "outputFileHash": "sha256:ddd54214fc9fd66f36704ac45d4b2dc25d99094a3afd6bf2c596f40fb1c14156",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.11,
+    "rmsDb": -19.9,
+    "momentaryMaxLufs": -25.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 1.8e-05
+   }
+  },
+  {
+   "id": "switch-clean",
+   "displayName": "Công tắc gọn",
+   "category": "click",
+   "file": "audio/sfx/click/switch-clean.wav",
+   "status": "ready",
+   "description": "Chuyển công tắc gọn.",
+   "tags": [
+    "switch"
+   ],
+   "suggestedUses": [
+    "bật/tắt, đổi trạng thái",
+    "so sánh trước/sau"
+   ],
+   "avoidUses": [],
+   "durationMs": 106.2,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.5,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -11.0,
+   "minGapMs": 150,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "toggle_001.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:ca1d2dde5f0b286abac4f070e23edab8f30927c8a533665cdf2ac6492a415e49",
+   "originalFile": "kenney_interface-sounds/Audio/toggle_001.ogg",
+   "outputFileHash": "sha256:b07759830261138b4bd87b332c76679b2701cda6eeee9fc70c1f74195685ae88",
+   "processingNotes": "Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -13.0,
+    "momentaryMaxLufs": -17.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -2e-06
+   }
+  },
+  {
+   "id": "whoosh-short",
+   "displayName": "Whoosh ngắn",
+   "category": "whoosh",
+   "file": "audio/sfx/whoosh/whoosh-short.wav",
+   "status": "ready",
+   "description": "Lướt nhanh, ngắn (bản thu thật).",
+   "tags": [
+    "whoosh",
+    "nhanh"
+   ],
+   "suggestedUses": [
+    "chữ trượt vào",
+    "chuyển cảnh nhanh"
+   ],
+   "avoidUses": [],
+   "durationMs": 153.5,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 77.4,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -2.8,
+   "minGapMs": 250,
+   "sourceType": "downloaded",
+   "sourcePage": "https://www.remotion.dev/docs/sfx/whoosh",
+   "creator": "1bob",
+   "licenseName": "CC0 1.0 Universal (ghi trên trang tài liệu @remotion/sfx)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "Woosh by 1bob — freesound.org/s/831936 — License: Creative Commons 0",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:d98f010fa5f03fd3f4f77418f8ba6a962d36e63357265772771c4ac69c1a63a7",
+   "originalFile": "https://remotion.media/whoosh.wav",
+   "outputFileHash": "sha256:e388e0a11b09468fd96c1790c9e91e46e8e103199b21979ed355814a4145fb7f",
+   "processingNotes": "WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -3.05,
+    "rmsDb": -18.6,
+    "momentaryMaxLufs": -24.2,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000174
+   }
+  },
+  {
+   "id": "whoosh-soft",
+   "displayName": "Whoosh mềm",
+   "category": "whoosh",
+   "file": "audio/sfx/whoosh/whoosh-soft.wav",
+   "status": "ready",
+   "description": "Lướt mềm, dải giữa.",
+   "tags": [
+    "whoosh",
+    "mem"
+   ],
+   "suggestedUses": [
+    "chữ trượt khi có thoại"
+   ],
+   "avoidUses": [],
+   "durationMs": 409.6,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 243.6,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -12.0,
+   "minGapMs": 300,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:6058fdcb97424219574d6fa3ba9e88c17722632b3878adcdf692b2b12280897f",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -12.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -16.9,
+    "momentaryMaxLufs": -15.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -0.0
+   }
+  },
+  {
+   "id": "whoosh-air",
+   "displayName": "Whoosh gió",
+   "category": "whoosh",
+   "file": "audio/sfx/whoosh/whoosh-air.wav",
+   "status": "ready",
+   "description": "Gió thoáng, nhẹ, cao tần.",
+   "tags": [
+    "whoosh",
+    "gio"
+   ],
+   "suggestedUses": [
+    "chuyển cảnh nhẹ",
+    "ảnh trượt"
+   ],
+   "avoidUses": [],
+   "durationMs": 587.3,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 299.9,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -13.4,
+   "minGapMs": 300,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:ba72ba121a5464132c9249ed8cb4c0351b6eb96318255c63c2aa65192c4b0ead",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -6.5 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -18.5,
+    "momentaryMaxLufs": -13.6,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -0.0
+   }
+  },
+  {
+   "id": "whoosh-deep",
+   "displayName": "Whoosh trầm",
+   "category": "whoosh",
+   "file": "audio/sfx/whoosh/whoosh-deep.wav",
+   "status": "ready",
+   "description": "Lướt trầm, có thân.",
+   "tags": [
+    "whoosh",
+    "tram"
+   ],
+   "suggestedUses": [
+    "chuyển phần lớn",
+    "mở tiêu đề"
+   ],
+   "avoidUses": [
+    "dùng liên tục"
+   ],
+   "durationMs": 512.2,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 226.7,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -10.6,
+   "minGapMs": 400,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:11b66d45bed5f4ed933ae922dbfbf6526edfe4978443f928da0e1c0f2d949b05",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -14.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -16.9,
+    "momentaryMaxLufs": -16.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.0
+   }
+  },
+  {
+   "id": "whoosh-reverse",
+   "displayName": "Whoosh hút ngược",
+   "category": "whoosh",
+   "file": "audio/sfx/whoosh/whoosh-reverse.wav",
+   "status": "ready",
+   "description": "Hút ngược vào điểm nhấn, cao trào ở cuối file.",
+   "tags": [
+    "whoosh",
+    "reverse"
+   ],
+   "suggestedUses": [
+    "dẫn vào tiêu đề",
+    "trước impact"
+   ],
+   "avoidUses": [],
+   "durationMs": 611.8,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 606.8,
+   "syncPointMethod": "end-of-file-climax",
+   "defaultGainDb": -12.6,
+   "minGapMs": 400,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:bb7b4ab3f9985209dcf8e7f32faf22c4b28e549a50836fcbcd6a528189692bb1",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -12.6 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -18.3,
+    "momentaryMaxLufs": -14.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.0
+   }
+  },
+  {
+   "id": "impact-soft",
+   "displayName": "Chạm nhẹ",
+   "category": "impact",
+   "file": "audio/sfx/impact/impact-soft.wav",
+   "status": "ready",
+   "description": "Chạm trầm nhẹ, có dải giữa nên nghe được trên loa điện thoại.",
+   "tags": [
+    "impact",
+    "nhe"
+   ],
+   "suggestedUses": [
+    "ý quan trọng khi đang có thoại"
+   ],
+   "avoidUses": [
+    "dồn dập"
+   ],
+   "durationMs": 145.6,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": 0.0,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactGeneric_light_000.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:f0e982611e97512fee5f777986b67e8b435434b601f94992ec044f7e89fb5acb",
+   "originalFile": "kenney_impact-sounds/Audio/impactGeneric_light_000.ogg",
+   "outputFileHash": "sha256:c6c1f56eed9a03879c6fad58ea088a1049892f5438ede79c9cc2030ed1ec54d6",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.25,
+    "rmsDb": -20.5,
+    "momentaryMaxLufs": -26.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 7.7e-05
+   }
+  },
+  {
+   "id": "impact-tight",
+   "displayName": "Chạm chắc",
+   "category": "impact",
+   "file": "audio/sfx/impact/impact-tight.wav",
+   "status": "ready",
+   "description": "Đánh ngắn, chắc (tấm gỗ).",
+   "tags": [
+    "impact",
+    "chac"
+   ],
+   "suggestedUses": [
+    "tiêu đề phần",
+    "kết luận ngắn"
+   ],
+   "avoidUses": [],
+   "durationMs": 483.2,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 24.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -6.7,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactPlank_medium_001.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:d7c304319f8beac616231b62041fa8da74045b62d7155965516efb9b19303df4",
+   "originalFile": "kenney_impact-sounds/Audio/impactPlank_medium_001.ogg",
+   "outputFileHash": "sha256:430a38640e4e55daaa164f071d6cdfabd080f68b9d8ab1a8bb7334e38fca47a5",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.01,
+    "rmsDb": -18.6,
+    "momentaryMaxLufs": -19.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 8.7e-05
+   }
+  },
+  {
+   "id": "impact-low",
+   "displayName": "Chạm trầm",
+   "category": "impact",
+   "file": "audio/sfx/impact/impact-low.wav",
+   "status": "ready",
+   "description": "Trầm có thân (~200 Hz); ~75% năng lượng trên 150 Hz nên vẫn nghe trên loa điện thoại.",
+   "tags": [
+    "impact",
+    "tram"
+   ],
+   "suggestedUses": [
+    "tiêu đề lớn",
+    "con số then chốt"
+   ],
+   "avoidUses": [
+    "đè lên từ khóa đang nói"
+   ],
+   "durationMs": 329.8,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.4,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -1.2,
+   "minGapMs": 500,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactWood_medium_000.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:1723a9fd25103ed41af06054814e84e65f4a772bac86ab2dc927da93d9592ff5",
+   "originalFile": "kenney_impact-sounds/Audio/impactWood_medium_000.ogg",
+   "outputFileHash": "sha256:be2f14dbf08069b270e9a2b67e17c0b3bcf1246dfcdbe9abe7fe89ef32dae9ad",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.03,
+    "rmsDb": -22.6,
+    "momentaryMaxLufs": -24.8,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 4.1e-05
+   }
+  },
+  {
+   "id": "impact-muted",
+   "displayName": "Chạm đục",
+   "category": "impact",
+   "file": "audio/sfx/impact/impact-muted.wav",
+   "status": "ready",
+   "description": "Chạm đục, dịu (vật mềm). Rất trầm: loa điện thoại chủ yếu cảm được lực, ít nghe cao độ.",
+   "tags": [
+    "impact",
+    "duc"
+   ],
+   "suggestedUses": [
+    "nhấn nhẹ nhàng",
+    "tai nghe/loa lớn"
+   ],
+   "avoidUses": [
+    "video chủ yếu xem trên loa điện thoại"
+   ],
+   "durationMs": 180.4,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 4.8,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -4.5,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactSoft_medium_001.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:7642a4fd43e547afe4f7adfadb3dabb681c0ff512f52c1674bae30a726841faf",
+   "originalFile": "kenney_impact-sounds/Audio/impactSoft_medium_001.ogg",
+   "outputFileHash": "sha256:4acb60ae210bf29ca2b1890f2c26d55103ccbe5bf79385b695bf024786f7f130",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -14.9,
+    "momentaryMaxLufs": -21.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.0003
+   }
+  },
+  {
+   "id": "impact-bright",
+   "displayName": "Chạm sáng",
+   "category": "impact",
+   "file": "audio/sfx/impact/impact-bright.wav",
+   "status": "ready",
+   "description": "Chạm sáng, rõ (thủy tinh nhẹ).",
+   "tags": [
+    "impact",
+    "sang"
+   ],
+   "suggestedUses": [
+    "kết quả nổi bật",
+    "số liệu tích cực"
+   ],
+   "avoidUses": [
+    "cảnh báo"
+   ],
+   "durationMs": 206.7,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -3.4,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactGlass_light_001.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:05e513fbd42829060eb37855f8c3866722ec5c39a8937c9bfde518cc609effa2",
+   "originalFile": "kenney_impact-sounds/Audio/impactGlass_light_001.ogg",
+   "outputFileHash": "sha256:67c22eb36329f9acd19e74a23d000494da7f39788d1db7c6fa5f10976249ad7a",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -21.4,
+    "momentaryMaxLufs": -22.6,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 5.8e-05
+   }
+  },
+  {
+   "id": "chime-warm",
+   "displayName": "Ngân ấm",
+   "category": "chime",
+   "file": "audio/sfx/chime/chime-warm.wav",
+   "status": "ready",
+   "description": "Ngân ấm (~600–700 Hz).",
+   "tags": [
+    "chime",
+    "am"
+   ],
+   "suggestedUses": [
+    "xác nhận",
+    "kết quả tốt"
+   ],
+   "avoidUses": [
+    "tin chưa xác nhận",
+    "cảnh báo"
+   ],
+   "durationMs": 289.9,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.3,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -13.6,
+   "minGapMs": 500,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "confirmation_001.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:063564703b6094d70718a3e787a55cc9141611e4ecd6b6637f8828f79b4a8c3a",
+   "originalFile": "kenney_interface-sounds/Audio/confirmation_001.ogg",
+   "outputFileHash": "sha256:6510f960b3b099df3b6a7429f92ab324c4e9942e08ca2685b60970525c51d0e9",
+   "processingNotes": "Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -11.4,
+    "momentaryMaxLufs": -13.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -7e-06
+   }
+  },
+  {
+   "id": "ding-short",
+   "displayName": "Ting ngắn",
+   "category": "chime",
+   "file": "audio/sfx/chime/ding-short.wav",
+   "status": "ready",
+   "description": "Một tiếng ting ngắn, trong (~1,9 kHz).",
+   "tags": [
+    "ding",
+    "ting"
+   ],
+   "suggestedUses": [
+    "keyword quan trọng",
+    "số điện thoại"
+   ],
+   "avoidUses": [
+    "gắn cho mọi keyword"
+   ],
+   "durationMs": 275.5,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -7.5,
+   "minGapMs": 300,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "glass_001.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:183eebee20eb0a532b0b85104d139cbf2673eb66d95c3cc733ac9ea98362e7e8",
+   "originalFile": "kenney_interface-sounds/Audio/glass_001.ogg",
+   "outputFileHash": "sha256:d2b51926d4ddb4df76977c81f1a7b2404c357e620dbf1d4bfce43318f517750a",
+   "processingNotes": "WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.06,
+    "rmsDb": -20.0,
+    "momentaryMaxLufs": -19.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 3.1e-05
+   }
+  },
+  {
+   "id": "chime-double",
+   "displayName": "Ngân hai nốt",
+   "category": "chime",
+   "file": "audio/sfx/chime/chime-double.wav",
+   "status": "ready",
+   "description": "Hai nốt ngắn, nốt sau là đỉnh.",
+   "tags": [
+    "chime",
+    "hai-not"
+   ],
+   "suggestedUses": [
+    "hoàn thành",
+    "mở khóa kết quả"
+   ],
+   "avoidUses": [
+    "cảnh báo"
+   ],
+   "durationMs": 490.4,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 167.7,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -16.6,
+   "minGapMs": 600,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "confirmation_004.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:568967a3d9f8a8f6af54ea01729c4882284308f2a27d78c07ffd7ee0d6951661",
+   "originalFile": "kenney_interface-sounds/Audio/confirmation_004.ogg",
+   "outputFileHash": "sha256:99615b5aed316694c40ff0278b755e41e0ae0bfb07abc000263dd00b9e7ef762",
+   "processingNotes": "Chỉnh đỉnh -0.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -11.9,
+    "momentaryMaxLufs": -10.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 2e-06
+   }
+  },
+  {
+   "id": "bell-soft",
+   "displayName": "Chuông mềm",
+   "category": "chime",
+   "file": "audio/sfx/chime/bell-soft.wav",
+   "status": "ready",
+   "description": "Tiếng chuông kim loại, đuôi dài ~1,5 s; dùng ở gain thấp.",
+   "tags": [
+    "chuong"
+   ],
+   "suggestedUses": [
+    "mở đầu/kết đoạn trang trọng"
+   ],
+   "avoidUses": [
+    "đè lên câu nói"
+   ],
+   "durationMs": 1447.8,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -5.2,
+   "minGapMs": 1200,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/impact-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "impactBell_heavy_000.ogg — Kenney, impact-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:94b8bb5f2d43ab65e4bcc32b28562416e9bc2c51d9fd4be1e333660ee52f977f",
+   "originalFile": "kenney_impact-sounds/Audio/impactBell_heavy_000.ogg",
+   "outputFileHash": "sha256:be2b9792f8201e8ca5ea458454ea9f21e4c31a1b2a0acb3af4a0f8e4f9f47a1e",
+   "processingNotes": "Nguồn stereo hai kênh trùng nhau → lưu mono. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.14,
+    "rmsDb": -26.2,
+    "momentaryMaxLufs": -21.8,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -2e-05
+   }
+  },
+  {
+   "id": "sparkle-subtle",
+   "displayName": "Lấp lánh",
+   "category": "chime",
+   "file": "audio/sfx/chime/sparkle-subtle.wav",
+   "status": "ready",
+   "description": "Lấp lánh cao tần, tiết chế.",
+   "tags": [
+    "sparkle"
+   ],
+   "suggestedUses": [
+    "hiện logo, huy hiệu",
+    "điểm đẹp"
+   ],
+   "avoidUses": [
+    "thường xuyên"
+   ],
+   "durationMs": 692.3,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -14.1,
+   "minGapMs": 700,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "glass_004.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:2379b58f953e3d86982aa8cddcae763022c6258e9820171bf905ce58b4e97766",
+   "originalFile": "kenney_interface-sounds/Audio/glass_004.ogg",
+   "outputFileHash": "sha256:0a4f7cd943d9cc6dc87cc603e0e4261f92f969334f3e206cf1f0a2d9f2339914",
+   "processingNotes": "Chỉnh đỉnh -0.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -18.6,
+    "momentaryMaxLufs": -12.9,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 4e-06
+   }
+  },
+  {
+   "id": "riser-short",
+   "displayName": "Riser ngắn",
+   "category": "riser",
+   "file": "audio/sfx/riser/riser-short.wav",
+   "status": "ready",
+   "description": "Tăng dần 1,2 s, cao trào ở cuối.",
+   "tags": [
+    "riser"
+   ],
+   "suggestedUses": [
+    "dẫn vào tiêu đề",
+    "trước kết luận"
+   ],
+   "avoidUses": [
+    "đang có thoại dày"
+   ],
+   "durationMs": 1105.4,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1100.4,
+   "syncPointMethod": "end-of-file-climax",
+   "defaultGainDb": -19.1,
+   "minGapMs": 1200,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:e0a96c7fac6d6a82a06bf4a1838fda760c52216cd14cfa0ef986c85cbcf25d41",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -3.1 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -13.5,
+    "momentaryMaxLufs": -8.9,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.0
+   }
+  },
+  {
+   "id": "riser-air",
+   "displayName": "Riser gió",
+   "category": "riser",
+   "file": "audio/sfx/riser/riser-air.wav",
+   "status": "ready",
+   "description": "Gió tăng nhẹ 1,8 s.",
+   "tags": [
+    "riser",
+    "gio"
+   ],
+   "suggestedUses": [
+    "chuyển phần lớn"
+   ],
+   "avoidUses": [],
+   "durationMs": 1602.6,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1597.6,
+   "syncPointMethod": "end-of-file-climax",
+   "defaultGainDb": -14.7,
+   "minGapMs": 1800,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:f6d95f0f026e80c0a31b7376d046f0ef1b827cdc8e105872e0b657cfce943867",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -4.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -21.8,
+    "momentaryMaxLufs": -13.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -0.0
+   }
+  },
+  {
+   "id": "swell-warm",
+   "displayName": "Dâng ấm",
+   "category": "riser",
+   "file": "audio/sfx/riser/swell-warm.wav",
+   "status": "ready",
+   "description": "Hợp âm dâng ấm, mềm; đỉnh ở ~70% file.",
+   "tags": [
+    "swell"
+   ],
+   "suggestedUses": [
+    "câu chuyện cảm xúc",
+    "mở màn"
+   ],
+   "avoidUses": [
+    "có thể lệch tông với nhạc nền"
+   ],
+   "durationMs": 2166.7,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 1453.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -16.7,
+   "minGapMs": 1800,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:0d2e7dbf296ec6cc0f1ad593eea2253d0f5fe3816fe26aacbcfa62293db6c58b",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh +8.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -15.7,
+    "momentaryMaxLufs": -11.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -1.1e-05
+   }
+  },
+  {
+   "id": "reverse-chime",
+   "displayName": "Ngân ngược",
+   "category": "riser",
+   "file": "audio/sfx/riser/reverse-chime.wav",
+   "status": "ready",
+   "description": "Tiếng ngân đảo ngược, hút vào cuối file.",
+   "tags": [
+    "reverse",
+    "chime"
+   ],
+   "suggestedUses": [
+    "dẫn vào kết quả",
+    "trước ting"
+   ],
+   "avoidUses": [],
+   "durationMs": 534.5,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 529.5,
+   "syncPointMethod": "end-of-file-climax",
+   "defaultGainDb": -16.1,
+   "minGapMs": 800,
+   "sourceType": "downloaded-processed",
+   "sourcePage": "https://kenney.nl/assets/interface-sounds",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "confirmation_002.ogg — Kenney, interface-sounds (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:33b17a9a9a2397c62b285c52c33a907fdffb476909c99e42dde603f6a7a8b12c",
+   "originalFile": "kenney_interface-sounds/Audio/confirmation_002.ogg",
+   "outputFileHash": "sha256:ce7c85cc8e2c5ab912d2d22542199aa6752240c05ade52092c0d09d08d716e4d",
+   "processingNotes": "Đảo ngược thời gian từ bản gốc CC0 (derived). Chỉnh đỉnh -1.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -14.7,
+    "momentaryMaxLufs": -11.9,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.0
+   }
+  },
+  {
+   "id": "downlifter-soft",
+   "displayName": "Hạ dần",
+   "category": "riser",
+   "file": "audio/sfx/riser/downlifter-soft.wav",
+   "status": "ready",
+   "description": "Âm hạ dần 1,2 s, mạnh ở đầu.",
+   "tags": [
+    "downlifter"
+   ],
+   "suggestedUses": [
+    "kết phần",
+    "chuyển sang ý nhẹ hơn"
+   ],
+   "avoidUses": [],
+   "durationMs": 1147.7,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 29.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -19.7,
+   "minGapMs": 1200,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:0083359562c2d8ffd521a93d975f4d505520bebb9604c1a25eab6486787e8af3",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh -5.1 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -11.9,
+    "momentaryMaxLufs": -8.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -1e-06
+   }
+  },
+  {
+   "id": "page-turn",
+   "displayName": "Lật trang",
+   "category": "paper",
+   "file": "audio/sfx/paper/page-turn.wav",
+   "status": "ready",
+   "description": "Lật trang sách.",
+   "tags": [
+    "giay",
+    "sach"
+   ],
+   "suggestedUses": [
+    "mở tài liệu",
+    "chuyển chương"
+   ],
+   "avoidUses": [],
+   "durationMs": 408.8,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 38.5,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -2.5,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/rpg-audio",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "bookFlip2.ogg — Kenney, rpg-audio (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:3409042acbfaebc24c1a6327dc073e36f9250841712e96c5040da566a97df73c",
+   "originalFile": "kenney_rpg-audio/Audio/bookFlip2.ogg",
+   "outputFileHash": "sha256:95af69c3010dabe42df6c192aeb4d8f86dcf40672f3b8661ffe072acf38b4073",
+   "processingNotes": "Chỉnh đỉnh -8.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -29.5,
+    "momentaryMaxLufs": -23.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 9e-06
+   }
+  },
+  {
+   "id": "paper-slide",
+   "displayName": "Giấy trượt",
+   "category": "paper",
+   "file": "audio/sfx/paper/paper-slide.wav",
+   "status": "ready",
+   "description": "Tấm giấy/thẻ trượt trên mặt bàn (bản thu lá bài).",
+   "tags": [
+    "giay",
+    "truot"
+   ],
+   "suggestedUses": [
+    "tài liệu trượt vào",
+    "thẻ thông tin"
+   ],
+   "avoidUses": [],
+   "durationMs": 600.8,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 155.7,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -3.0,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/casino-audio",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "card-slide-1.ogg — Kenney, casino-audio (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:006cf9822d15d7063f8899e56041f41646df30adb6fbd8b974ee5d5420012690",
+   "originalFile": "kenney_casino-audio/Audio/card-slide-1.ogg",
+   "outputFileHash": "sha256:ebfa7539ff5631e0b42987e7211c5af1ed144453d2c8e0443ac3cd66473169d5",
+   "processingNotes": "WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.49,
+    "rmsDb": -27.6,
+    "momentaryMaxLufs": -23.0,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000151
+   }
+  },
+  {
+   "id": "pencil-mark",
+   "displayName": "Nét bút chì",
+   "category": "paper",
+   "file": "audio/sfx/paper/pencil-mark.wav",
+   "status": "ready",
+   "description": "Một nét bút chì ngắn.",
+   "tags": [
+    "but-chi",
+    "viet"
+   ],
+   "suggestedUses": [
+    "gạch chân",
+    "đánh dấu"
+   ],
+   "avoidUses": [],
+   "durationMs": 360.0,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 127.7,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -4.6,
+   "minGapMs": 250,
+   "sourceType": "downloaded",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Pencil_scratchings.ogg",
+   "creator": "gypsygirl",
+   "licenseName": "Public domain (theo trang mô tả file trên Wikimedia Commons)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": "Pencil scratchings.ogg — gypsygirl — Wikimedia Commons (Public domain)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:5ed2289c8a8c0d1ef60a75b446b6cc96e60d307f2d0efb23a9c0669dc739b9e7",
+   "originalFile": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Pencil_scratchings.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "outputFileHash": "sha256:84dd807a30c248ab465739256dc46fe2ada39aff06fc1d1f77dde0a05a2d48f1",
+   "processingNotes": "Trích 0.36 s từ giây 36.70 của bản gốc. Chỉnh đỉnh -10.2 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -10.4,
+    "momentaryMaxLufs": -21.4,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000388
+   }
+  },
+  {
+   "id": "marker-stroke",
+   "displayName": "Nét bút dạ",
+   "category": "paper",
+   "file": "audio/sfx/paper/marker-stroke.wav",
+   "status": "ready",
+   "description": "Nét bút dạ kéo dài ~0,7 s.",
+   "tags": [
+    "but-da",
+    "highlight"
+   ],
+   "suggestedUses": [
+    "vệt highlight quét qua chữ"
+   ],
+   "avoidUses": [],
+   "durationMs": 690.4,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 34.1,
+   "syncPointMethod": "onset-30pct",
+   "defaultGainDb": -15.4,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:377124_tubbsmedia_marker-lines.wav",
+   "creator": "TubbsMedia",
+   "licenseName": "CC0 1.0 Universal",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "attributionRequired": false,
+   "attributionText": "377124 tubbsmedia marker-lines.wav — TubbsMedia — Wikimedia Commons (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:9d0f56c470f0e6f29bab556ee799686f3e8b5d46a51fa149f0d9f216d123de25",
+   "originalFile": "https://upload.wikimedia.org/wikipedia/commons/9/9a/377124_tubbsmedia_marker-lines.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "outputFileHash": "sha256:7e262eb325cb696815e225bb91f7efe90d221564945fbc67d7f469e0fecee2cb",
+   "processingNotes": "Trích 0.72 s từ giây 6.28 của bản gốc. Chỉnh đỉnh -12.9 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -17.0,
+    "momentaryMaxLufs": -10.6,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 3e-06
+   }
+  },
+  {
+   "id": "stamp-soft",
+   "displayName": "Đóng dấu nhẹ",
+   "category": "paper",
+   "file": "audio/sfx/paper/stamp-soft.wav",
+   "status": "ready",
+   "description": "Đặt sách/đóng dấu nhẹ lên bàn.",
+   "tags": [
+    "dong-dau"
+   ],
+   "suggestedUses": [
+    "chốt thông tin",
+    "xác nhận hồ sơ"
+   ],
+   "avoidUses": [],
+   "durationMs": 276.2,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 71.0,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -7.7,
+   "minGapMs": 400,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/rpg-audio",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "bookPlace1.ogg — Kenney, rpg-audio (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:26f3ce60fbde85b678b0ad7f6624d80535fe540d88232ad1e38e47a96662d977",
+   "originalFile": "kenney_rpg-audio/Audio/bookPlace1.ogg",
+   "outputFileHash": "sha256:3febe31c0654d8249e9cfb0fbcc531c34f71c3304600c99f38b9fbcf9ba6e4c1",
+   "processingNotes": "Chỉnh đỉnh +0.8 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -19.8,
+    "momentaryMaxLufs": -18.3,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000243
+   }
+  },
+  {
+   "id": "shutter-soft",
+   "displayName": "Chụp ảnh nhẹ",
+   "category": "utility",
+   "file": "audio/sfx/utility/shutter-soft.wav",
+   "status": "ready",
+   "description": "Màn trập máy ảnh nhựa (Holga), hai nhịp mở–đóng.",
+   "tags": [
+    "may-anh"
+   ],
+   "suggestedUses": [
+    "ảnh xuất hiện",
+    "khoảnh khắc"
+   ],
+   "avoidUses": [],
+   "durationMs": 720.0,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 105.1,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -1.2,
+   "minGapMs": 500,
+   "sourceType": "downloaded",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg",
+   "creator": "Doitashimashite at Dutch Wikipedia",
+   "licenseName": "Public domain (theo trang mô tả file trên Wikimedia Commons)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": "Holga shuttersound.ogg — Doitashimashite at Dutch Wikipedia — Wikimedia Commons (Public domain)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:6095acfee7535037f24864cfba87a9369fea04667b0d2dc21f52d0a14d834d08",
+   "originalFile": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Holga_shuttersound.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "outputFileHash": "sha256:f823d56bce604be4296b008e786981ac4de89aa7f85498d4df8eece3b648b1b6",
+   "processingNotes": "Trích 0.72 s từ giây 0.28 của bản gốc. Chỉnh đỉnh -0.1 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -29.2,
+    "momentaryMaxLufs": -25.8,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -2.2e-05
+   }
+  },
+  {
+   "id": "keyboard-short",
+   "displayName": "Gõ phím ngắn",
+   "category": "utility",
+   "file": "audio/sfx/utility/keyboard-short.wav",
+   "status": "ready",
+   "description": "Cụm gõ phím laptop ngắn.",
+   "tags": [
+    "ban-phim"
+   ],
+   "suggestedUses": [
+    "chữ gõ ra",
+    "tìm kiếm"
+   ],
+   "avoidUses": [],
+   "durationMs": 750.0,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 26.0,
+   "syncPointMethod": "onset-30pct",
+   "defaultGainDb": -7.5,
+   "minGapMs": 500,
+   "sourceType": "downloaded",
+   "sourcePage": "https://commons.wikimedia.org/wiki/File:Laptop_keyboard.ogg",
+   "creator": "russiandoll",
+   "licenseName": "Public domain (theo trang mô tả file trên Wikimedia Commons)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": "Laptop keyboard.ogg — russiandoll — Wikimedia Commons (Public domain)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:687c8961b838f75344d99a9762934e1741a390d942a2b4b375d01d0d99cfdd20",
+   "originalFile": "https://upload.wikimedia.org/wikipedia/commons/6/67/Laptop_keyboard.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "outputFileHash": "sha256:078c57d89420be23c89390fa2ff2aa0072395813a08c156ec2f2fe0f3af8ee18",
+   "processingNotes": "Trích 0.75 s từ giây 9.84 của bản gốc. Chỉnh đỉnh -17.7 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -17.2,
+    "momentaryMaxLufs": -19.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000142
+   }
+  },
+  {
+   "id": "digital-blip",
+   "displayName": "Blip điện tử",
+   "category": "utility",
+   "file": "audio/sfx/utility/digital-blip.wav",
+   "status": "ready",
+   "description": "Tiếng điện tử gọn.",
+   "tags": [
+    "digital"
+   ],
+   "suggestedUses": [
+    "giao diện số",
+    "thông báo nhỏ"
+   ],
+   "avoidUses": [],
+   "durationMs": 54.4,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 23.9,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": 1.5,
+   "minGapMs": 150,
+   "sourceType": "downloaded",
+   "sourcePage": "https://kenney.nl/assets/ui-audio",
+   "creator": "Kenney (www.kenney.nl)",
+   "licenseName": "CC0 1.0 Universal (Creative Commons Zero)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "rollover2.ogg — Kenney, ui-audio (CC0)",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:d0bc0fcba496d73df1da8c145e5330df75f87ab5a4f33a9b71461b006b5c338e",
+   "originalFile": "kenney_ui-audio/Audio/rollover2.ogg",
+   "outputFileHash": "sha256:359fd4a7867e1ef6426fee61476f62e04af455d4484863f08758531f2851dd95",
+   "processingNotes": "WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.75,
+    "rmsDb": -24.5,
+    "momentaryMaxLufs": -28.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -0.000252
+   }
+  },
+  {
+   "id": "transition-swish",
+   "displayName": "Quét mảnh",
+   "category": "utility",
+   "file": "audio/sfx/utility/transition-swish.wav",
+   "status": "ready",
+   "description": "Tiếng quét nhanh, mảnh (vợt cầu lông vung).",
+   "tags": [
+    "swish"
+   ],
+   "suggestedUses": [
+    "vệt quét chuyển cảnh"
+   ],
+   "avoidUses": [],
+   "durationMs": 173.2,
+   "sampleRate": 48000,
+   "channels": 2,
+   "syncPointMs": 25.2,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -6.5,
+   "minGapMs": 250,
+   "sourceType": "downloaded",
+   "sourcePage": "https://www.remotion.dev/docs/sfx/whip",
+   "creator": "JW_Audio",
+   "licenseName": "CC0 1.0 Universal (ghi trên trang tài liệu @remotion/sfx)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "attributionRequired": false,
+   "attributionText": "SWSH_Badminton Racquet_Recording_01_JW Audio by JW_Audio — freesound.org/s/838766 — License: Creative Commons 0",
+   "commercialUseStatus": "allowed-verified",
+   "sourceFileHash": "sha256:8713e68578c7f579bdfc24ff77fd3e3eefc1a9b5d1232a63c10800b81d0ead5f",
+   "originalFile": "https://remotion.media/whip.wav",
+   "outputFileHash": "sha256:36712d047827246dcf1c5874fb91e7ebc4179a8380273550f88c5f2e3e0f7ddf",
+   "processingNotes": "WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -3.01,
+    "rmsDb": -19.1,
+    "momentaryMaxLufs": -20.5,
+    "clippedSamples": 0,
+    "dcOffsetBefore": 0.000106
+   }
+  },
+  {
+   "id": "logo-resolve",
+   "displayName": "Kết logo",
+   "category": "utility",
+   "file": "audio/sfx/utility/logo-resolve.wav",
+   "status": "ready",
+   "description": "Âm kết ngắn: hai nốt mềm (quãng 5 → chủ âm), đuôi 1,5 s.",
+   "tags": [
+    "logo",
+    "ket"
+   ],
+   "suggestedUses": [
+    "logo cuối video",
+    "thẻ kết"
+   ],
+   "avoidUses": [
+    "lệch tông với nhạc nền — nghe lại khi có nhạc"
+   ],
+   "durationMs": 1900.0,
+   "sampleRate": 48000,
+   "channels": 1,
+   "syncPointMs": 228.4,
+   "syncPointMethod": "envelope-peak",
+   "defaultGainDb": -15.2,
+   "minGapMs": 2000,
+   "sourceType": "locally-synthesized",
+   "sourcePage": null,
+   "creator": "locally synthesized — scripts/sfx/xay-thu-vien.py",
+   "licenseName": "Tự tổng hợp trong dự án (không có bên thứ ba)",
+   "licenseUrl": null,
+   "attributionRequired": false,
+   "attributionText": null,
+   "commercialUseStatus": "allowed-own-work",
+   "sourceFileHash": null,
+   "originalFile": null,
+   "outputFileHash": "sha256:96442a98e3d556e2b52ea28ef085dba4b67881bcadbb387a1d260523d95eff56",
+   "processingNotes": "Tổng hợp bằng numpy (nhiễu lọc/sóng sin), seed cố định — không phải bản thu thật. Chỉnh đỉnh +5.3 → -1,0 dBFS. WAV PCM 48 kHz 16-bit; khử DC; cắt lặng dư; fade biên ngắn.",
+   "verificationStatus": "tool-checked; needs-listening",
+   "measured": {
+    "peakDbfs": -1.0,
+    "rmsDb": -16.3,
+    "momentaryMaxLufs": -11.8,
+    "clippedSamples": 0,
+    "dcOffsetBefore": -1e-06
+   }
+  }
+ ]
+}
