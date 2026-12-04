@@ -367,3 +367,7 @@ Dùng khi footage là người dùng **nói chuyện thật** (kể khách, bài
 **CTA:** không tự thêm CTA chen vào lời kể. Trên TikTok nên tránh để số điện thoại trong video (dễ bị hạn chế phân phối); Reels Facebook có thể kết bằng câu kêu gọi + kênh liên hệ nếu người dùng muốn.
 
 **Nghiệm thu thêm cho kiểu này** (ngoài checklist mục 11): hook có slow tối + tiêu đề; note không che mặt; phụ đề không lấn vùng nút TikTok; không khung đen; không khoảng câm > 1,2 s ngoài đoạn slow; đo −14 ±1 LUFS. Khi giao ghi rõ: hook, đoạn đã cắt, các note, các đoạn slow, cảm xúc nhạc, **chữ/số nghe chưa chắc**.
+
+## 17. Kênh mẫu đã học
+
+Khi người dùng nói "edit giống kênh thầy Trần Đức / Mr Trần Đức / @thaytranduc", hoặc không đưa video mẫu mà video là review dự án, phân tích quy hoạch hay bài toán đầu tư BĐS: đọc `remotion/docs/kenh-mau/thaytranduc/README.md` và mở các bảng ảnh trong `anh/` trước khi lập edit-plan. Tài liệu gồm nhịp cắt, trám cảnh theo lời, 3 tầng chữ (phụ đề HOA condensed, keyword kem-cam, tiêu đề kim loại xanh), thẻ số liệu kính mờ, bản đồ vệ tinh phát sáng, nhạc nền −12 dB và SFX ở điểm chuyển cảnh. Học cách làm, không chép chữ hay hình của kênh.
