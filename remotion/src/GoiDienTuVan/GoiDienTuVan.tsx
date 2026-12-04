@@ -7,7 +7,7 @@ import { Audio, Video } from "@remotion/media";
 import { NenPunch, type HieuUngNen } from "../keyword-mix/KeywordMix";
 import { layPhongCach } from "../keyword-mix/danh-muc";
 import { AmKeyword, type DiemAm } from "../keyword-mix/am-keyword";
-import { NhomThe, PhuDeHoa, TuNhan } from "./phong-cach-tran-duc";
+import { NhomThe, PhuDeHoa, TuNhan, barlow, bvp } from "./phong-cach-tran-duc";
 import loiNoi from "./loi-noi.json";
 
 export const FPS = 30;
@@ -37,13 +37,9 @@ const CUE: Cue[] = [
   { loai: "nhan", tu: 23.3, den: 25.15, tren: "Tiêu chuẩn", chinh: "6 sao", kieu: "kimloai", co: 150, am: "title.major" },
   { loai: "nhan", tu: 25.6, den: 28.7, tren: "Sử dụng", chinh: "Chung bãi tắm", co: 104 },
   {
-    loai: "the", tu: 30.29, den: 40.6, diem: [30.29, 35.45, 37.46, 39.28],
-    render: (b) => (
-      <NhomThe y={1080} soFrame={o(40.6) - o(30.29)} the={[
-        { tu: 0, bieuTuong: "🏢", nhan: "Đơn vị quản lý của chủ đầu tư", chinh: "Tiện ích chung", mau: "ngoc" },
-        { tu: o(37.46) - b, bieuTuong: "🔑", nhan: "Căn hộ của mình", chinh: "Giao lại cho khách", mau: "dao" },
-      ]} rong={760} />
-    ),
+    // Cảnh trám đồ họa BEM (thông tin tra Google: BIM Estates Management — kipland.vn, trang dự án Aria Bay)
+    loai: "the", tu: 30.29, den: 40.6, diem: [30.29, 33.38, 35.45, 37.46],
+    render: (b) => <TramBem b={b} dai={o(40.6) - b} />,
   },
   { loai: "nhan", tu: 40.66, den: 45.0, tren: "Khách hàng có quyền", chinh: "Quản lý\nvận hành", co: 112 },
   { loai: "nhan", tu: 52.09, den: 57.9, tren: "Mô hình như Cocobay, FLC", chinh: "Condotel", co: 140 },
@@ -74,6 +70,51 @@ const HIEU_UNG: HieuUngNen[] = [
   { tu: 0, den: HOOK_DAI, zoom: 1.2, mat: MAT, dich: [0.5, 0.42], toi: 0.12 },
   ...NHIP.filter(([, , z]) => z > 1).map(([a, b, z]) => ({ tu: o(a), den: o(b), zoom: z, mat: MAT, dich: [0.5, 0.4] as [number, number] })),
 ];
+
+// Cảnh trám (B-roll) — đoạn cắt sẵn 9:16 30fps ở public/nguon/goi-dien-tu-van/broll/ từ video TikTok người dùng chọn.
+// Giữ giọng nói, chỉ thay hình; ghi nguồn nhỏ ở góc trên.
+const BROLL: { file: string; tu: number; den: number; nguon: string }[] = [
+  { file: "b1-intercon.mp4", tu: 1.65, den: 4.5, nguon: "@hal0ngchill" },
+  { file: "b2-intercon-bai.mp4", tu: 8.94, den: 11.0, nguon: "@hal0ngchill" },
+  { file: "b3-cai-tao.mp4", tu: 14.5, den: 18.46, nguon: "@xuantruongbdshalong" },
+  { file: "b4-sailing.mp4", tu: 18.46, den: 25.15, nguon: "@minhtruong_master_realty" },
+  { file: "b5-bai-chung.mp4", tu: 25.6, den: 28.7, nguon: "@xuantruongbdshalong" },
+];
+const CanhTram: React.FC<{ file: string; nguon: string; dai: number }> = ({ file, nguon, dai }) => {
+  const f = useCurrentFrame();
+  const z = interpolate(f, [0, dai], [1, 1.06], { extrapolateRight: "clamp" });
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ scale: String(z) }}>
+        <Video src={staticFile(NGUON + "broll/" + file)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </AbsoluteFill>
+      <div style={{ position: "absolute", top: 170, right: 40, fontFamily: "sans-serif", fontSize: 26, color: "rgba(255,255,255,0.85)", textShadow: "0 1px 4px rgba(0,0,0,0.9)" }}>Video: TikTok {nguon}</div>
+    </AbsoluteFill>
+  );
+};
+
+const TramBem: React.FC<{ b: number; dai: number }> = ({ b, dai }) => {
+  const f = useCurrentFrame();
+  const mo = interpolate(f, [0, 8, dai - 6, dai], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const bem = o(33.38) - b;
+  return (
+    <AbsoluteFill>
+      <AbsoluteFill style={{ backdropFilter: "blur(22px)", backgroundColor: "rgba(6,10,16,0.45)", opacity: mo }} />
+      <Sequence from={0} durationInFrames={dai} layout="none">
+        <div style={{ position: "absolute", top: 250, left: 0, right: 0, textAlign: "center", opacity: interpolate(f, [2, 8], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) * mo, fontFamily: barlow, fontStyle: "italic", fontWeight: 600, fontSize: 50, color: "#FFFFFF", textTransform: "uppercase", letterSpacing: 1, textShadow: "0 2px 6px rgba(0,0,0,0.8)" }}>Đơn vị quản lý của chủ đầu tư</div>
+      </Sequence>
+      <Sequence from={bem} durationInFrames={dai - bem} layout="none">
+        <TuNhan y={310} soFrame={dai - bem} chinh="BEM" kieu="kimloai" co={210} />
+        <div style={{ position: "absolute", top: 560, left: 0, right: 0, textAlign: "center", fontFamily: bvp, fontWeight: 700, fontSize: 46, color: "#DDF6FF", opacity: interpolate(f - bem, [8, 14], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) * mo, textShadow: "0 2px 8px rgba(0,0,0,0.8)" }}>BIM Estates Management</div>
+      </Sequence>
+      <NhomThe y={880} soFrame={dai} rong={780} the={[
+        { tu: o(35.45) - b, bieuTuong: "🏢", nhan: "Quản lý hạng mục của tòa nhà", chinh: "Tiện ích chung", mau: "ngoc" },
+        { tu: o(37.46) - b, bieuTuong: "🔑", nhan: "Căn hộ của mình", chinh: "Giao lại cho khách", mau: "dao" },
+      ]} />
+      <div style={{ position: "absolute", top: 1610, left: 0, right: 0, textAlign: "center", fontFamily: "sans-serif", fontSize: 26, color: "rgba(255,255,255,0.75)", opacity: mo }}>Nguồn: thông tin dự án Aria Bay (kipland.vn)</div>
+    </AbsoluteFill>
+  );
+};
 
 type Cum = { chu: string; tu: number; den: number };
 const PHU_DE = (loiNoi as { phuDe: Cum[] }).phuDe;
@@ -122,6 +163,11 @@ export const GoiDienTuVan: React.FC = () => {
           <Video src={staticFile(NGUON + "lam-viec.mp4")} muted />
         </Sequence>
       </NenPunch>
+      {BROLL.map((c, i) => (
+        <Sequence key={`b${i}`} from={o(c.tu)} durationInFrames={o(c.den) - o(c.tu)} name={`Trám ${c.file}`}>
+          <CanhTram file={c.file} nguon={c.nguon} dai={o(c.den) - o(c.tu)} />
+        </Sequence>
+      ))}
       <LopTren />
 
       {/* Chữ đoạn teaser */}
