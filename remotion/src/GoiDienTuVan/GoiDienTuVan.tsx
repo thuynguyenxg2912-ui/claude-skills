@@ -39,10 +39,10 @@ const CUE: Cue[] = [
   {
     loai: "the", tu: 30.29, den: 40.6, diem: [30.29, 35.45, 37.46, 39.28],
     render: (b) => (
-      <NhomThe y={1110} soFrame={o(40.6) - o(30.29)} the={[
+      <NhomThe y={1080} soFrame={o(40.6) - o(30.29)} the={[
         { tu: 0, bieuTuong: "🏢", nhan: "Đơn vị quản lý của chủ đầu tư", chinh: "Tiện ích chung", mau: "ngoc" },
         { tu: o(37.46) - b, bieuTuong: "🔑", nhan: "Căn hộ của mình", chinh: "Giao lại cho khách", mau: "dao" },
-      ]} rong={620} />
+      ]} rong={760} />
     ),
   },
   { loai: "nhan", tu: 40.66, den: 45.0, tren: "Khách hàng có quyền", chinh: "Quản lý\nvận hành", co: 112 },
@@ -52,8 +52,8 @@ const CUE: Cue[] = [
   {
     loai: "the", tu: 78.36, den: 84.4, diem: [79.67, 81.68, 82.83],
     render: (b) => (
-      <NhomThe y={1100} soFrame={o(84.4) - b} hang rong={430}
-        tieuDe={{ tu: o(79.67) - b, chu: "Thuê bên thứ 3 · hoặc tự cho thuê" }}
+      <NhomThe y={1100} soFrame={o(84.4) - b} hang rong={470}
+        tieuDe={{ tu: o(79.67) - b, chu: "Có thể thuê bên thứ 3" }}
         the={[
           { tu: o(81.68) - b, bieuTuong: "📅", nhan: "Một là", chinh: "Theo tháng", mau: "ngoc" },
           { tu: o(82.83) - b, bieuTuong: "🌙", nhan: "Hai là", chinh: "Theo đêm", mau: "dao" },

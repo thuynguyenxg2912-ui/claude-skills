@@ -75,14 +75,14 @@ export const TheKinh: React.FC<{ the: The; rong?: number }> = ({ the, rong = 440
   const t = interpolate(f, [the.tu, the.tu + 9], [0, 1], { ...kep, easing: Easing.out(Easing.cubic) });
   return (
     <div style={{
-      width: rong, padding: "22px 26px 24px", borderRadius: 26, boxSizing: "border-box",
+      width: rong, padding: "26px 30px 28px", borderRadius: 30, boxSizing: "border-box",
       background: "rgba(20,24,30,0.42)", backdropFilter: "blur(16px)", border: "2px solid rgba(255,255,255,0.75)",
       boxShadow: "0 10px 30px rgba(0,0,0,0.35)", textAlign: "center",
       opacity: t, translate: `0 ${(1 - t) * 40}px`, filter: `blur(${(1 - t) * 6}px)`,
     }}>
-      {the.bieuTuong ? <div style={{ fontSize: 50, lineHeight: 1, marginBottom: 8 }}>{the.bieuTuong}</div> : null}
-      <div style={{ fontFamily: bvp, fontWeight: 500, fontSize: 34, color: "#FFFFFF", lineHeight: 1.25 }}>{the.nhan}</div>
-      <div style={{ fontFamily: bvp, fontWeight: 800, fontSize: 50, lineHeight: 1.2, marginTop: 6, ...toMau(the.mau === "dao" ? "linear-gradient(180deg,#FFD7B0,#F59A5C)" : "linear-gradient(180deg,#B8FFF0,#3FD1B8)") }}>{the.chinh}</div>
+      {the.bieuTuong ? <div style={{ fontSize: 64, lineHeight: 1, marginBottom: 10 }}>{the.bieuTuong}</div> : null}
+      <div style={{ fontFamily: bvp, fontWeight: 500, fontSize: 42, color: "#FFFFFF", lineHeight: 1.25 }}>{the.nhan}</div>
+      <div style={{ fontFamily: bvp, fontWeight: 800, fontSize: 66, lineHeight: 1.2, marginTop: 6, ...toMau(the.mau === "dao" ? "linear-gradient(180deg,#FFD7B0,#F59A5C)" : "linear-gradient(180deg,#B8FFF0,#3FD1B8)") }}>{the.chinh}</div>
     </div>
   );
 };
