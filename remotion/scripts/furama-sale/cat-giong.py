@@ -5,14 +5,17 @@ import json, subprocess, sys, re
 
 N = "public/nguon/furama-sale/"
 # (clip, từ giây, đến giây) — clip None = khoảng câm (đoạn 2 kịch bản không có lời, dùng cảnh trám + chữ)
-DOAN = [("c1", 0.70, 8.30), (None, 0, 5.5), ("c8", 0.00, 6.45), ("c8", 6.66, 17.25), ("c9", 0.25, 6.45), ("c10", 0.00, 7.00)]
+# Mốc cắt đặt đúng biên khung hình (bội số 1/30 s) để hình và tiếng luôn dài bằng nhau, không trôi tiếng.
+DOAN = [("c1", 0.70, 8.30), (None, 0, 5.5), ("c8", 0.00, 6.40 + 1 / 30), ("c8", 6.60 + 2 / 30, 17.25 + 1 / 60), ("c9", 0.20 + 1 / 30, 6.40 + 1 / 30), ("c10", 0.00, 7.00)]
+DOAN = [(c, round(a * 30) / 30, round(b * 30) / 30) for c, a, b in DOAN]
+TRE_RNNOISE = 0.021  # RNNoise trả giọng chậm ~21 ms (đo bằng tương quan đường bao với tiếng gốc) → đọc sớm lên bù lại
 SUA = {"Thủy": "Thuý", "hởi": "hời", "bước": "buốt", "%": "%"}
 
 # 1) hình
 vf, va, ins = "", "", []
 for i, (c, a, b) in enumerate(DOAN):
-    if c is None:  # khoảng câm: lấy tiếp hình c1 (bị cảnh trám che hết)
-        c, a, b = "c1", 8.30, 8.30 + b
+    if c is None:  # khoảng câm: hình đệm lấy từ c2 (đủ dài; bị cảnh trám che hết)
+        c, a, b = "c2", 0.0, b
     if c + ".mp4" not in ins: ins.append(c + ".mp4")
     k = ins.index(c + ".mp4")
     vf += f"[{k}:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];"
@@ -29,7 +32,7 @@ for i, (c, a, b) in enumerate(DOAN):
         af += f"anullsrc=r=48000:cl=mono,atrim=0:{b}[a{i}];"; continue
     if c not in ins: ins.append(c)
     k = ins.index(c); d = b - a
-    af += f"[{k}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}];"
+    af += f"[{k}:a]atrim={a + TRE_RNNOISE:.4f}:{b + TRE_RNNOISE:.4f},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}];"
 af += "".join(f"[a{i}]" for i in range(len(DOAN))) + f"concat=n={len(DOAN)}:v=0:a=1,"
 af += "highpass=f=90,lowpass=f=12000,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9[a]"
 cmd = ["ffmpeg", "-v", "error", "-y"]

@@ -3,7 +3,7 @@
 // + bộ PC01–PC40 (PC15 ghim vị trí, PC05 số lớn, PC11 bong bóng tin nhắn).
 // Nguồn: public/nguon/furama-sale/ — c1..c12.mp4 (bản 1080×1920 30fps không tiếng từ 12 clip DJI người dùng gửi),
 // lam-viec.mp4 + giong.wav = lời nói ghép từ c1, c8, c9, c10 (scripts/furama-sale/cat-giong.py), giọng đã tách khỏi tiếng
-// hội trường (Demucs → RNNoise). Đoạn 2 của kịch bản không có lời quay → cảnh trám + chữ (7,6–13,1 s).
+// hội trường (Demucs → RNNoise). bien.mp4 = flycam đường ven biển Võ Nguyên Giáp (người dùng gửi thêm, 576×1024 phóng lên). Đoạn 2 của kịch bản không có lời quay → cảnh trám + chữ (7,6–13,1 s).
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
@@ -31,8 +31,10 @@ const BROLL: { clip: string; tu: number; den: number; tuClip: number; zoom?: [nu
   { clip: "c5", tu: 10.6, den: 11.9, tuClip: 1.0 },
   { clip: "c12", tu: 11.9, den: 13.1, tuClip: 1.5 },
   { clip: "c11", tu: 16.02, den: 19.55, tuClip: 0.5 }, // kết hợp mua sắm và nghỉ dưỡng
+  { clip: "bien", tu: 23.27, den: 26.73, tuClip: 2.0, zoom: [1.0, 1.07] }, // flycam đường ven biển Võ Nguyên Giáp — cung đường tỷ đô, nắng vẫn đẹp
   { clip: "c3", tu: 26.73, den: 30.14, tuClip: 12.0 }, // nhiều lễ hội đến cuối năm
   { clip: "c2", tu: 33.69, den: 36.34, tuClip: 12.0 }, // tranh thủ ra săn sale
+  { clip: "bien", tu: 37.34, den: 39.8, tuClip: 14.0, zoom: [1.08, 1.0] }, // không gian nghỉ dưỡng trên cung đường tỷ đô
 ];
 
 const CanhTram: React.FC<{ clip: string; tuClip: number; dai: number; zoom?: [number, number] }> = ({ clip, tuClip, dai, zoom = [1, 1.06] }) => {
@@ -73,7 +75,7 @@ const CUE: Cue[] = [
 // đẩy cận phần nói trước máy, xen khung thường (~3–5 s đổi một lần)
 const NHIP: [number, number, number][] = [
   [2.44, 5.04, 1.1], [13.1, 16.02, 1.12], [20.89, 23.27, 1.16], [30.14, 31.37, 1.08], [31.37, 33.69, 1.18],
-  [37.34, 39.8, 1.12], [41.18, 43.34, 1.2],
+  [41.18, 43.34, 1.2],
 ];
 const HIEU_UNG: HieuUngNen[] = NHIP.map(([a, b, z]) => ({ tu: o(a), den: o(b), zoom: z, mat: MAT, dich: [0.5, 0.34] as [number, number] }));
 

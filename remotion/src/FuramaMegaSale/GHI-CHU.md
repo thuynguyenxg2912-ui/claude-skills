@@ -1,9 +1,10 @@
-# Video "Săn sale hàng hiệu trong resort 5 sao — Đà Nẵng Holiday Mega Sale 2026" — ghi chú dựng (v1, 05/12/2026)
+# Video "Săn sale hàng hiệu trong resort 5 sao — Đà Nẵng Holiday Mega Sale 2026" — ghi chú dựng (v2, 05/12/2026)
 
 **Nguồn:** 12 clip DJI trong thư mục Drive người dùng gửi (dọc 1728×3072, 60 fps).
 - Lời nói dùng: c1 (đoạn 1, trước băng rôn Mega Sale), c8 (đoạn 3, lần nói trọn vẹn nhất), c9 + c10 (đoạn 4).
 - Bỏ: c6, c7 (lần nói hỏng / nói lại: "Lại, lại, lại", "Bị lỗi rồi"), câu "Ok ok!" cuối c1.
 - **Đoạn 2 kịch bản** ("Ngay lúc này, Đà Nẵng Holiday Mega Sale 2026… 300 thương hiệu… vào cửa miễn phí") **không có lần quay nào** → làm thành 5,5 s cảnh trám + chữ (không lời, nhạc nâng lên).
+- Cảnh biển: `bien-goc.mp4` (người dùng gửi thêm vào Drive, flycam đường ven biển Võ Nguyên Giáp, 576×1024 → phóng lên 1080×1920 thành `bien.mp4`).
 - Cảnh trám: c2, c3 (hội trường đông), c4 (băng rôn UP TO 70% OFF + thương hiệu), c5 (ALDO sale 50%), c11 (KRIK 99K), c12 (PRANO).
 
 **Khuôn:** phong cách kênh mẫu @thaytranduc (phụ đề HOA condensed, keyword kem → cam, tiêu đề kim loại xanh) + PC15 (ghim vị trí), PC05 (số lớn), PC11 (bong bóng tin nhắn). Tiêu đề lớn chỉ trong 10 giây đầu.
@@ -18,15 +19,25 @@
 | 7,6–13,1 | Băng rôn 70% (c4) → hội trường (c2) → ALDO (c5) → PRANO (c12), không lời | "Đà Nẵng Holiday / MEGA SALE 2026", ghim "Furama Resort · Đà Nẵng", "Hơn 300+ thương hiệu lớn", "Vào cửa / MIỄN PHÍ" |
 | 13,1–16,0 | Thuý nói (quầy KRIK) | "Không chỉ / HÀNG HIỆU GIÁ HỜI" |
 | 16,0–19,6 | Quầy KRIK 99K, đông khách (c11) | "Mua sắm + / NGHỈ DƯỠNG" |
-| 19,6–26,7 | Thuý nói | "Nhiều nơi / RÉT BUỐT, Ô NHIỄM", ghim "Cung đường tỷ đô · Nắng vẫn đẹp" |
+| 19,6–23,3 | Thuý nói | "Nhiều nơi / RÉT BUỐT, Ô NHIỄM" |
+| 23,3–26,7 | Flycam đường ven biển Võ Nguyên Giáp | Ghim "Cung đường tỷ đô · Nắng vẫn đẹp" |
 | 26,7–30,1 | Hội trường (c3) | "Lễ hội liên tục / ĐẾN CUỐI NĂM" |
 | 30,1–33,7 | Thuý nói (quầy Coolmate) | "Chỉ đến hết / 6/12" |
 | 33,7–36,3 | Hội trường đèn chùm (c2) | "Tranh thủ / SĂN SALE NHÉ" |
-| 36,3–43,3 | Thuý nói | "Không gian nghỉ dưỡng / CUNG ĐƯỜNG TỶ ĐÔ", bong bóng "Comment bên dưới để nhận thông tin" |
+| 36,3–37,3 | Thuý nói | — |
+| 37,3–39,8 | Flycam đường ven biển | "Không gian nghỉ dưỡng / CUNG ĐƯỜNG TỶ ĐÔ" |
+| 39,8–43,3 | Thuý nói | Bong bóng "Comment bên dưới để nhận thông tin" |
 
 ## Lời nói — chữ máy nghe đã sửa (Thuý nghe lại giúp)
 Nhận giọng bằng Whisper large-v3. Đã sửa: "Thủy" → "Thuý", "giá hởi" → "giá hời", "rét bước" → "rét buốt".
 Lời nói thật khác kịch bản một chút (phụ đề theo lời nói thật): "đến hết ngày 6 tháng 12" (không có "ngày mai"); "comment xuống bên dưới để em… gửi thông tin" thay cho "nhắn cho mình".
+
+## Sửa ở v2 (người dùng báo "miệng không khớp lời")
+- **Lỗi v1:** khoảng câm 5,5 s (đoạn 2) lấy hình đệm từ c1 8,3 s trở đi, nhưng c1 chỉ dài 11,2 s → hình đệm chỉ được 2,9 s, hình nói ngắn hơn tiếng 2,5 s → từ giây 7,6 trở đi miệng chạy trước lời. Đã đổi hình đệm sang c2 (đủ dài).
+- Mọi mốc cắt đặt đúng biên khung hình (bội số 1/30 s) để hình và tiếng dài bằng nhau (1300 khung = 43,33 s).
+- RNNoise trả giọng chậm ~21 ms → đọc sớm lên 21 ms để bù.
+- Đã đo lại: giọng trong bản dựng khớp tiếng gốc của máy quay từng đoạn, lệch ≤ 3 ms.
+- **Bài học:** đoạn đệm phải kiểm độ dài clip nguồn; sau khi ghép luôn so số khung hình với độ dài tiếng.
 
 ## Âm thanh
 Theo yêu cầu tách tiếng bên ngoài: giọng tách bằng mô hình **Demucs htdemucs** (tách giọng khỏi nhạc / nền hội trường) rồi **RNNoise** (bỏ tiếng ồn, đám đông còn sót). Đo ở chỗ ngừng nói: nền từ −24 dB còn khoảng −77 dB. Cảnh trám tắt tiếng gốc. Nhạc nền lo-fi tự tổng hợp (`scripts/nhac/tao-nhac-nen.py`, 100 bpm), thấp hơn giọng ~13 dB, nâng lên ở đoạn không lời. SFX bộ sfx-mau ở điểm cắt và lúc chữ hiện. Cả bài −14 LUFS.
