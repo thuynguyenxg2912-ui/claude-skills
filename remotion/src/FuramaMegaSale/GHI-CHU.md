@@ -1,4 +1,4 @@
-# Video "Săn sale hàng hiệu trong resort 5 sao — Đà Nẵng Holiday Mega Sale 2026" — ghi chú dựng (v2, 05/12/2026)
+# Video "Săn sale hàng hiệu trong resort 5 sao — Đà Nẵng Holiday Mega Sale 2026" — ghi chú dựng (v3, 05/12/2026)
 
 **Nguồn:** 12 clip DJI trong thư mục Drive người dùng gửi (dọc 1728×3072, 60 fps).
 - Lời nói dùng: c1 (đoạn 1, trước băng rôn Mega Sale), c8 (đoạn 3, lần nói trọn vẹn nhất), c9 + c10 (đoạn 4).
@@ -39,6 +39,15 @@ Lời nói thật khác kịch bản một chút (phụ đề theo lời nói th
 - Đã đo lại: giọng trong bản dựng khớp tiếng gốc của máy quay từng đoạn, lệch ≤ 3 ms.
 - **Bài học:** đoạn đệm phải kiểm độ dài clip nguồn; sau khi ghép luôn so số khung hình với độ dài tiếng.
 
+## Sửa ở v3 (người dùng báo "video cứ giật giật")
+Đo độ khác giữa các khung liên tiếp, tìm ra 3 nguyên nhân:
+1. **Clip gốc DJI tự đứng hình** vài chỗ 0,2–0,9 s (c2 6,42–6,72 / 11,60–12,02; c3 2,58–3,47 / 9,20–10,12 / 12,28–12,50; c4 4,35–4,58 / 8,57–8,92; c5 6,12–6,63). v2 cắt trúng c3 12,3 s (cảnh giây 27) và c2 11,6–12 s (cảnh giây 34).
+2. **Cảnh trám cầm tay lia nhanh**, hạ 60 → 30 fps nên càng giật.
+3. Mỗi cảnh trám được tua tới giữa clip → khung đầu bị lặp.
+
+Cách sửa (`scripts/furama-sale/lam-tram.py`, danh sách `tram.json`): chống rung vidstab 2 lượt từ bản gốc 60 fps; cảnh cầm tay chạy chậm 0,5× (60 khung gốc → 30 khung đầu ra, mượt); cắt sẵn từng cảnh thành file riêng phát từ khung 0; né mọi chỗ đứng hình; zoom trôi của cảnh trám giảm còn 1 → 1,03. Phần nói (c1, c8, c9, c10) chống rung nhẹ, giữ tốc độ thật nên vẫn khớp tiếng.
+**Bài học:** trước khi chọn cảnh trám, quét clip gốc tìm chỗ đứng hình; cảnh cầm tay quay 60 fps nên dùng chậm 0,5×.
+
 ## Âm thanh
 Theo yêu cầu tách tiếng bên ngoài: giọng tách bằng mô hình **Demucs htdemucs** (tách giọng khỏi nhạc / nền hội trường) rồi **RNNoise** (bỏ tiếng ồn, đám đông còn sót). Đo ở chỗ ngừng nói: nền từ −24 dB còn khoảng −77 dB. Cảnh trám tắt tiếng gốc. Nhạc nền lo-fi tự tổng hợp (`scripts/nhac/tao-nhac-nen.py`, 100 bpm), thấp hơn giọng ~13 dB, nâng lên ở đoạn không lời. SFX bộ sfx-mau ở điểm cắt và lúc chữ hiện. Cả bài −14 LUFS.
 
@@ -48,9 +57,11 @@ Theo yêu cầu tách tiếng bên ngoài: giọng tách bằng mô hình **Demu
 python -m demucs --two-stems=vocals -n htdemucs -o tam public/nguon/furama-sale/c8-tieng.wav
 ffmpeg -i tam/htdemucs/c8-tieng/vocals.wav -ar 48000 -ac 1 tam/v8.wav
 python scripts/am-thanh/tach-giong.py tam/v8.wav public/nguon/furama-sale/c8-giong-tach.wav
+# chống rung + cắt sẵn cảnh trám (tạo tram/*.mp4 và cN-on.mp4)
+python scripts/furama-sale/lam-tram.py
 # ghép lời + phụ đề, rồi xuất
 python scripts/furama-sale/cat-giong.py scripts/furama-sale/phien-am.json
-node scripts/xuat.mjs FuramaMegaSale out/furama-mega-sale-v1.mp4 --lufs -14
-node scripts/xuat.mjs FuramaMegaSale-KhongNhac out/furama-mega-sale-v1-khong-nhac.mp4 --lufs -14
+node scripts/xuat.mjs FuramaMegaSale out/furama-mega-sale-v3.mp4 --lufs -14
+node scripts/xuat.mjs FuramaMegaSale-KhongNhac out/furama-mega-sale-v3-khong-nhac.mp4 --lufs -14
 ```
 (Máy chạy sau proxy: đặt `REMOTION_BROWSER=<đường dẫn chrome có sẵn>` để trình duyệt tin chứng chỉ khi tải font.)
