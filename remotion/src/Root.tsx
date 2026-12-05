@@ -4,12 +4,15 @@ import { DEMO_FPS, DEMO_FRAMES, KeywordSfxDemo } from "./sfx/KeywordSfxDemo";
 import { DEMO2_FPS, DEMO2_FRAMES, KeywordSfxDemo2 } from "./sfx/KeywordSfxDemo2";
 import { KeywordKitCompositions } from "./keyword-kit/Compositions";
 import { FPS as GDTV_FPS, GoiDienTuVan, TONG_FRAME as GDTV_FRAMES } from "./GoiDienTuVan/GoiDienTuVan";
+import { FPS as HADL_FPS, HoiAnDenLong, HoiAnDenLongKhongNhac, TONG_FRAME as HADL_FRAMES } from "./HoiAnDenLong/HoiAnDenLong";
 import { BST_FPS, BST_FRAMES, BoSuuTapPhongCach } from "./keyword-mix/BoSuuTap";
 
 // Mỗi video mới: tạo thư mục src/<TenVideo>/ rồi đăng ký thêm một <Composition> ở đây.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="HoiAnDenLong" component={HoiAnDenLong} durationInFrames={HADL_FRAMES} fps={HADL_FPS} width={1080} height={1920} />
+      <Composition id="HoiAnDenLong-KhongNhac" component={HoiAnDenLongKhongNhac} durationInFrames={HADL_FRAMES} fps={HADL_FPS} width={1080} height={1920} />
       <Composition id="GoiDienTuVan" component={GoiDienTuVan} durationInFrames={GDTV_FRAMES} fps={GDTV_FPS} width={1080} height={1920} />
       <KeywordKitCompositions />
       <Composition id="PhongCach-BoSuuTap" component={BoSuuTapPhongCach} durationInFrames={BST_FRAMES} fps={BST_FPS} width={1080} height={1920} />
