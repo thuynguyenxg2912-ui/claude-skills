@@ -31,7 +31,7 @@ Nhận giọng bằng Whisper (turbo + large-v3, soát chéo). Đã sửa theo �
 - Tên: viết "Thuý".
 
 ## Âm thanh
-Giọng lọc ồn nhẹ, nén nhẹ. Nhạc nền lo-fi tự tổng hợp (không bản quyền bên thứ ba), thấp hơn giọng ~13 dB. Âm hiệu ứng lấy từ bộ sfx-mau ở điểm cắt cảnh và lúc chữ hiện. Cả bài chuẩn −14 LUFS. Bản không nhạc để thêm nhạc trong app TikTok.
+**v2 (theo yêu cầu "tách âm thanh bên ngoài"):** giọng được tách khỏi tiếng phố, gió, đám đông bằng RNNoise (`scripts/am-thanh/tach-giong.py`), cắt rền trầm dưới 100 Hz, nén nhẹ; cảnh trám tắt tiếng gốc. v1 chỉ lọc ồn nhẹ. Nhạc nền lo-fi tự tổng hợp (không bản quyền bên thứ ba), thấp hơn giọng ~13 dB. Âm hiệu ứng lấy từ bộ sfx-mau ở điểm cắt cảnh và lúc chữ hiện. Cả bài chuẩn −14 LUFS. Bản không nhạc để thêm nhạc trong app TikTok.
 
 ## Caption gợi ý
 Tối cuối tuần ở Hội An, chỉ 30 phút từ Đà Nẵng 🏮
@@ -42,6 +42,7 @@ Cuối năm này anh chị muốn tìm nơi dừng chân, nghỉ dưỡng thì g
 
 ## Dựng lại
 ```
+python scripts/am-thanh/tach-giong.py public/nguon/hoi-an-den-long/c6-tieng.wav public/nguon/hoi-an-den-long/c6-giong-tach.wav
 python scripts/hoi-an/cat-giong.py <phien-am-large-v3.json>   # cắt giọng + sinh phụ đề
-node scripts/xuat.mjs HoiAnDenLong out/hoi-an-den-long-v2.mp4 --lufs -14
+node scripts/xuat.mjs HoiAnDenLong out/hoi-an-den-long-v3.mp4 --lufs -14
 ```

@@ -17,14 +17,15 @@ vf += "".join(f"[v{i}]" for i in range(len(GIU))) + f"concat=n={len(GIU)}:v=1:a=
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", N + "c6.mp4", "-filter_complex", vf, "-map", "[v]",
                 "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-pix_fmt", "yuv420p", "-r", "30", N + "lam-viec.mp4"], check=True)
 
-# 2) tiếng: ghép đoạn (vào/ra 15 ms chống tiếng bụp), lọc ồn nhẹ, nén nhẹ, chuẩn −16 LUFS
+# 2) tiếng: dùng giọng đã tách khỏi tiếng bên ngoài (scripts/am-thanh/tach-giong.py → c6-giong-tach.wav),
+#    ghép đoạn (vào/ra 15 ms chống tiếng bụp), cắt rền trầm, nén nhẹ, chuẩn −16 LUFS
 af = ""
 for i, (a, b) in enumerate(GIU):
     d = b - a
     af += f"[0:a]atrim={a}:{b},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={d - 0.015:.3f}:d=0.015[a{i}];"
 af += "".join(f"[a{i}]" for i in range(len(GIU))) + f"concat=n={len(GIU)}:v=0:a=1,"
-af += "highpass=f=90,lowpass=f=12000,afftdn=nr=10:nf=-30,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9[a]"
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", N + "c6-tieng.wav", "-filter_complex", af, "-map", "[a]",
+af += "highpass=f=100,lowpass=f=12000,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9[a]"
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", N + "c6-giong-tach.wav", "-filter_complex", af, "-map", "[a]",
                 "-ar", "48000", "-ac", "2", N + "giong.wav"], check=True)
 
 # 3) phụ đề cụm (giây nguồn), ngắt theo dấu câu hoặc tối đa 6 chữ
