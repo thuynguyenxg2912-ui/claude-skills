@@ -1,4 +1,6 @@
-# Tách giọng nói khỏi tiếng bên ngoài (ồn phố, gió, đám đông) bằng RNNoise — mô hình tích hợp sẵn trong gói pyrnnoise,
+# Tách giọng nói khỏi tiếng bên ngoài (ồn phố, gió, đám đông) bằng RNNoise. Sạch hơn nữa: chạy Demucs
+# (python -m demucs --two-stems=vocals -n htdemucs) trước, lấy vocals.wav đổi về 48 kHz rồi mới đưa vào đây.
+# — mô hình tích hợp sẵn trong gói pyrnnoise,
 # chạy trên máy, không cần tải thêm.  pip install pyrnnoise soundfile jinja2
 #   python scripts/am-thanh/tach-giong.py <vao.wav> <ra.wav> [so-luot=1]
 # Vào: WAV 48 kHz (mono hoặc stereo). Ra: WAV 48 kHz mono chỉ còn giọng. 2 lượt sạch hơn nhưng dễ méo giọng hơn.

@@ -30,13 +30,15 @@ const hinh = path.join(tam, "hinh.mp4");
 const tieng = path.join(tam, "tieng.wav");
 // Windows: npx là file .cmd nên phải qua shell → tự đặt ngoặc kép cho từng tham số
 const q = (s) => (/[\s"&|<>^]/.test(s) ? `"${s.replace(/"/g, '\\"')}"` : s);
+// REMOTION_BROWSER=<đường dẫn chrome>: dùng trình duyệt có sẵn trên máy (vd máy chạy sau proxy cần tin chứng chỉ riêng)
+const trinhDuyet = process.env.REMOTION_BROWSER ? [`--browser-executable=${process.env.REMOTION_BROWSER}`] : [];
 const chay = (cmd, a) =>
   process.platform === "win32"
     ? execFileSync([cmd, ...a].map(q).join(" "), { stdio: "inherit", shell: true })
     : execFileSync(cmd, a, { stdio: "inherit" });
 
-chay("npx", ["remotion", "render", comp, hinh, `--crf=${crf}`, "--muted", "--log=error"]);
-chay("npx", ["remotion", "render", comp, tieng, "--codec=wav", "--log=error"]);
+chay("npx", ["remotion", "render", comp, hinh, `--crf=${crf}`, "--muted", "--log=error", ...trinhDuyet]);
+chay("npx", ["remotion", "render", comp, tieng, "--codec=wav", "--log=error", ...trinhDuyet]);
 const af = lufs ? ["-af", `loudnorm=I=${lufs}:TP=-1.5:LRA=11`, "-ar", "48000"] : [];
 chay("ffmpeg", ["-y", "-v", "error", "-i", hinh, "-i", tieng, "-map", "0:v", "-map", "1:a", "-c:v", "copy", ...af, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out]);
 rmSync(tam, { recursive: true, force: true });

@@ -5,12 +5,15 @@ import { DEMO2_FPS, DEMO2_FRAMES, KeywordSfxDemo2 } from "./sfx/KeywordSfxDemo2"
 import { KeywordKitCompositions } from "./keyword-kit/Compositions";
 import { FPS as GDTV_FPS, GoiDienTuVan, TONG_FRAME as GDTV_FRAMES } from "./GoiDienTuVan/GoiDienTuVan";
 import { FPS as HADL_FPS, HoiAnDenLong, HoiAnDenLongKhongNhac, TONG_FRAME as HADL_FRAMES } from "./HoiAnDenLong/HoiAnDenLong";
+import { FPS as FMS_FPS, FuramaMegaSale, FuramaMegaSaleKhongNhac, TONG_FRAME as FMS_FRAMES } from "./FuramaMegaSale/FuramaMegaSale";
 import { BST_FPS, BST_FRAMES, BoSuuTapPhongCach } from "./keyword-mix/BoSuuTap";
 
 // Mỗi video mới: tạo thư mục src/<TenVideo>/ rồi đăng ký thêm một <Composition> ở đây.
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="FuramaMegaSale" component={FuramaMegaSale} durationInFrames={FMS_FRAMES} fps={FMS_FPS} width={1080} height={1920} />
+      <Composition id="FuramaMegaSale-KhongNhac" component={FuramaMegaSaleKhongNhac} durationInFrames={FMS_FRAMES} fps={FMS_FPS} width={1080} height={1920} />
       <Composition id="HoiAnDenLong" component={HoiAnDenLong} durationInFrames={HADL_FRAMES} fps={HADL_FPS} width={1080} height={1920} />
       <Composition id="HoiAnDenLong-KhongNhac" component={HoiAnDenLongKhongNhac} durationInFrames={HADL_FRAMES} fps={HADL_FPS} width={1080} height={1920} />
       <Composition id="GoiDienTuVan" component={GoiDienTuVan} durationInFrames={GDTV_FRAMES} fps={GDTV_FPS} width={1080} height={1920} />
