@@ -23,26 +23,29 @@ const Y_PHU_DE = 1290;
 const Y_KEYWORD = 1210;
 
 // ---------- cảnh trám ----------
-const BROLL: { clip: string; tu: number; den: number; tuClip: number; zoom?: [number, number] }[] = [
-  { clip: "c2", tu: 0, den: 2.44, tuClip: 0.5, zoom: [1.14, 1.03] }, // hook: hội trường đông nghịt
+// Mỗi cảnh trám là 1 file cắt sẵn ở nguon/furama-sale/tram/ (scripts/furama-sale/lam-tram.py, danh sách ở tram.json):
+// đã chống rung, cảnh cầm tay chạy chậm 0,5× từ bản gốc 60 fps, tránh chỗ máy quay tự đứng hình; phát từ khung 0.
+const BROLL: { ten: string; tu: number; den: number; zoom?: [number, number] }[] = [
+  { ten: "t01-hook-c2", tu: 0, den: 2.44, zoom: [1.1, 1.02] }, // hook: hội trường đông nghịt
   // đoạn 2 kịch bản (không lời): băng rôn, hội trường, giày ALDO, PRANO
-  { clip: "c4", tu: 7.6, den: 9.0, tuClip: 0.3, zoom: [1.0, 1.08] },
-  { clip: "c2", tu: 9.0, den: 10.6, tuClip: 3.0 },
-  { clip: "c5", tu: 10.6, den: 11.9, tuClip: 1.0 },
-  { clip: "c12", tu: 11.9, den: 13.1, tuClip: 1.5 },
-  { clip: "c11", tu: 16.02, den: 19.55, tuClip: 0.5 }, // kết hợp mua sắm và nghỉ dưỡng
-  { clip: "bien", tu: 23.27, den: 26.73, tuClip: 2.0, zoom: [1.0, 1.07] }, // flycam đường ven biển Võ Nguyên Giáp — cung đường tỷ đô, nắng vẫn đẹp
-  { clip: "c3", tu: 26.73, den: 30.14, tuClip: 12.0 }, // nhiều lễ hội đến cuối năm
-  { clip: "c2", tu: 33.69, den: 36.34, tuClip: 12.0 }, // tranh thủ ra săn sale
-  { clip: "bien", tu: 37.34, den: 39.8, tuClip: 14.0, zoom: [1.08, 1.0] }, // không gian nghỉ dưỡng trên cung đường tỷ đô
+  { ten: "t02-bang-ron-c4", tu: 7.6, den: 9.0 },
+  { ten: "t03-hoi-truong-c2", tu: 9.0, den: 10.6 },
+  { ten: "t04-aldo-c5", tu: 10.6, den: 11.9 },
+  { ten: "t05-prano-c12", tu: 11.9, den: 13.1 },
+  { ten: "t06-krik-c11", tu: 16.02, den: 19.55 }, // kết hợp mua sắm và nghỉ dưỡng
+  { ten: "t07-bien", tu: 23.27, den: 26.73, zoom: [1.0, 1.05] }, // flycam đường ven biển Võ Nguyên Giáp — cung đường tỷ đô
+  { ten: "t08-hoi-truong-c3", tu: 26.73, den: 30.14 }, // nhiều lễ hội đến cuối năm
+  { ten: "t09-san-sale-c2", tu: 33.69, den: 36.34 }, // tranh thủ ra săn sale
+  { ten: "t10-bien", tu: 37.34, den: 39.8, zoom: [1.05, 1.0] }, // không gian nghỉ dưỡng trên cung đường tỷ đô
 ];
 
-const CanhTram: React.FC<{ clip: string; tuClip: number; dai: number; zoom?: [number, number] }> = ({ clip, tuClip, dai, zoom = [1, 1.06] }) => {
+// zoom chậm, rất nhẹ (mặc định 1 → 1,03) để không thêm cảm giác rung
+const CanhTram: React.FC<{ ten: string; dai: number; zoom?: [number, number] }> = ({ ten, dai, zoom = [1, 1.03] }) => {
   const f = useCurrentFrame();
   const z = interpolate(f, [0, dai], zoom, { extrapolateRight: "clamp" });
   return (
     <AbsoluteFill style={{ scale: String(z) }}>
-      <Video src={staticFile(NGUON + clip + ".mp4")} trimBefore={Math.round(tuClip * FPS)} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      <Video src={staticFile(NGUON + "tram/" + ten + ".mp4")} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
     </AbsoluteFill>
   );
 };
@@ -112,8 +115,8 @@ export const FuramaMegaSale: React.FC<{ nhac?: boolean }> = ({ nhac = true }) =>
         <Video src={staticFile(NGUON + "lam-viec.mp4")} muted />
       </NenPunch>
       {BROLL.map((b, i) => (
-        <Sequence key={`b${i}`} from={o(b.tu)} durationInFrames={o(b.den) - o(b.tu)} name={`Trám ${b.clip}`}>
-          <CanhTram clip={b.clip} tuClip={b.tuClip} dai={o(b.den) - o(b.tu)} zoom={b.zoom} />
+        <Sequence key={`b${i}`} from={o(b.tu)} durationInFrames={o(b.den) - o(b.tu)} name={`Trám ${b.ten}`}>
+          <CanhTram ten={b.ten} dai={o(b.den) - o(b.tu)} zoom={b.zoom} />
         </Sequence>
       ))}
       <LopTren />

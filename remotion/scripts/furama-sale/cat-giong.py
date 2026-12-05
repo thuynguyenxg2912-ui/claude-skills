@@ -11,13 +11,14 @@ DOAN = [(c, round(a * 30) / 30, round(b * 30) / 30) for c, a, b in DOAN]
 TRE_RNNOISE = 0.021  # RNNoise trả giọng chậm ~21 ms (đo bằng tương quan đường bao với tiếng gốc) → đọc sớm lên bù lại
 SUA = {"Thủy": "Thuý", "hởi": "hời", "bước": "buốt", "%": "%"}
 
-# 1) hình
+# 1) hình — dùng bản đã chống rung cN-on.mp4 (scripts/furama-sale/lam-tram.py), cùng tốc độ thật nên vẫn khớp tiếng
 vf, va, ins = "", "", []
 for i, (c, a, b) in enumerate(DOAN):
     if c is None:  # khoảng câm: hình đệm lấy từ c2 (đủ dài; bị cảnh trám che hết)
         c, a, b = "c2", 0.0, b
-    if c + ".mp4" not in ins: ins.append(c + ".mp4")
-    k = ins.index(c + ".mp4")
+    ten = c + (".mp4" if c == "c2" else "-on.mp4")
+    if ten not in ins: ins.append(ten)
+    k = ins.index(ten)
     vf += f"[{k}:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];"
 vf += "".join(f"[v{i}]" for i in range(len(DOAN))) + f"concat=n={len(DOAN)}:v=1:a=0[v]"
 cmd = ["ffmpeg", "-v", "error", "-y"]
