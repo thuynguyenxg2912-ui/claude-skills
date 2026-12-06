@@ -1,6 +1,6 @@
 // Video "Gọi điện tư vấn khách đầu tư căn hộ biển" — dựng theo phong cách kênh mẫu @thaytranduc
 // + bộ chữ PC01–PC40. Nguồn: public/nguon/goi-dien-tu-van/ (lam-viec.mp4 = bản 1080×1920 30fps không tiếng,
-// giong.wav = giọng đã lọc + chuẩn −16 LUFS, nhac-nen.wav = nhạc tự tổng hợp scripts/nhac/tao-nhac-nen.py).
+// giong.wav = giọng đã lọc + chuẩn −16 LUFS, nhac-nen-easy-lemon.wav = "Easy Lemon" Kevin MacLeod CC BY 4.0, chuẩn −16 LUFS).
 import React from "react";
 import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
@@ -226,8 +226,9 @@ export const GoiDienTuVan: React.FC = () => {
       <Sequence from={HOOK_DAI} durationInFrames={THAN_DAI} name="Giọng">
         <Audio src={staticFile(NGUON + "giong.wav")} volume={(f) => interpolate(f, [0, 3], [0, 1], { extrapolateRight: "clamp" })} />
       </Sequence>
-      <Audio src={staticFile(NGUON + "nhac-nen.wav")}
-        volume={(f) => 10 ** (-13 / 20) * interpolate(f, [0, 20, TONG_FRAME - 45, TONG_FRAME], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+      {/* Nhạc nền: "Easy Lemon" – Kevin MacLeod (incompetech.com), CC BY 4.0 → ghi credit ở caption khi đăng */}
+      <Audio src={staticFile(NGUON + "nhac-nen-easy-lemon.wav")}
+        volume={(f) => 10 ** (-11 / 20) * interpolate(f, [0, 20, TONG_FRAME - 45, TONG_FRAME], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       <AmMau diem={diemAm} fps={FPS} amLuongDb={-3} />
     </AbsoluteFill>
   );
