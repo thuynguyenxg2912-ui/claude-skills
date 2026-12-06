@@ -171,7 +171,30 @@
   "ten": "t26-thap-cao-c13",
   "clip": "c13",
   "tuGoc": 0.0,
-  "dai": 2.7,
+  "dai": 3.2,
+  "toc": 0.5
+ },
+ {
+  "ten": "t27-flycam-duong-bien",
+  "clip": "mo-dau",
+  "tuGoc": 22.0,
+  "dai": 3.32,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t28-flycam-dua",
+  "clip": "mo-dau",
+  "tuGoc": 34.2,
+  "dai": 1.54,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t29-thap-kinh-c10",
+  "clip": "c10",
+  "tuGoc": 36.0,
+  "dai": 1.78,
   "toc": 0.5
  }
 ]

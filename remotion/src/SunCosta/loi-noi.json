@@ -41,17 +41,12 @@
    "den": 62.4
   },
   {
-   "clip": "c15",
+   "clip": "c18",
    "tu": 62.4,
-   "den": 66.4
-  },
-  {
-   "clip": "ghi-am-comment",
-   "tu": 66.4,
-   "den": 71.6
+   "den": 74.8
   }
  ],
- "tong": 71.6,
+ "tong": 74.8,
  "phuDe": [
   {
    "chu": "Chỉ cách biển Mỹ Khê",
@@ -274,44 +269,49 @@
    "den": 62.39
   },
   {
-   "chu": "Nếu anh chị đang quan tâm",
-   "tu": 62.55,
-   "den": 63.65
+   "chu": "Nếu anh chị đang mong muốn",
+   "tu": 62.4,
+   "den": 63.46
   },
   {
-   "chu": "đến một dòng căn hộ ở mặt biển",
-   "tu": 63.65,
-   "den": 64.81
+   "chu": "sở hữu một dòng căn hộ",
+   "tu": 63.46,
+   "den": 64.5
   },
   {
-   "chu": "để có thể tạo sinh ra dòng tiền",
-   "tu": 64.81,
-   "den": 65.87
+   "chu": "bên cung đường biển tỷ đô",
+   "tu": 64.5,
+   "den": 65.72
   },
   {
-   "chu": "hàng tháng",
-   "tu": 65.87,
-   "den": 66.45
+   "chu": "để vừa có thể nghỉ dưỡng",
+   "tu": 65.72,
+   "den": 67.26
   },
   {
-   "chu": "Hãy comment xuống bên dưới",
-   "tu": 66.57,
-   "den": 67.77
+   "chu": "vừa tạo dòng tiền cho thuê lưu trú",
+   "tu": 67.26,
+   "den": 69.1
+  },
+  {
+   "chu": "thì hãy comment xuống bên dưới",
+   "tu": 69.1,
+   "den": 70.56
   },
   {
    "chu": "để em Thuý có cơ hội",
-   "tu": 67.77,
-   "den": 69.03
+   "tu": 70.56,
+   "den": 71.9
   },
   {
    "chu": "được hỗ trợ anh chị",
-   "tu": 69.03,
-   "den": 69.71
+   "tu": 71.9,
+   "den": 72.62
   },
   {
-   "chu": "lựa chọn dòng sản phẩm ưng ý",
-   "tu": 69.71,
-   "den": 71.39
+   "chu": "lựa chọn dòng sản phẩm ưng ý nhất",
+   "tu": 72.62,
+   "den": 74.6
   }
  ]
 }

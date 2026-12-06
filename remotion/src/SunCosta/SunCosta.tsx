@@ -8,6 +8,7 @@
 // bỏ khoảng câm "thời điểm nhận nhà" (không có lần quay), bong bóng comment hiện ngay lúc Thuý đang nói lời kêu gọi.
 // v3: thêm 2 đoạn ghi âm người dùng gửi: "Thuý nghĩ…" (trám biển đông người: flycam mo-dau + tiktok.mp4 trong Drive) và
 // "Hãy comment xuống bên dưới…" (kết video). Không còn đoạn câm.
+// v4: câu kêu gọi thay bằng bản trọn câu trong clip mới c18 (…nghỉ dưỡng, vừa tạo dòng tiền cho thuê lưu trú, thì hãy comment…).
 import React from "react";
 import { AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
@@ -54,9 +55,12 @@ const B: [string, number, number, number][] = [
   ["t17-flycam-bai-bien", 7, 0, 1.6], // "quỹ đất mặt biển khan hiếm" — flycam bãi biển
   ["t18-thap-pho-c11", 7, 1.6, 3.74], // "dự án đáng tiền"
   ["t19-thap-troi-c1", 7, 3.74, 99],
-  // ghi âm "Hãy comment xuống bên dưới…"
-  ["t25-bien-pho-tiktok", 9, 0, 2.6],
-  ["t26-thap-cao-c13", 9, 2.6, 99], // "sản sinh dòng tiền đều đặn"
+  // kêu gọi (c18, chỉ có giọng)
+  ["t27-flycam-duong-bien", 8, 0, 3.32], // "sở hữu căn hộ bên cung đường biển tỷ đô"
+  ["t28-flycam-dua", 8, 3.32, 4.86], // "vừa có thể nghỉ dưỡng"
+  ["t29-thap-kinh-c10", 8, 4.86, 6.64], // "vừa tạo dòng tiền cho thuê lưu trú"
+  ["t25-bien-pho-tiktok", 8, 6.64, 9.24], // "thì hãy comment xuống bên dưới"
+  ["t26-thap-cao-c13", 8, 9.24, 99], // "lựa chọn dòng sản phẩm ưng ý nhất" // "sản sinh dòng tiền đều đặn"
 ];
 const BROLL = B.map(([ten, d, a, b]) => {
   const tu = s(d, a);
@@ -124,13 +128,16 @@ const CUE: Cue[] = [
   { loai: "nhan", tu: s(6, 8.36), den: s(7, 0) - 0.05, tren: "Khách quốc tế", chinh: "Kín phòng\nquanh năm", co: 130, am: "result.positive" },
   { loai: "nhan", tu: s(7, 0.05), den: s(7, 1.6), tren: "Quỹ đất mặt biển", chinh: "Khan hiếm", co: 140 },
   { loai: "nhan", tu: s(7, 3.74), den: s(7, 5.97), tren: "Sản sinh", chinh: "Dòng tiền\nđều đặn", kieu: "kimloai", co: 130, am: "result.positive" },
-  { loai: "pc", ma: "PC11", tu: s(9, 0), den: loiNoi.tong, chu: { nhan: "Anh chị quan tâm?", chinh: "Comment xuống bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1560, am: "ui.panel", giu: true },
+  { loai: "nhan", tu: s(8, 1.5), den: s(8, 3.32), tren: "Cung đường biển", chinh: "Tỷ đô", kieu: "kimloai", co: 170, am: "title.major" },
+  { loai: "nhan", tu: s(8, 3.32), den: s(8, 4.86), tren: "Vừa", chinh: "Nghỉ dưỡng", co: 140 },
+  { loai: "nhan", tu: s(8, 4.86), den: s(8, 6.6), tren: "Vừa tạo dòng tiền", chinh: "Cho thuê\nlưu trú", kieu: "kimloai", co: 130, am: "result.positive" },
+  { loai: "pc", ma: "PC11", tu: s(8, 6.64), den: loiNoi.tong, chu: { nhan: "Anh chị quan tâm?", chinh: "Comment xuống bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1560, am: "ui.panel", giu: true },
 ];
 
 // đẩy cận phần nói trước máy
 const NHIP: [number, number, number][] = [
   [s(1, 3.67), s(1, 5.53), 1.12], [s(1, 9.09), s(2, 0), 1.16], [s(5, 0), s(5, 3.3), 1.08], [s(5, 3.3), s(5, 5.4), 1.16],
-  [s(5, 10.66), s(6, 0), 1.2], [s(8, 0), s(8, 2.0), 1.08], [s(8, 2.0), s(9, 0), 1.16],
+  [s(5, 10.66), s(6, 0), 1.2],
 ];
 const HIEU_UNG: HieuUngNen[] = NHIP.map(([a, b, z]) => ({ tu: o(a), den: o(b), zoom: z, mat: MAT, dich: [0.5, 0.34] as [number, number] }));
 

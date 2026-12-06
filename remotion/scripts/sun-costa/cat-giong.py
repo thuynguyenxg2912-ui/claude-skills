@@ -16,8 +16,7 @@ DOAN = [
     ("c8", 1.20, 14.80),   # 6 sold out 2 tuần, sở hữu còn 42 năm, câu hỏi tiềm năng
     ("ghi-am-thuy-nghi", 0.30, 11.10),  # 7 ghi âm người dùng gửi thêm: "Thuý nghĩ…" — trám cảnh biển đông người
     ("c16", 0.00, 5.97),   # 8 chỉ giọng: quỹ đất mặt biển khan hiếm, dòng tiền
-    ("c15", 0.67, 4.67),   # 9 kêu gọi (tới "hàng tháng")
-    ("ghi-am-comment", 0.75, 5.95),  # 10 ghi âm người dùng gửi thêm: "Hãy comment xuống bên dưới…"
+    ("c18", 0.00, 12.40),  # 9 kêu gọi trọn câu (clip mới trong Drive, máy để túi — chỉ giọng), thay c15 + ghi-am-comment
 ]
 DOAN = [(c, round(a * 30) / 30, round(b * 30) / 30) for c, a, b in DOAN]
 TRE_RNNOISE = 0.021
@@ -34,16 +33,17 @@ CUM = {
         ("nhưng đã sold out bảng hàng", 6), ("sau 2 tuần mở bán", 5), ("Với những loại hình căn hộ mặt biển", 8), ("có thời hạn sở hữu như thế này", 8),
         ("thì liệu thực sự có còn tiềm năng", 8), ("để các quý nhà đầu tư quan tâm?", 8)],
     7: [("Với quỹ đất mặt biển khan hiếm", 7), ("Thuý nhận thấy đây là dự án đáng tiền", 9), ("sản sinh dòng tiền đều đặn", 6), ("cho các quý nhà đầu tư", 6)],
-    8: [("Nếu anh chị đang quan tâm", 6), ("đến một dòng căn hộ ở mặt biển", 8), ("để có thể tạo sinh ra dòng tiền", 8), ("hàng tháng", 2)],
+    8: [("Nếu anh chị đang mong muốn", 6), ("sở hữu một dòng căn hộ", 6), ("bên cung đường biển tỷ đô", 6), ("để vừa có thể nghỉ dưỡng", 6),
+        ("vừa tạo dòng tiền cho thuê lưu trú", 8), ("thì hãy comment xuống bên dưới", 6), ("để em Thuý có cơ hội", 6), ("được hỗ trợ anh chị", 5),
+        ("lựa chọn dòng sản phẩm ưng ý nhất", 8)],
     6: [("Thuý nghĩ điều khiến quý khách hàng", 7), ("quan tâm nhất ở dự án này", 7), ("không chỉ là sự uy tín của chủ đầu tư", 10),
         ("mà là thời điểm nhận nhà", 6), ("dự án nằm ngay tâm điểm du lịch Mỹ Khê", 10), ("nơi lượng khách quốc tế", 5), ("lưu trú kín phòng quanh năm", 6)],
-    9: [("Hãy comment xuống bên dưới", 5), ("để em Thuý có cơ hội", 6), ("được hỗ trợ anh chị", 5), ("lựa chọn dòng sản phẩm ưng ý", 7)],
 }
 
 # 1) hình: A-roll đã chống rung cN-on.mp4; đoạn chỉ giọng / câm lấy hình đệm từ c2-on (bị cảnh trám che hết)
 vf, ins = "", []
 for i, (c, a, b) in enumerate(DOAN):
-    if c is None or c in ("c2", "c16") or c.startswith("ghi-am"):
+    if c is None or c in ("c2", "c16", "c18") or c.startswith("ghi-am"):
         c, a, b = "c2", 0.0, b - a
     ten = c + "-on.mp4"
     if ten not in ins: ins.append(ten)
@@ -73,7 +73,7 @@ pa = json.load(open(sys.argv[1]))
 phu, goc = [], 0.0
 for i, (c, a, b) in enumerate(DOAN):
     if c is not None and i in CUM:
-        tu = [w for s in pa[c[1:] if c[1:].isdigit() else c] for w in s["words"] if a < w["end"] <= b + 0.05]
+        tu = [w for s in pa[c if c in pa else c[1:]] for w in s["words"] if a < w["end"] <= b + 0.05]
         tong = sum(n for _, n in CUM[i])
         if tong != len(tu):
             sys.exit(f"Đoạn {i}: cụm cần {tong} từ, máy nghe {len(tu)}: {[w['word'] for w in tu]}")
