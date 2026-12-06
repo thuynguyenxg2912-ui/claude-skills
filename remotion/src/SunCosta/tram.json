@@ -1,0 +1,22 @@
+[
+ {"ten": "t01-bien-my-khe-c14", "clip": "c14", "tuGoc": 2.9, "dai": 2.6, "toc": 0.5},
+ {"ten": "t02-thap-c6", "clip": "c6", "tuGoc": 4.0, "dai": 1.87, "toc": 0.5},
+ {"ten": "t03-cat-noc-c10", "clip": "c10", "tuGoc": 9.0, "dai": 1.82, "toc": 0.5},
+ {"ten": "t04-du-an-c3", "clip": "c3", "tuGoc": 10.5, "dai": 1.64, "toc": 0.5},
+ {"ten": "t05-nga-tu-c7", "clip": "c7", "tuGoc": 3.0, "dai": 1.92, "toc": 0.5},
+ {"ten": "t06-hai-thap-c11", "clip": "c11", "tuGoc": 25.5, "dai": 3.8, "toc": 0.5},
+ {"ten": "t07-can-cau-c1", "clip": "c1", "tuGoc": 1.5, "dai": 1.78, "toc": 0.5},
+ {"ten": "t08-phan-tho-c2", "clip": "c2", "tuGoc": 14.5, "dai": 2.82, "toc": 0.5},
+ {"ten": "t09-cong-truong-c11", "clip": "c11", "tuGoc": 8.5, "dai": 1.85, "toc": 0.5},
+ {"ten": "t10-lap-kinh-c6", "clip": "c6", "tuGoc": 0.3, "dai": 1.56, "toc": 0.5},
+ {"ten": "t11-mat-kinh-c11", "clip": "c11", "tuGoc": 12.0, "dai": 1.56, "toc": 0.5},
+ {"ten": "t12-ban-giao-c2", "clip": "c2", "tuGoc": 26.8, "dai": 2.83, "toc": 0.5},
+ {"ten": "t13-sold-out-c3", "clip": "c3", "tuGoc": 4.5, "dai": 2.34, "toc": 0.5},
+ {"ten": "t14-can-ho-bien-c13", "clip": "c13", "tuGoc": 4.3, "dai": 2.7, "toc": 0.5},
+ {"ten": "t15-bien-c14", "clip": "c14", "tuGoc": 0.0, "dai": 2.3, "toc": 0.5},
+ {"ten": "t16-quang-truong-c13", "clip": "c13", "tuGoc": 7.5, "dai": 2.3, "toc": 0.5},
+ {"ten": "t17-duong-bien-c12", "clip": "c12", "tuGoc": 8.0, "dai": 1.6, "toc": 0.5},
+ {"ten": "t18-thap-pho-c11", "clip": "c11", "tuGoc": 30.0, "dai": 2.14, "toc": 0.5},
+ {"ten": "t19-thap-troi-c1", "clip": "c1", "tuGoc": 5.5, "dai": 2.23, "toc": 0.5},
+ {"ten": "t20-ket-duong-bien-c12", "clip": "c12", "tuGoc": 20.0, "dai": 2.8, "toc": 0.5}
+]

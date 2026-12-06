@@ -1,0 +1,262 @@
+{
+ "doan": [
+  {
+   "clip": "c4",
+   "tu": 0.0,
+   "den": 5.77
+  },
+  {
+   "clip": "c5",
+   "tu": 5.77,
+   "den": 15.8
+  },
+  {
+   "clip": "c2",
+   "tu": 15.8,
+   "den": 24.2
+  },
+  {
+   "clip": "c2",
+   "tu": 24.2,
+   "den": 29.2
+  },
+  {
+   "clip": "c2",
+   "tu": 29.2,
+   "den": 32.03
+  },
+  {
+   "clip": "c8",
+   "tu": 32.03,
+   "den": 45.63
+  },
+  {
+   "clip": null,
+   "tu": 45.63,
+   "den": 50.23
+  },
+  {
+   "clip": "c16",
+   "tu": 50.23,
+   "den": 56.2
+  },
+  {
+   "clip": "c15",
+   "tu": 56.2,
+   "den": 60.2
+  },
+  {
+   "clip": null,
+   "tu": 60.2,
+   "den": 63.0
+  }
+ ],
+ "tong": 63.0,
+ "phuDe": [
+  {
+   "chu": "Chỉ cách biển Mỹ Khê",
+   "tu": 0.18,
+   "den": 1.38
+  },
+  {
+   "chu": "đúng 3 phút di chuyển",
+   "tu": 1.38,
+   "den": 2.64
+  },
+  {
+   "chu": "đây là diện mạo",
+   "tu": 2.64,
+   "den": 3.42
+  },
+  {
+   "chu": "của tòa tháp 25 tầng",
+   "tu": 3.42,
+   "den": 4.62
+  },
+  {
+   "chu": "đang chuẩn bị được bàn giao",
+   "tu": 4.62,
+   "den": 5.8
+  },
+  {
+   "chu": "Khởi công từ tháng 5/2025",
+   "tu": 5.91,
+   "den": 7.67
+  },
+  {
+   "chu": "tới nay đã cất nóc xong xuôi",
+   "tu": 7.67,
+   "den": 9.51
+  },
+  {
+   "chu": "Cùng Thuý xem tiến độ thực tế",
+   "tu": 9.51,
+   "den": 11.29
+  },
+  {
+   "chu": "của dự án Sun Costa Residence",
+   "tu": 11.29,
+   "den": 12.93
+  },
+  {
+   "chu": "tại đường Vương Thừa Vũ",
+   "tu": 12.93,
+   "den": 14.23
+  },
+  {
+   "chu": "giao với Hồ Nghinh",
+   "tu": 14.23,
+   "den": 14.85
+  },
+  {
+   "chu": "xem tới đâu rồi nhé",
+   "tu": 14.85,
+   "den": 15.8
+  },
+  {
+   "chu": "Tính đến tháng 12/2026",
+   "tu": 15.8,
+   "den": 17.6
+  },
+  {
+   "chu": "cả hai tòa tháp cao 25 tầng",
+   "tu": 17.72,
+   "den": 19.6
+  },
+  {
+   "chu": "do tổng thầu CENTRAL thi công",
+   "tu": 19.6,
+   "den": 21.38
+  },
+  {
+   "chu": "đã hoàn tất phần thô",
+   "tu": 21.38,
+   "den": 22.44
+  },
+  {
+   "chu": "sau lễ cất nóc vào hồi tháng 8",
+   "tu": 22.44,
+   "den": 24.2
+  },
+  {
+   "chu": "Hiện tại công trường đang đẩy mạnh",
+   "tu": 24.35,
+   "den": 26.05
+  },
+  {
+   "chu": "hoàn thiện mặt ngoài, lắp kính",
+   "tu": 26.05,
+   "den": 27.61
+  },
+  {
+   "chu": "và thi công nội thất liền tường",
+   "tu": 27.61,
+   "den": 29.2
+  },
+  {
+   "chu": "để chuẩn bị kịp lộ trình bàn giao",
+   "tu": 29.2,
+   "den": 31.08
+  },
+  {
+   "chu": "cho quý nhà đầu tư",
+   "tu": 31.08,
+   "den": 32.04
+  },
+  {
+   "chu": "Sun Costa Residence",
+   "tu": 32.19,
+   "den": 32.91
+  },
+  {
+   "chu": "chỉ cách biển Mỹ Khê",
+   "tu": 32.91,
+   "den": 34.15
+  },
+  {
+   "chu": "3 phút đi bộ",
+   "tu": 34.15,
+   "den": 35.21
+  },
+  {
+   "chu": "Với loại hình sở hữu",
+   "tu": 35.31,
+   "den": 36.37
+  },
+  {
+   "chu": "chỉ còn 42 năm",
+   "tu": 36.37,
+   "den": 37.43
+  },
+  {
+   "chu": "nhưng đã sold out bảng hàng",
+   "tu": 37.43,
+   "den": 38.57
+  },
+  {
+   "chu": "sau 2 tuần mở bán",
+   "tu": 38.57,
+   "den": 39.89
+  },
+  {
+   "chu": "Với những loại hình căn hộ mặt biển",
+   "tu": 39.99,
+   "den": 41.43
+  },
+  {
+   "chu": "có thời hạn sở hữu như thế này",
+   "tu": 41.43,
+   "den": 42.69
+  },
+  {
+   "chu": "thì liệu thực sự có còn tiềm năng",
+   "tu": 42.69,
+   "den": 44.27
+  },
+  {
+   "chu": "để các quý nhà đầu tư quan tâm?",
+   "tu": 44.27,
+   "den": 45.61
+  },
+  {
+   "chu": "Với quỹ đất mặt biển khan hiếm",
+   "tu": 50.23,
+   "den": 51.83
+  },
+  {
+   "chu": "Thuý nhận thấy đây là dự án đáng tiền",
+   "tu": 51.83,
+   "den": 53.97
+  },
+  {
+   "chu": "sản sinh dòng tiền đều đặn",
+   "tu": 53.97,
+   "den": 55.23
+  },
+  {
+   "chu": "cho các quý nhà đầu tư",
+   "tu": 55.23,
+   "den": 56.19
+  },
+  {
+   "chu": "Nếu anh chị đang quan tâm",
+   "tu": 56.35,
+   "den": 57.45
+  },
+  {
+   "chu": "đến một dòng căn hộ ở mặt biển",
+   "tu": 57.45,
+   "den": 58.61
+  },
+  {
+   "chu": "để có thể tạo sinh ra dòng tiền",
+   "tu": 58.61,
+   "den": 59.67
+  },
+  {
+   "chu": "hàng tháng",
+   "tu": 59.67,
+   "den": 60.25
+  }
+ ]
+}
