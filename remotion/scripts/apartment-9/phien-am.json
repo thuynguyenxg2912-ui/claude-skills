@@ -1,0 +1,3917 @@
+{
+ "c9": [
+  {
+   "start": 0.8400000000000003,
+   "end": 8.1,
+   "text": " Tòa apartment với 9 phòng studio, mỗi 1 tháng thu về khoảng 85 triệu. Vậy thực tế chủ nhà còn lại bao nhiêu?",
+   "words": [
+    {
+     "word": " Tòa",
+     "start": 0.8400000000000003,
+     "end": 1.38,
+     "probability": 0.9578288594881693
+    },
+    {
+     "word": " apartment",
+     "start": 1.38,
+     "end": 1.66,
+     "probability": 0.7288305759429932
+    },
+    {
+     "word": " với",
+     "start": 1.66,
+     "end": 2.06,
+     "probability": 0.9864218235015869
+    },
+    {
+     "word": " 9",
+     "start": 2.06,
+     "end": 2.34,
+     "probability": 0.9870597124099731
+    },
+    {
+     "word": " phòng",
+     "start": 2.34,
+     "end": 2.66,
+     "probability": 0.9877583682537079
+    },
+    {
+     "word": " studio,",
+     "start": 2.66,
+     "end": 3.02,
+     "probability": 0.9879464507102966
+    },
+    {
+     "word": " mỗi",
+     "start": 3.6,
+     "end": 4.02,
+     "probability": 0.9890521466732025
+    },
+    {
+     "word": " 1",
+     "start": 4.02,
+     "end": 4.16,
+     "probability": 0.6583975553512573
+    },
+    {
+     "word": " tháng",
+     "start": 4.16,
+     "end": 4.36,
+     "probability": 0.9979135990142822
+    },
+    {
+     "word": " thu",
+     "start": 4.36,
+     "end": 4.54,
+     "probability": 0.9956876635551453
+    },
+    {
+     "word": " về",
+     "start": 4.54,
+     "end": 4.74,
+     "probability": 0.9940967559814453
+    },
+    {
+     "word": " khoảng",
+     "start": 4.74,
+     "end": 5.0,
+     "probability": 0.9958122372627258
+    },
+    {
+     "word": " 85",
+     "start": 5.0,
+     "end": 5.36,
+     "probability": 0.9920290112495422
+    },
+    {
+     "word": " triệu.",
+     "start": 5.36,
+     "end": 5.76,
+     "probability": 0.9967798292636871
+    },
+    {
+     "word": " Vậy",
+     "start": 6.1,
+     "end": 6.52,
+     "probability": 0.993237316608429
+    },
+    {
+     "word": " thực",
+     "start": 6.52,
+     "end": 6.64,
+     "probability": 0.9748311042785645
+    },
+    {
+     "word": " tế",
+     "start": 6.64,
+     "end": 6.86,
+     "probability": 0.999639481306076
+    },
+    {
+     "word": " chủ",
+     "start": 6.86,
+     "end": 7.06,
+     "probability": 0.9954203367233276
+    },
+    {
+     "word": " nhà",
+     "start": 7.06,
+     "end": 7.26,
+     "probability": 0.998842179775238
+    },
+    {
+     "word": " còn",
+     "start": 7.26,
+     "end": 7.58,
+     "probability": 0.9973721504211426
+    },
+    {
+     "word": " lại",
+     "start": 7.58,
+     "end": 7.74,
+     "probability": 0.9971439242362976
+    },
+    {
+     "word": " bao",
+     "start": 7.74,
+     "end": 7.88,
+     "probability": 0.9989198446273804
+    },
+    {
+     "word": " nhiêu?",
+     "start": 7.88,
+     "end": 8.1,
+     "probability": 0.9947521090507507
+    }
+   ]
+  }
+ ],
+ "c10": [
+  {
+   "start": 0.37999999999999967,
+   "end": 3.02,
+   "text": " Đây là một tòa căn hộ đã vận hành từ đầu năm 2024.",
+   "words": [
+    {
+     "word": " Đây",
+     "start": 0.37999999999999967,
+     "end": 0.7,
+     "probability": 0.8954311013221741
+    },
+    {
+     "word": " là",
+     "start": 0.7,
+     "end": 0.84,
+     "probability": 0.9988189339637756
+    },
+    {
+     "word": " một",
+     "start": 0.84,
+     "end": 0.98,
+     "probability": 0.9065028429031372
+    },
+    {
+     "word": " tòa",
+     "start": 0.98,
+     "end": 1.16,
+     "probability": 0.9783257444699606
+    },
+    {
+     "word": " căn",
+     "start": 1.16,
+     "end": 1.36,
+     "probability": 0.900741308927536
+    },
+    {
+     "word": " hộ",
+     "start": 1.36,
+     "end": 1.46,
+     "probability": 0.9986188411712646
+    },
+    {
+     "word": " đã",
+     "start": 1.46,
+     "end": 1.58,
+     "probability": 0.8544321656227112
+    },
+    {
+     "word": " vận",
+     "start": 1.58,
+     "end": 1.78,
+     "probability": 0.998784989118576
+    },
+    {
+     "word": " hành",
+     "start": 1.78,
+     "end": 2.02,
+     "probability": 0.9945754408836365
+    },
+    {
+     "word": " từ",
+     "start": 2.02,
+     "end": 2.16,
+     "probability": 0.9987074136734009
+    },
+    {
+     "word": " đầu",
+     "start": 2.16,
+     "end": 2.36,
+     "probability": 0.9994311928749084
+    },
+    {
+     "word": " năm",
+     "start": 2.36,
+     "end": 2.54,
+     "probability": 0.9992353916168213
+    },
+    {
+     "word": " 2024.",
+     "start": 2.54,
+     "end": 3.02,
+     "probability": 0.9842182397842407
+    }
+   ]
+  },
+  {
+   "start": 3.32,
+   "end": 9.66,
+   "text": " Và ngày hôm nay Thúy sẽ chia sẻ những cây thực tế để có thể thấy rằng là một tòa căn hộ vận hành như thế này thì tổng các chi phí sẽ như thế nào?",
+   "words": [
+    {
+     "word": " Và",
+     "start": 3.32,
+     "end": 3.58,
+     "probability": 0.8794289231300354
+    },
+    {
+     "word": " ngày",
+     "start": 3.58,
+     "end": 3.68,
+     "probability": 0.9945809245109558
+    },
+    {
+     "word": " hôm",
+     "start": 3.68,
+     "end": 3.88,
+     "probability": 0.9999439716339111
+    },
+    {
+     "word": " nay",
+     "start": 3.88,
+     "end": 4.1,
+     "probability": 0.9990770816802979
+    },
+    {
+     "word": " Thúy",
+     "start": 4.1,
+     "end": 4.4,
+     "probability": 0.8719985683759054
+    },
+    {
+     "word": " sẽ",
+     "start": 4.4,
+     "end": 4.5,
+     "probability": 0.9988164901733398
+    },
+    {
+     "word": " chia",
+     "start": 4.5,
+     "end": 4.64,
+     "probability": 0.9938226938247681
+    },
+    {
+     "word": " sẻ",
+     "start": 4.64,
+     "end": 4.92,
+     "probability": 0.9997841119766235
+    },
+    {
+     "word": " những",
+     "start": 4.92,
+     "end": 5.1,
+     "probability": 0.9958202838897705
+    },
+    {
+     "word": " cây",
+     "start": 5.1,
+     "end": 5.4,
+     "probability": 0.8636697232723236
+    },
+    {
+     "word": " thực",
+     "start": 5.4,
+     "end": 5.54,
+     "probability": 0.9990377426147461
+    },
+    {
+     "word": " tế",
+     "start": 5.54,
+     "end": 5.84,
+     "probability": 0.9999306797981262
+    },
+    {
+     "word": " để",
+     "start": 5.84,
+     "end": 5.96,
+     "probability": 0.9917805790901184
+    },
+    {
+     "word": " có",
+     "start": 5.96,
+     "end": 6.14,
+     "probability": 0.5147534608840942
+    },
+    {
+     "word": " thể",
+     "start": 6.14,
+     "end": 6.3,
+     "probability": 0.9987123012542725
+    },
+    {
+     "word": " thấy",
+     "start": 6.3,
+     "end": 6.46,
+     "probability": 0.9936416745185852
+    },
+    {
+     "word": " rằng",
+     "start": 6.46,
+     "end": 6.6,
+     "probability": 0.9298334717750549
+    },
+    {
+     "word": " là",
+     "start": 6.6,
+     "end": 6.74,
+     "probability": 0.6800143718719482
+    },
+    {
+     "word": " một",
+     "start": 6.74,
+     "end": 6.92,
+     "probability": 0.9908377528190613
+    },
+    {
+     "word": " tòa",
+     "start": 6.92,
+     "end": 7.14,
+     "probability": 0.9994512796401978
+    },
+    {
+     "word": " căn",
+     "start": 7.14,
+     "end": 7.3,
+     "probability": 0.9982878267765045
+    },
+    {
+     "word": " hộ",
+     "start": 7.3,
+     "end": 7.4,
+     "probability": 0.999910831451416
+    },
+    {
+     "word": " vận",
+     "start": 7.4,
+     "end": 7.56,
+     "probability": 0.9994231164455414
+    },
+    {
+     "word": " hành",
+     "start": 7.56,
+     "end": 7.74,
+     "probability": 0.9968284070491791
+    },
+    {
+     "word": " như",
+     "start": 7.74,
+     "end": 7.82,
+     "probability": 0.9953285455703735
+    },
+    {
+     "word": " thế",
+     "start": 7.82,
+     "end": 7.92,
+     "probability": 0.9993908405303955
+    },
+    {
+     "word": " này",
+     "start": 7.92,
+     "end": 8.06,
+     "probability": 0.9994872808456421
+    },
+    {
+     "word": " thì",
+     "start": 8.06,
+     "end": 8.24,
+     "probability": 0.9251893162727356
+    },
+    {
+     "word": " tổng",
+     "start": 8.24,
+     "end": 8.54,
+     "probability": 0.9998799165089926
+    },
+    {
+     "word": " các",
+     "start": 8.54,
+     "end": 8.7,
+     "probability": 0.9957668781280518
+    },
+    {
+     "word": " chi",
+     "start": 8.7,
+     "end": 8.92,
+     "probability": 0.9986937642097473
+    },
+    {
+     "word": " phí",
+     "start": 8.92,
+     "end": 9.16,
+     "probability": 0.9974099099636078
+    },
+    {
+     "word": " sẽ",
+     "start": 9.16,
+     "end": 9.28,
+     "probability": 0.9798617362976074
+    },
+    {
+     "word": " như",
+     "start": 9.28,
+     "end": 9.38,
+     "probability": 0.9997066855430603
+    },
+    {
+     "word": " thế",
+     "start": 9.38,
+     "end": 9.5,
+     "probability": 0.9999215602874756
+    },
+    {
+     "word": " nào?",
+     "start": 9.5,
+     "end": 9.66,
+     "probability": 0.9998416900634766
+    }
+   ]
+  }
+ ],
+ "c6": [
+  {
+   "start": 0.0,
+   "end": 8.16,
+   "text": " Về loại hình căn hộ ở đây thì các phòng sẽ được thiết kế đầy đủ lội thất, phục vụ cho nhu cầu khách về nưu trú ngắn ngày hoặc là dài ngày.",
+   "words": [
+    {
+     "word": " Về",
+     "start": 0.0,
+     "end": 0.54,
+     "probability": 0.8613172769546509
+    },
+    {
+     "word": " loại",
+     "start": 0.54,
+     "end": 0.72,
+     "probability": 0.9949195384979248
+    },
+    {
+     "word": " hình",
+     "start": 0.72,
+     "end": 0.86,
+     "probability": 0.9994036853313446
+    },
+    {
+     "word": " căn",
+     "start": 0.86,
+     "end": 1.08,
+     "probability": 0.9299107789993286
+    },
+    {
+     "word": " hộ",
+     "start": 1.08,
+     "end": 1.3,
+     "probability": 0.99681556224823
+    },
+    {
+     "word": " ở",
+     "start": 1.3,
+     "end": 1.42,
+     "probability": 0.6139379739761353
+    },
+    {
+     "word": " đây",
+     "start": 1.42,
+     "end": 1.56,
+     "probability": 0.9993127584457397
+    },
+    {
+     "word": " thì",
+     "start": 1.56,
+     "end": 1.7,
+     "probability": 0.955798864364624
+    },
+    {
+     "word": " các",
+     "start": 1.7,
+     "end": 1.92,
+     "probability": 0.9954291582107544
+    },
+    {
+     "word": " phòng",
+     "start": 1.92,
+     "end": 2.16,
+     "probability": 0.9990794062614441
+    },
+    {
+     "word": " sẽ",
+     "start": 2.16,
+     "end": 2.32,
+     "probability": 0.9956827163696289
+    },
+    {
+     "word": " được",
+     "start": 2.32,
+     "end": 2.46,
+     "probability": 0.9986252784729004
+    },
+    {
+     "word": " thiết",
+     "start": 2.46,
+     "end": 2.68,
+     "probability": 0.9989713132381439
+    },
+    {
+     "word": " kế",
+     "start": 2.68,
+     "end": 2.84,
+     "probability": 0.9995869696140289
+    },
+    {
+     "word": " đầy",
+     "start": 2.84,
+     "end": 3.12,
+     "probability": 0.9981027046839396
+    },
+    {
+     "word": " đủ",
+     "start": 3.12,
+     "end": 3.3,
+     "probability": 0.999758243560791
+    },
+    {
+     "word": " lội",
+     "start": 3.3,
+     "end": 3.48,
+     "probability": 0.7118081152439117
+    },
+    {
+     "word": " thất,",
+     "start": 3.48,
+     "end": 3.74,
+     "probability": 0.9936953186988831
+    },
+    {
+     "word": " phục",
+     "start": 3.92,
+     "end": 4.38,
+     "probability": 0.9977856576442719
+    },
+    {
+     "word": " vụ",
+     "start": 4.38,
+     "end": 4.6,
+     "probability": 0.9983630478382111
+    },
+    {
+     "word": " cho",
+     "start": 4.6,
+     "end": 5.0,
+     "probability": 0.9985535740852356
+    },
+    {
+     "word": " nhu",
+     "start": 5.0,
+     "end": 5.64,
+     "probability": 0.9562069177627563
+    },
+    {
+     "word": " cầu",
+     "start": 5.64,
+     "end": 5.82,
+     "probability": 0.9998934268951416
+    },
+    {
+     "word": " khách",
+     "start": 5.82,
+     "end": 6.04,
+     "probability": 0.9968599081039429
+    },
+    {
+     "word": " về",
+     "start": 6.04,
+     "end": 6.24,
+     "probability": 0.4102746546268463
+    },
+    {
+     "word": " nưu",
+     "start": 6.24,
+     "end": 6.52,
+     "probability": 0.762658437093099
+    },
+    {
+     "word": " trú",
+     "start": 6.52,
+     "end": 6.74,
+     "probability": 0.9933236539363861
+    },
+    {
+     "word": " ngắn",
+     "start": 6.74,
+     "end": 7.06,
+     "probability": 0.9959548711776733
+    },
+    {
+     "word": " ngày",
+     "start": 7.06,
+     "end": 7.32,
+     "probability": 0.9776118993759155
+    },
+    {
+     "word": " hoặc",
+     "start": 7.32,
+     "end": 7.54,
+     "probability": 0.9936298727989197
+    },
+    {
+     "word": " là",
+     "start": 7.54,
+     "end": 7.66,
+     "probability": 0.8174452185630798
+    },
+    {
+     "word": " dài",
+     "start": 7.66,
+     "end": 7.9,
+     "probability": 0.9993105232715607
+    },
+    {
+     "word": " ngày.",
+     "start": 7.9,
+     "end": 8.16,
+     "probability": 0.9978366494178772
+    }
+   ]
+  },
+  {
+   "start": 9.78,
+   "end": 18.64,
+   "text": " Phần bếp có thể nhìn thấy là sẽ có bếp, có tủ lạnh, có lò ví sóng, có máy rặt, đầy đủ công năng.",
+   "words": [
+    {
+     "word": " Phần",
+     "start": 9.78,
+     "end": 10.22,
+     "probability": 0.9937169849872589
+    },
+    {
+     "word": " bếp",
+     "start": 10.22,
+     "end": 10.52,
+     "probability": 0.998988687992096
+    },
+    {
+     "word": " có",
+     "start": 10.52,
+     "end": 10.78,
+     "probability": 0.7469422221183777
+    },
+    {
+     "word": " thể",
+     "start": 10.78,
+     "end": 10.94,
+     "probability": 0.9978126287460327
+    },
+    {
+     "word": " nhìn",
+     "start": 10.94,
+     "end": 11.16,
+     "probability": 0.9907963871955872
+    },
+    {
+     "word": " thấy",
+     "start": 11.16,
+     "end": 11.36,
+     "probability": 0.9994040727615356
+    },
+    {
+     "word": " là",
+     "start": 11.36,
+     "end": 11.58,
+     "probability": 0.9900845289230347
+    },
+    {
+     "word": " sẽ",
+     "start": 11.58,
+     "end": 11.78,
+     "probability": 0.971608579158783
+    },
+    {
+     "word": " có",
+     "start": 11.78,
+     "end": 12.3,
+     "probability": 0.999734103679657
+    },
+    {
+     "word": " bếp,",
+     "start": 12.3,
+     "end": 13.18,
+     "probability": 0.998720665772756
+    },
+    {
+     "word": " có",
+     "start": 13.36,
+     "end": 13.76,
+     "probability": 0.9599835276603699
+    },
+    {
+     "word": " tủ",
+     "start": 13.76,
+     "end": 13.98,
+     "probability": 0.9991798996925354
+    },
+    {
+     "word": " lạnh,",
+     "start": 13.98,
+     "end": 14.26,
+     "probability": 0.9965859055519104
+    },
+    {
+     "word": " có",
+     "start": 14.72,
+     "end": 14.86,
+     "probability": 0.9988089799880981
+    },
+    {
+     "word": " lò",
+     "start": 14.86,
+     "end": 15.16,
+     "probability": 0.9378775954246521
+    },
+    {
+     "word": " ví",
+     "start": 15.16,
+     "end": 15.3,
+     "probability": 0.5223436951637268
+    },
+    {
+     "word": " sóng,",
+     "start": 15.3,
+     "end": 15.66,
+     "probability": 0.9427249729633331
+    },
+    {
+     "word": " có",
+     "start": 16.08,
+     "end": 16.22,
+     "probability": 0.9984684586524963
+    },
+    {
+     "word": " máy",
+     "start": 16.22,
+     "end": 16.52,
+     "probability": 0.9949943423271179
+    },
+    {
+     "word": " rặt,",
+     "start": 16.52,
+     "end": 16.76,
+     "probability": 0.6196271181106567
+    },
+    {
+     "word": " đầy",
+     "start": 17.2,
+     "end": 17.88,
+     "probability": 0.9987582564353943
+    },
+    {
+     "word": " đủ",
+     "start": 17.88,
+     "end": 18.06,
+     "probability": 0.9999659061431885
+    },
+    {
+     "word": " công",
+     "start": 18.06,
+     "end": 18.36,
+     "probability": 0.9979135394096375
+    },
+    {
+     "word": " năng.",
+     "start": 18.36,
+     "end": 18.64,
+     "probability": 0.995065838098526
+    }
+   ]
+  }
+ ],
+ "c14": [
+  {
+   "start": 0.0,
+   "end": 7.08,
+   "text": " Điểm thuận lợi của tòa nhà là vị trí khá tốt, giao thông thuận tiện, đặc biệt là khu vỉa hè có thể tận dụng kinh doanh.",
+   "words": [
+    {
+     "word": " Điểm",
+     "start": 0.0,
+     "end": 0.64,
+     "probability": 0.8107679386933645
+    },
+    {
+     "word": " thuận",
+     "start": 0.64,
+     "end": 0.8,
+     "probability": 0.9891370236873627
+    },
+    {
+     "word": " lợi",
+     "start": 0.8,
+     "end": 0.98,
+     "probability": 0.9995341897010803
+    },
+    {
+     "word": " của",
+     "start": 0.98,
+     "end": 1.08,
+     "probability": 0.9969239830970764
+    },
+    {
+     "word": " tòa",
+     "start": 1.08,
+     "end": 1.32,
+     "probability": 0.9923545122146606
+    },
+    {
+     "word": " nhà",
+     "start": 1.32,
+     "end": 1.44,
+     "probability": 0.998141884803772
+    },
+    {
+     "word": " là",
+     "start": 1.44,
+     "end": 1.66,
+     "probability": 0.9902659058570862
+    },
+    {
+     "word": " vị",
+     "start": 1.66,
+     "end": 1.84,
+     "probability": 0.9949612617492676
+    },
+    {
+     "word": " trí",
+     "start": 1.84,
+     "end": 2.06,
+     "probability": 0.9992095828056335
+    },
+    {
+     "word": " khá",
+     "start": 2.06,
+     "end": 2.34,
+     "probability": 0.991037130355835
+    },
+    {
+     "word": " tốt,",
+     "start": 2.34,
+     "end": 2.6,
+     "probability": 0.9994732737541199
+    },
+    {
+     "word": " giao",
+     "start": 2.98,
+     "end": 3.12,
+     "probability": 0.9374606609344482
+    },
+    {
+     "word": " thông",
+     "start": 3.12,
+     "end": 3.28,
+     "probability": 0.9861438572406769
+    },
+    {
+     "word": " thuận",
+     "start": 3.28,
+     "end": 3.6,
+     "probability": 0.9484079480171204
+    },
+    {
+     "word": " tiện,",
+     "start": 3.6,
+     "end": 3.86,
+     "probability": 0.9980987906455994
+    },
+    {
+     "word": " đặc",
+     "start": 4.04,
+     "end": 4.4,
+     "probability": 0.9975603818893433
+    },
+    {
+     "word": " biệt",
+     "start": 4.4,
+     "end": 4.6,
+     "probability": 0.9994958639144897
+    },
+    {
+     "word": " là",
+     "start": 4.6,
+     "end": 4.78,
+     "probability": 0.979844331741333
+    },
+    {
+     "word": " khu",
+     "start": 4.78,
+     "end": 5.08,
+     "probability": 0.9630385637283325
+    },
+    {
+     "word": " vỉa",
+     "start": 5.08,
+     "end": 5.32,
+     "probability": 0.9690886934598287
+    },
+    {
+     "word": " hè",
+     "start": 5.32,
+     "end": 5.46,
+     "probability": 0.9970460534095764
+    },
+    {
+     "word": " có",
+     "start": 5.46,
+     "end": 5.94,
+     "probability": 0.6734356880187988
+    },
+    {
+     "word": " thể",
+     "start": 5.94,
+     "end": 6.24,
+     "probability": 0.9977502226829529
+    },
+    {
+     "word": " tận",
+     "start": 6.24,
+     "end": 6.5,
+     "probability": 0.9928193390369415
+    },
+    {
+     "word": " dụng",
+     "start": 6.5,
+     "end": 6.74,
+     "probability": 0.9544662833213806
+    },
+    {
+     "word": " kinh",
+     "start": 6.74,
+     "end": 6.88,
+     "probability": 0.9985687732696533
+    },
+    {
+     "word": " doanh.",
+     "start": 6.88,
+     "end": 7.08,
+     "probability": 0.9998219907283783
+    }
+   ]
+  }
+ ],
+ "c16": [
+  {
+   "start": 0.0,
+   "end": 6.34,
+   "text": " Tuy nhiên là tòa nhà có một vấn đề đang ảnh hưởng trực tiếp đến hoạt động kinh doanh, đó là tiếng ồn từ công trình xây dựng xung quanh.",
+   "words": [
+    {
+     "word": " Tuy",
+     "start": 0.0,
+     "end": 0.2,
+     "probability": 0.9949369728565216
+    },
+    {
+     "word": " nhiên",
+     "start": 0.2,
+     "end": 0.44,
+     "probability": 0.999950110912323
+    },
+    {
+     "word": " là",
+     "start": 0.44,
+     "end": 0.6,
+     "probability": 0.6771968603134155
+    },
+    {
+     "word": " tòa",
+     "start": 0.6,
+     "end": 0.82,
+     "probability": 0.9838909904162089
+    },
+    {
+     "word": " nhà",
+     "start": 0.82,
+     "end": 0.98,
+     "probability": 0.7835835814476013
+    },
+    {
+     "word": " có",
+     "start": 0.98,
+     "end": 1.28,
+     "probability": 0.6524283289909363
+    },
+    {
+     "word": " một",
+     "start": 1.28,
+     "end": 1.42,
+     "probability": 0.9746811389923096
+    },
+    {
+     "word": " vấn",
+     "start": 1.42,
+     "end": 1.64,
+     "probability": 0.9998351633548737
+    },
+    {
+     "word": " đề",
+     "start": 1.64,
+     "end": 1.82,
+     "probability": 0.9996926188468933
+    },
+    {
+     "word": " đang",
+     "start": 1.82,
+     "end": 2.0,
+     "probability": 0.9717856049537659
+    },
+    {
+     "word": " ảnh",
+     "start": 2.0,
+     "end": 2.18,
+     "probability": 0.9934016267458597
+    },
+    {
+     "word": " hưởng",
+     "start": 2.18,
+     "end": 2.3,
+     "probability": 0.8375903964042664
+    },
+    {
+     "word": " trực",
+     "start": 2.3,
+     "end": 2.58,
+     "probability": 0.9992578327655792
+    },
+    {
+     "word": " tiếp",
+     "start": 2.58,
+     "end": 2.76,
+     "probability": 0.9999552965164185
+    },
+    {
+     "word": " đến",
+     "start": 2.76,
+     "end": 2.92,
+     "probability": 0.9976341724395752
+    },
+    {
+     "word": " hoạt",
+     "start": 2.92,
+     "end": 3.08,
+     "probability": 0.999492734670639
+    },
+    {
+     "word": " động",
+     "start": 3.08,
+     "end": 3.2,
+     "probability": 0.9999456405639648
+    },
+    {
+     "word": " kinh",
+     "start": 3.2,
+     "end": 3.4,
+     "probability": 0.9997671246528625
+    },
+    {
+     "word": " doanh,",
+     "start": 3.4,
+     "end": 3.68,
+     "probability": 0.9999461770057678
+    },
+    {
+     "word": " đó",
+     "start": 3.82,
+     "end": 4.0,
+     "probability": 0.9980282187461853
+    },
+    {
+     "word": " là",
+     "start": 4.0,
+     "end": 4.18,
+     "probability": 0.999970555305481
+    },
+    {
+     "word": " tiếng",
+     "start": 4.18,
+     "end": 4.62,
+     "probability": 0.9705525040626526
+    },
+    {
+     "word": " ồn",
+     "start": 4.62,
+     "end": 4.94,
+     "probability": 0.9973565737406412
+    },
+    {
+     "word": " từ",
+     "start": 4.94,
+     "end": 5.1,
+     "probability": 0.9930994510650635
+    },
+    {
+     "word": " công",
+     "start": 5.1,
+     "end": 5.28,
+     "probability": 0.9873478412628174
+    },
+    {
+     "word": " trình",
+     "start": 5.28,
+     "end": 5.48,
+     "probability": 0.9989415407180786
+    },
+    {
+     "word": " xây",
+     "start": 5.48,
+     "end": 5.64,
+     "probability": 0.9974025189876556
+    },
+    {
+     "word": " dựng",
+     "start": 5.64,
+     "end": 5.8,
+     "probability": 0.9997438391049703
+    },
+    {
+     "word": " xung",
+     "start": 5.8,
+     "end": 6.02,
+     "probability": 0.9995697438716888
+    },
+    {
+     "word": " quanh.",
+     "start": 6.02,
+     "end": 6.34,
+     "probability": 0.9999346733093262
+    }
+   ]
+  },
+  {
+   "start": 7.12,
+   "end": 10.9,
+   "text": " Vì vậy nên là giá thuê ở thời điểm hiện tại đang thấp hơn so với mặt bằng chung.",
+   "words": [
+    {
+     "word": " Vì",
+     "start": 7.12,
+     "end": 7.48,
+     "probability": 0.9992027282714844
+    },
+    {
+     "word": " vậy",
+     "start": 7.48,
+     "end": 7.64,
+     "probability": 0.9999737739562988
+    },
+    {
+     "word": " nên",
+     "start": 7.64,
+     "end": 7.82,
+     "probability": 0.9227301478385925
+    },
+    {
+     "word": " là",
+     "start": 7.82,
+     "end": 8.04,
+     "probability": 0.9622289538383484
+    },
+    {
+     "word": " giá",
+     "start": 8.04,
+     "end": 8.28,
+     "probability": 0.9992907643318176
+    },
+    {
+     "word": " thuê",
+     "start": 8.28,
+     "end": 8.64,
+     "probability": 0.9993882775306702
+    },
+    {
+     "word": " ở",
+     "start": 8.64,
+     "end": 8.72,
+     "probability": 0.9947145581245422
+    },
+    {
+     "word": " thời",
+     "start": 8.72,
+     "end": 8.86,
+     "probability": 0.9891095161437988
+    },
+    {
+     "word": " điểm",
+     "start": 8.86,
+     "end": 9.0,
+     "probability": 0.999299556016922
+    },
+    {
+     "word": " hiện",
+     "start": 9.0,
+     "end": 9.12,
+     "probability": 0.9993178844451904
+    },
+    {
+     "word": " tại",
+     "start": 9.12,
+     "end": 9.32,
+     "probability": 0.999834418296814
+    },
+    {
+     "word": " đang",
+     "start": 9.32,
+     "end": 9.48,
+     "probability": 0.6470268368721008
+    },
+    {
+     "word": " thấp",
+     "start": 9.48,
+     "end": 9.7,
+     "probability": 0.9517748653888702
+    },
+    {
+     "word": " hơn",
+     "start": 9.7,
+     "end": 9.94,
+     "probability": 0.9994244575500488
+    },
+    {
+     "word": " so",
+     "start": 9.94,
+     "end": 10.14,
+     "probability": 0.9998700618743896
+    },
+    {
+     "word": " với",
+     "start": 10.14,
+     "end": 10.3,
+     "probability": 0.999906063079834
+    },
+    {
+     "word": " mặt",
+     "start": 10.3,
+     "end": 10.44,
+     "probability": 0.9035438597202301
+    },
+    {
+     "word": " bằng",
+     "start": 10.44,
+     "end": 10.66,
+     "probability": 0.9698187708854675
+    },
+    {
+     "word": " chung.",
+     "start": 10.66,
+     "end": 10.9,
+     "probability": 0.8573609292507172
+    }
+   ]
+  }
+ ],
+ "c17": [
+  {
+   "start": 0.41999999999999993,
+   "end": 2.28,
+   "text": " Vậy bài toán viên danh thực tế sẽ như thế nào?",
+   "words": [
+    {
+     "word": " Vậy",
+     "start": 0.41999999999999993,
+     "end": 0.74,
+     "probability": 0.8998364210128784
+    },
+    {
+     "word": " bài",
+     "start": 0.74,
+     "end": 0.94,
+     "probability": 0.8525049090385437
+    },
+    {
+     "word": " toán",
+     "start": 0.94,
+     "end": 1.08,
+     "probability": 0.6855786442756653
+    },
+    {
+     "word": " viên",
+     "start": 1.08,
+     "end": 1.24,
+     "probability": 0.528126560151577
+    },
+    {
+     "word": " danh",
+     "start": 1.24,
+     "end": 1.38,
+     "probability": 0.9763199090957642
+    },
+    {
+     "word": " thực",
+     "start": 1.38,
+     "end": 1.46,
+     "probability": 0.9804754853248596
+    },
+    {
+     "word": " tế",
+     "start": 1.46,
+     "end": 1.66,
+     "probability": 0.9994178116321564
+    },
+    {
+     "word": " sẽ",
+     "start": 1.66,
+     "end": 1.82,
+     "probability": 0.989618718624115
+    },
+    {
+     "word": " như",
+     "start": 1.82,
+     "end": 1.96,
+     "probability": 0.998273491859436
+    },
+    {
+     "word": " thế",
+     "start": 1.96,
+     "end": 2.08,
+     "probability": 0.9995918869972229
+    },
+    {
+     "word": " nào?",
+     "start": 2.08,
+     "end": 2.28,
+     "probability": 0.9996674060821533
+    }
+   ]
+  }
+ ],
+ "c8": [
+  {
+   "start": 0.0,
+   "end": 5.2,
+   "text": " Hiện tại giá cho thuê trung bình mỗi phòng giao động khoảng 7,5 đến 9,5 triệu đồng mỗi tháng.",
+   "words": [
+    {
+     "word": " Hiện",
+     "start": 0.0,
+     "end": 0.5,
+     "probability": 0.9509417712688446
+    },
+    {
+     "word": " tại",
+     "start": 0.5,
+     "end": 0.72,
+     "probability": 0.9982920289039612
+    },
+    {
+     "word": " giá",
+     "start": 0.72,
+     "end": 1.1,
+     "probability": 0.9371319115161896
+    },
+    {
+     "word": " cho",
+     "start": 1.1,
+     "end": 1.26,
+     "probability": 0.9962487816810608
+    },
+    {
+     "word": " thuê",
+     "start": 1.26,
+     "end": 1.46,
+     "probability": 0.9994186460971832
+    },
+    {
+     "word": " trung",
+     "start": 1.46,
+     "end": 1.7,
+     "probability": 0.9854197800159454
+    },
+    {
+     "word": " bình",
+     "start": 1.7,
+     "end": 1.92,
+     "probability": 0.9997934401035309
+    },
+    {
+     "word": " mỗi",
+     "start": 1.92,
+     "end": 2.1,
+     "probability": 0.9974059462547302
+    },
+    {
+     "word": " phòng",
+     "start": 2.1,
+     "end": 2.32,
+     "probability": 0.9943737089633942
+    },
+    {
+     "word": " giao",
+     "start": 2.32,
+     "end": 2.52,
+     "probability": 0.9917287826538086
+    },
+    {
+     "word": " động",
+     "start": 2.52,
+     "end": 2.68,
+     "probability": 0.9769218564033508
+    },
+    {
+     "word": " khoảng",
+     "start": 2.68,
+     "end": 3.08,
+     "probability": 0.9981002807617188
+    },
+    {
+     "word": " 7",
+     "start": 3.08,
+     "end": 3.36,
+     "probability": 0.9991331696510315
+    },
+    {
+     "word": ",5",
+     "start": 3.36,
+     "end": 3.72,
+     "probability": 0.9665088057518005
+    },
+    {
+     "word": " đến",
+     "start": 3.72,
+     "end": 3.92,
+     "probability": 0.6057108640670776
+    },
+    {
+     "word": " 9",
+     "start": 3.92,
+     "end": 4.2,
+     "probability": 0.9996991157531738
+    },
+    {
+     "word": ",5",
+     "start": 4.2,
+     "end": 4.48,
+     "probability": 0.9998997449874878
+    },
+    {
+     "word": " triệu",
+     "start": 4.48,
+     "end": 4.64,
+     "probability": 0.9998809993267059
+    },
+    {
+     "word": " đồng",
+     "start": 4.64,
+     "end": 4.76,
+     "probability": 0.9990468323230743
+    },
+    {
+     "word": " mỗi",
+     "start": 4.76,
+     "end": 4.94,
+     "probability": 0.9988134205341339
+    },
+    {
+     "word": " tháng.",
+     "start": 4.94,
+     "end": 5.2,
+     "probability": 0.99994295835495
+    }
+   ]
+  },
+  {
+   "start": 5.660000000000002,
+   "end": 11.32,
+   "text": " Nếu mà tính đủ cả 9 phòng thì doanh thu sẽ đạt khoảng từ 67,5 cho đến 85,5 triệu.",
+   "words": [
+    {
+     "word": " Nếu",
+     "start": 5.660000000000002,
+     "end": 6.1,
+     "probability": 0.9993667602539062
+    },
+    {
+     "word": " mà",
+     "start": 6.1,
+     "end": 6.22,
+     "probability": 0.9223832488059998
+    },
+    {
+     "word": " tính",
+     "start": 6.22,
+     "end": 6.44,
+     "probability": 0.9998883306980133
+    },
+    {
+     "word": " đủ",
+     "start": 6.44,
+     "end": 6.66,
+     "probability": 0.9998309314250946
+    },
+    {
+     "word": " cả",
+     "start": 6.66,
+     "end": 6.8,
+     "probability": 0.9549164772033691
+    },
+    {
+     "word": " 9",
+     "start": 6.8,
+     "end": 7.02,
+     "probability": 0.996313750743866
+    },
+    {
+     "word": " phòng",
+     "start": 7.02,
+     "end": 7.32,
+     "probability": 0.9998723268508911
+    },
+    {
+     "word": " thì",
+     "start": 7.32,
+     "end": 7.54,
+     "probability": 0.9916099905967712
+    },
+    {
+     "word": " doanh",
+     "start": 7.54,
+     "end": 7.86,
+     "probability": 0.9995045959949493
+    },
+    {
+     "word": " thu",
+     "start": 7.86,
+     "end": 8.02,
+     "probability": 0.9997007846832275
+    },
+    {
+     "word": " sẽ",
+     "start": 8.02,
+     "end": 8.18,
+     "probability": 0.9998970031738281
+    },
+    {
+     "word": " đạt",
+     "start": 8.18,
+     "end": 8.38,
+     "probability": 0.999715119600296
+    },
+    {
+     "word": " khoảng",
+     "start": 8.38,
+     "end": 8.68,
+     "probability": 0.9998216032981873
+    },
+    {
+     "word": " từ",
+     "start": 8.68,
+     "end": 8.9,
+     "probability": 0.9606067538261414
+    },
+    {
+     "word": " 67",
+     "start": 8.9,
+     "end": 9.34,
+     "probability": 0.9960148334503174
+    },
+    {
+     "word": ",5",
+     "start": 9.34,
+     "end": 9.8,
+     "probability": 0.9998472034931183
+    },
+    {
+     "word": " cho",
+     "start": 9.8,
+     "end": 10.0,
+     "probability": 0.9349196553230286
+    },
+    {
+     "word": " đến",
+     "start": 10.0,
+     "end": 10.14,
+     "probability": 0.9995930790901184
+    },
+    {
+     "word": " 85",
+     "start": 10.14,
+     "end": 10.52,
+     "probability": 0.5744696259498596
+    },
+    {
+     "word": ",5",
+     "start": 10.52,
+     "end": 11.06,
+     "probability": 0.9996173083782196
+    },
+    {
+     "word": " triệu.",
+     "start": 11.06,
+     "end": 11.32,
+     "probability": 0.9999794363975525
+    }
+   ]
+  },
+  {
+   "start": 11.960000000000003,
+   "end": 14.2,
+   "text": " Khi mà các phòng đều có khách thuê đủ cả tháng.",
+   "words": [
+    {
+     "word": " Khi",
+     "start": 11.960000000000003,
+     "end": 12.4,
+     "probability": 0.992557168006897
+    },
+    {
+     "word": " mà",
+     "start": 12.4,
+     "end": 12.5,
+     "probability": 0.9989149570465088
+    },
+    {
+     "word": " các",
+     "start": 12.5,
+     "end": 12.66,
+     "probability": 0.9999474287033081
+    },
+    {
+     "word": " phòng",
+     "start": 12.66,
+     "end": 12.9,
+     "probability": 0.9999423027038574
+    },
+    {
+     "word": " đều",
+     "start": 12.9,
+     "end": 13.1,
+     "probability": 0.9999317526817322
+    },
+    {
+     "word": " có",
+     "start": 13.1,
+     "end": 13.22,
+     "probability": 0.9998258948326111
+    },
+    {
+     "word": " khách",
+     "start": 13.22,
+     "end": 13.38,
+     "probability": 0.9977366328239441
+    },
+    {
+     "word": " thuê",
+     "start": 13.38,
+     "end": 13.6,
+     "probability": 0.9999018907546997
+    },
+    {
+     "word": " đủ",
+     "start": 13.6,
+     "end": 13.78,
+     "probability": 0.9999213218688965
+    },
+    {
+     "word": " cả",
+     "start": 13.78,
+     "end": 13.94,
+     "probability": 0.9998127818107605
+    },
+    {
+     "word": " tháng.",
+     "start": 13.94,
+     "end": 14.2,
+     "probability": 0.9999665021896362
+    }
+   ]
+  },
+  {
+   "start": 15.36,
+   "end": 23.38,
+   "text": " Một điểm đáng chú ý là cái mùa cao điểm thì từ tháng 1 đến khoảng tháng 8 thì chi phí vận hành có thể tăng lên khoảng từ 12 cho đến 14 triệu đồng trong một tháng.",
+   "words": [
+    {
+     "word": " Một",
+     "start": 15.36,
+     "end": 15.7,
+     "probability": 0.9971590042114258
+    },
+    {
+     "word": " điểm",
+     "start": 15.7,
+     "end": 15.88,
+     "probability": 0.9992668926715851
+    },
+    {
+     "word": " đáng",
+     "start": 15.88,
+     "end": 16.08,
+     "probability": 0.9996296465396881
+    },
+    {
+     "word": " chú",
+     "start": 16.08,
+     "end": 16.34,
+     "probability": 0.9995115697383881
+    },
+    {
+     "word": " ý",
+     "start": 16.34,
+     "end": 16.46,
+     "probability": 0.9999178647994995
+    },
+    {
+     "word": " là",
+     "start": 16.46,
+     "end": 16.74,
+     "probability": 0.9998515844345093
+    },
+    {
+     "word": " cái",
+     "start": 16.74,
+     "end": 16.9,
+     "probability": 0.8620960116386414
+    },
+    {
+     "word": " mùa",
+     "start": 16.9,
+     "end": 17.1,
+     "probability": 0.9845927953720093
+    },
+    {
+     "word": " cao",
+     "start": 17.1,
+     "end": 17.24,
+     "probability": 0.9989825487136841
+    },
+    {
+     "word": " điểm",
+     "start": 17.24,
+     "end": 17.44,
+     "probability": 0.9998679459095001
+    },
+    {
+     "word": " thì",
+     "start": 17.44,
+     "end": 17.76,
+     "probability": 0.754040002822876
+    },
+    {
+     "word": " từ",
+     "start": 17.76,
+     "end": 18.02,
+     "probability": 0.9997679591178894
+    },
+    {
+     "word": " tháng",
+     "start": 18.02,
+     "end": 18.28,
+     "probability": 0.9999433755874634
+    },
+    {
+     "word": " 1",
+     "start": 18.28,
+     "end": 18.48,
+     "probability": 0.9995360374450684
+    },
+    {
+     "word": " đến",
+     "start": 18.48,
+     "end": 18.62,
+     "probability": 0.9995515942573547
+    },
+    {
+     "word": " khoảng",
+     "start": 18.62,
+     "end": 18.82,
+     "probability": 0.9988123178482056
+    },
+    {
+     "word": " tháng",
+     "start": 18.82,
+     "end": 19.0,
+     "probability": 0.9991792738437653
+    },
+    {
+     "word": " 8",
+     "start": 19.0,
+     "end": 19.32,
+     "probability": 0.9989365935325623
+    },
+    {
+     "word": " thì",
+     "start": 19.32,
+     "end": 19.56,
+     "probability": 0.9486460089683533
+    },
+    {
+     "word": " chi",
+     "start": 19.56,
+     "end": 19.72,
+     "probability": 0.9843368530273438
+    },
+    {
+     "word": " phí",
+     "start": 19.72,
+     "end": 19.86,
+     "probability": 0.5976862385869026
+    },
+    {
+     "word": " vận",
+     "start": 19.86,
+     "end": 20.02,
+     "probability": 0.9233406186103821
+    },
+    {
+     "word": " hành",
+     "start": 20.02,
+     "end": 20.28,
+     "probability": 0.9986301362514496
+    },
+    {
+     "word": " có",
+     "start": 20.28,
+     "end": 20.5,
+     "probability": 0.9804937243461609
+    },
+    {
+     "word": " thể",
+     "start": 20.5,
+     "end": 20.62,
+     "probability": 0.9999076128005981
+    },
+    {
+     "word": " tăng",
+     "start": 20.62,
+     "end": 20.86,
+     "probability": 0.9999728798866272
+    },
+    {
+     "word": " lên",
+     "start": 20.86,
+     "end": 21.02,
+     "probability": 0.9999371767044067
+    },
+    {
+     "word": " khoảng",
+     "start": 21.02,
+     "end": 21.26,
+     "probability": 0.999720960855484
+    },
+    {
+     "word": " từ",
+     "start": 21.26,
+     "end": 21.42,
+     "probability": 0.9982384443283081
+    },
+    {
+     "word": " 12",
+     "start": 21.42,
+     "end": 21.82,
+     "probability": 0.9995298385620117
+    },
+    {
+     "word": " cho",
+     "start": 21.82,
+     "end": 22.08,
+     "probability": 0.9779461622238159
+    },
+    {
+     "word": " đến",
+     "start": 22.08,
+     "end": 22.18,
+     "probability": 0.9995627999305725
+    },
+    {
+     "word": " 14",
+     "start": 22.18,
+     "end": 22.48,
+     "probability": 0.9997299313545227
+    },
+    {
+     "word": " triệu",
+     "start": 22.48,
+     "end": 22.7,
+     "probability": 0.9998470842838287
+    },
+    {
+     "word": " đồng",
+     "start": 22.7,
+     "end": 22.88,
+     "probability": 0.9999533295631409
+    },
+    {
+     "word": " trong",
+     "start": 22.88,
+     "end": 23.02,
+     "probability": 0.4852657914161682
+    },
+    {
+     "word": " một",
+     "start": 23.02,
+     "end": 23.18,
+     "probability": 0.835835337638855
+    },
+    {
+     "word": " tháng.",
+     "start": 23.18,
+     "end": 23.38,
+     "probability": 0.9999304413795471
+    }
+   ]
+  },
+  {
+   "start": 24.160000000000004,
+   "end": 26.5,
+   "text": " Còn với các khoản chi phí như là",
+   "words": [
+    {
+     "word": " Còn",
+     "start": 24.160000000000004,
+     "end": 24.6,
+     "probability": 0.8571981489658356
+    },
+    {
+     "word": " với",
+     "start": 24.6,
+     "end": 24.74,
+     "probability": 0.7089912295341492
+    },
+    {
+     "word": " các",
+     "start": 24.74,
+     "end": 24.88,
+     "probability": 0.9994335770606995
+    },
+    {
+     "word": " khoản",
+     "start": 24.88,
+     "end": 25.12,
+     "probability": 0.9987995326519012
+    },
+    {
+     "word": " chi",
+     "start": 25.12,
+     "end": 25.34,
+     "probability": 0.9703933596611023
+    },
+    {
+     "word": " phí",
+     "start": 25.34,
+     "end": 25.8,
+     "probability": 0.9998694658279419
+    },
+    {
+     "word": " như",
+     "start": 25.8,
+     "end": 26.08,
+     "probability": 0.9613443613052368
+    },
+    {
+     "word": " là",
+     "start": 26.08,
+     "end": 26.5,
+     "probability": 0.9967657327651978
+    }
+   ]
+  },
+  {
+   "start": 27.020000000000003,
+   "end": 29.78,
+   "text": " Điện, nước, sale này, toạn phòng này, kỹ thuật này",
+   "words": [
+    {
+     "word": " Điện,",
+     "start": 27.020000000000003,
+     "end": 27.46,
+     "probability": 0.7761386235555013
+    },
+    {
+     "word": " nước,",
+     "start": 27.56,
+     "end": 27.76,
+     "probability": 0.9979515671730042
+    },
+    {
+     "word": " sale",
+     "start": 28.02,
+     "end": 28.3,
+     "probability": 0.8020524978637695
+    },
+    {
+     "word": " này,",
+     "start": 28.3,
+     "end": 28.52,
+     "probability": 0.6960760951042175
+    },
+    {
+     "word": " toạn",
+     "start": 28.6,
+     "end": 28.76,
+     "probability": 0.504967138171196
+    },
+    {
+     "word": " phòng",
+     "start": 28.76,
+     "end": 29.04,
+     "probability": 0.9990602433681488
+    },
+    {
+     "word": " này,",
+     "start": 29.04,
+     "end": 29.18,
+     "probability": 0.9898067116737366
+    },
+    {
+     "word": " kỹ",
+     "start": 29.26,
+     "end": 29.42,
+     "probability": 0.9988937079906464
+    },
+    {
+     "word": " thuật",
+     "start": 29.42,
+     "end": 29.62,
+     "probability": 0.9999611973762512
+    },
+    {
+     "word": " này",
+     "start": 29.62,
+     "end": 29.78,
+     "probability": 0.9993757605552673
+    }
+   ]
+  },
+  {
+   "start": 29.78,
+   "end": 33.74,
+   "text": " Quản lý tòa nhà, dọn dẹp hay là rật rộn xấy",
+   "words": [
+    {
+     "word": " Quản",
+     "start": 29.78,
+     "end": 30.24,
+     "probability": 0.9060676991939545
+    },
+    {
+     "word": " lý",
+     "start": 30.24,
+     "end": 30.36,
+     "probability": 0.9988878667354584
+    },
+    {
+     "word": " tòa",
+     "start": 30.36,
+     "end": 30.58,
+     "probability": 0.9938862919807434
+    },
+    {
+     "word": " nhà,",
+     "start": 30.58,
+     "end": 30.76,
+     "probability": 0.99993896484375
+    },
+    {
+     "word": " dọn",
+     "start": 30.92,
+     "end": 31.08,
+     "probability": 0.9968537986278534
+    },
+    {
+     "word": " dẹp",
+     "start": 31.08,
+     "end": 31.44,
+     "probability": 0.998833179473877
+    },
+    {
+     "word": " hay",
+     "start": 31.44,
+     "end": 31.84,
+     "probability": 0.7239736914634705
+    },
+    {
+     "word": " là",
+     "start": 31.84,
+     "end": 32.26,
+     "probability": 0.9991938471794128
+    },
+    {
+     "word": " rật",
+     "start": 32.26,
+     "end": 33.28,
+     "probability": 0.30647194385528564
+    },
+    {
+     "word": " rộn",
+     "start": 33.28,
+     "end": 33.54,
+     "probability": 0.632336288690567
+    },
+    {
+     "word": " xấy",
+     "start": 33.54,
+     "end": 33.74,
+     "probability": 0.7326386570930481
+    }
+   ]
+  },
+  {
+   "start": 33.74,
+   "end": 36.26,
+   "text": " Thì nó sẽ giao động khoảng tầm từ 11 triệu",
+   "words": [
+    {
+     "word": " Thì",
+     "start": 33.74,
+     "end": 34.32,
+     "probability": 0.9230083227157593
+    },
+    {
+     "word": " nó",
+     "start": 34.32,
+     "end": 34.44,
+     "probability": 0.9990636706352234
+    },
+    {
+     "word": " sẽ",
+     "start": 34.44,
+     "end": 34.58,
+     "probability": 0.9996045231819153
+    },
+    {
+     "word": " giao",
+     "start": 34.58,
+     "end": 34.78,
+     "probability": 0.9812215268611908
+    },
+    {
+     "word": " động",
+     "start": 34.78,
+     "end": 34.94,
+     "probability": 0.9987632036209106
+    },
+    {
+     "word": " khoảng",
+     "start": 34.94,
+     "end": 35.2,
+     "probability": 0.9979351460933685
+    },
+    {
+     "word": " tầm",
+     "start": 35.2,
+     "end": 35.42,
+     "probability": 0.9918974240620931
+    },
+    {
+     "word": " từ",
+     "start": 35.42,
+     "end": 35.54,
+     "probability": 0.922282874584198
+    },
+    {
+     "word": " 11",
+     "start": 35.54,
+     "end": 35.88,
+     "probability": 0.9988409876823425
+    },
+    {
+     "word": " triệu",
+     "start": 35.88,
+     "end": 36.26,
+     "probability": 0.9996631443500519
+    }
+   ]
+  },
+  {
+   "start": 36.26,
+   "end": 39.5,
+   "text": " Nhưng mà cái giá này thì chưa bao gồm điện nước nha mọi người",
+   "words": [
+    {
+     "word": " Nhưng",
+     "start": 36.26,
+     "end": 36.86,
+     "probability": 0.9933555126190186
+    },
+    {
+     "word": " mà",
+     "start": 36.86,
+     "end": 36.96,
+     "probability": 0.998563826084137
+    },
+    {
+     "word": " cái",
+     "start": 36.96,
+     "end": 37.12,
+     "probability": 0.9910480380058289
+    },
+    {
+     "word": " giá",
+     "start": 37.12,
+     "end": 37.36,
+     "probability": 0.9997638761997223
+    },
+    {
+     "word": " này",
+     "start": 37.36,
+     "end": 37.5,
+     "probability": 0.9999868869781494
+    },
+    {
+     "word": " thì",
+     "start": 37.5,
+     "end": 37.62,
+     "probability": 0.9762667417526245
+    },
+    {
+     "word": " chưa",
+     "start": 37.62,
+     "end": 37.86,
+     "probability": 0.9990548491477966
+    },
+    {
+     "word": " bao",
+     "start": 37.86,
+     "end": 38.14,
+     "probability": 0.9994874000549316
+    },
+    {
+     "word": " gồm",
+     "start": 38.14,
+     "end": 38.56,
+     "probability": 0.9994793931643168
+    },
+    {
+     "word": " điện",
+     "start": 38.56,
+     "end": 38.88,
+     "probability": 0.9214302897453308
+    },
+    {
+     "word": " nước",
+     "start": 38.88,
+     "end": 39.1,
+     "probability": 0.5511594414710999
+    },
+    {
+     "word": " nha",
+     "start": 39.1,
+     "end": 39.24,
+     "probability": 0.7399222552776337
+    },
+    {
+     "word": " mọi",
+     "start": 39.24,
+     "end": 39.36,
+     "probability": 0.9993496835231781
+    },
+    {
+     "word": " người",
+     "start": 39.36,
+     "end": 39.5,
+     "probability": 0.9999532699584961
+    }
+   ]
+  }
+ ],
+ "c11": [
+  {
+   "start": 0.0,
+   "end": 3.76,
+   "text": " Như vậy, khi nhìn vào mô hình này, chúng ta sẽ không chỉ nhìn vào doanh thu,",
+   "words": [
+    {
+     "word": " Như",
+     "start": 0.0,
+     "end": 0.68,
+     "probability": 0.9862230122089386
+    },
+    {
+     "word": " vậy,",
+     "start": 0.68,
+     "end": 0.82,
+     "probability": 0.9997521042823792
+    },
+    {
+     "word": " khi",
+     "start": 0.96,
+     "end": 1.06,
+     "probability": 0.9993189573287964
+    },
+    {
+     "word": " nhìn",
+     "start": 1.06,
+     "end": 1.22,
+     "probability": 0.998473733663559
+    },
+    {
+     "word": " vào",
+     "start": 1.22,
+     "end": 1.3,
+     "probability": 0.9853543043136597
+    },
+    {
+     "word": " mô",
+     "start": 1.3,
+     "end": 1.48,
+     "probability": 0.9943614900112152
+    },
+    {
+     "word": " hình",
+     "start": 1.48,
+     "end": 1.64,
+     "probability": 0.9998209476470947
+    },
+    {
+     "word": " này,",
+     "start": 1.64,
+     "end": 1.84,
+     "probability": 0.9995334148406982
+    },
+    {
+     "word": " chúng",
+     "start": 1.96,
+     "end": 2.1,
+     "probability": 0.9996697902679443
+    },
+    {
+     "word": " ta",
+     "start": 2.1,
+     "end": 2.26,
+     "probability": 0.9998966455459595
+    },
+    {
+     "word": " sẽ",
+     "start": 2.26,
+     "end": 2.4,
+     "probability": 0.9856573343276978
+    },
+    {
+     "word": " không",
+     "start": 2.4,
+     "end": 2.62,
+     "probability": 0.9996190071105957
+    },
+    {
+     "word": " chỉ",
+     "start": 2.62,
+     "end": 2.84,
+     "probability": 0.9995726943016052
+    },
+    {
+     "word": " nhìn",
+     "start": 2.84,
+     "end": 3.1,
+     "probability": 0.9983251988887787
+    },
+    {
+     "word": " vào",
+     "start": 3.1,
+     "end": 3.3,
+     "probability": 0.447549045085907
+    },
+    {
+     "word": " doanh",
+     "start": 3.3,
+     "end": 3.58,
+     "probability": 0.5714553594589233
+    },
+    {
+     "word": " thu,",
+     "start": 3.58,
+     "end": 3.76,
+     "probability": 0.9971933960914612
+    }
+   ]
+  },
+  {
+   "start": 3.92,
+   "end": 9.22,
+   "text": " mà chúng ta còn phải tính đến tỷ lệ lấp đầy, chi phí vận hành và những yếu tố liên quan đến giá thu.",
+   "words": [
+    {
+     "word": " mà",
+     "start": 3.92,
+     "end": 4.16,
+     "probability": 0.9748706817626953
+    },
+    {
+     "word": " chúng",
+     "start": 4.16,
+     "end": 4.32,
+     "probability": 0.9866118431091309
+    },
+    {
+     "word": " ta",
+     "start": 4.32,
+     "end": 4.52,
+     "probability": 0.9981381893157959
+    },
+    {
+     "word": " còn",
+     "start": 4.52,
+     "end": 4.7,
+     "probability": 0.9772207736968994
+    },
+    {
+     "word": " phải",
+     "start": 4.7,
+     "end": 4.9,
+     "probability": 0.9319571852684021
+    },
+    {
+     "word": " tính",
+     "start": 4.9,
+     "end": 5.2,
+     "probability": 0.9968307614326477
+    },
+    {
+     "word": " đến",
+     "start": 5.2,
+     "end": 5.44,
+     "probability": 0.9626047015190125
+    },
+    {
+     "word": " tỷ",
+     "start": 5.44,
+     "end": 5.86,
+     "probability": 0.8513718644777933
+    },
+    {
+     "word": " lệ",
+     "start": 5.86,
+     "end": 6.0,
+     "probability": 0.9987947940826416
+    },
+    {
+     "word": " lấp",
+     "start": 6.0,
+     "end": 6.22,
+     "probability": 0.9662027359008789
+    },
+    {
+     "word": " đầy,",
+     "start": 6.22,
+     "end": 6.52,
+     "probability": 0.998953104019165
+    },
+    {
+     "word": " chi",
+     "start": 6.62,
+     "end": 6.88,
+     "probability": 0.992895781993866
+    },
+    {
+     "word": " phí",
+     "start": 6.88,
+     "end": 7.06,
+     "probability": 0.9995109736919403
+    },
+    {
+     "word": " vận",
+     "start": 7.06,
+     "end": 7.22,
+     "probability": 0.9984007477760315
+    },
+    {
+     "word": " hành",
+     "start": 7.22,
+     "end": 7.46,
+     "probability": 0.9991273880004883
+    },
+    {
+     "word": " và",
+     "start": 7.46,
+     "end": 7.64,
+     "probability": 0.9726492762565613
+    },
+    {
+     "word": " những",
+     "start": 7.64,
+     "end": 7.82,
+     "probability": 0.9879270195960999
+    },
+    {
+     "word": " yếu",
+     "start": 7.82,
+     "end": 8.08,
+     "probability": 0.9991338551044464
+    },
+    {
+     "word": " tố",
+     "start": 8.08,
+     "end": 8.26,
+     "probability": 0.9997866451740265
+    },
+    {
+     "word": " liên",
+     "start": 8.26,
+     "end": 8.5,
+     "probability": 0.9994531273841858
+    },
+    {
+     "word": " quan",
+     "start": 8.5,
+     "end": 8.7,
+     "probability": 0.9985929131507874
+    },
+    {
+     "word": " đến",
+     "start": 8.7,
+     "end": 8.88,
+     "probability": 0.9915916919708252
+    },
+    {
+     "word": " giá",
+     "start": 8.88,
+     "end": 9.08,
+     "probability": 0.9983983337879181
+    },
+    {
+     "word": " thu.",
+     "start": 9.08,
+     "end": 9.22,
+     "probability": 0.8758615851402283
+    }
+   ]
+  }
+ ],
+ "c13": [
+  {
+   "start": 1.1400000000000006,
+   "end": 5.3,
+   "text": " Đồng tư căn hộ cho thuê không chỉ đơn giản là mua một tòa nhà rồi chờ tiền về mỗi tháng.",
+   "words": [
+    {
+     "word": " Đồng",
+     "start": 1.1400000000000006,
+     "end": 1.5,
+     "probability": 0.907111406326294
+    },
+    {
+     "word": " tư",
+     "start": 1.5,
+     "end": 1.64,
+     "probability": 0.9977544546127319
+    },
+    {
+     "word": " căn",
+     "start": 1.64,
+     "end": 1.8,
+     "probability": 0.7226822674274445
+    },
+    {
+     "word": " hộ",
+     "start": 1.8,
+     "end": 1.92,
+     "probability": 0.9960874319076538
+    },
+    {
+     "word": " cho",
+     "start": 1.92,
+     "end": 2.04,
+     "probability": 0.7055773138999939
+    },
+    {
+     "word": " thuê",
+     "start": 2.04,
+     "end": 2.28,
+     "probability": 0.9973950088024139
+    },
+    {
+     "word": " không",
+     "start": 2.28,
+     "end": 2.42,
+     "probability": 0.9964295029640198
+    },
+    {
+     "word": " chỉ",
+     "start": 2.42,
+     "end": 2.6,
+     "probability": 0.9987831711769104
+    },
+    {
+     "word": " đơn",
+     "start": 2.6,
+     "end": 2.84,
+     "probability": 0.9955886602401733
+    },
+    {
+     "word": " giản",
+     "start": 2.84,
+     "end": 3.12,
+     "probability": 0.999040424823761
+    },
+    {
+     "word": " là",
+     "start": 3.12,
+     "end": 3.3,
+     "probability": 0.9966270923614502
+    },
+    {
+     "word": " mua",
+     "start": 3.3,
+     "end": 3.6,
+     "probability": 0.995944082736969
+    },
+    {
+     "word": " một",
+     "start": 3.6,
+     "end": 3.7,
+     "probability": 0.9125506281852722
+    },
+    {
+     "word": " tòa",
+     "start": 3.7,
+     "end": 3.92,
+     "probability": 0.9982052048047384
+    },
+    {
+     "word": " nhà",
+     "start": 3.92,
+     "end": 4.06,
+     "probability": 0.9984373450279236
+    },
+    {
+     "word": " rồi",
+     "start": 4.06,
+     "end": 4.24,
+     "probability": 0.9980248212814331
+    },
+    {
+     "word": " chờ",
+     "start": 4.24,
+     "end": 4.5,
+     "probability": 0.9940261542797089
+    },
+    {
+     "word": " tiền",
+     "start": 4.5,
+     "end": 4.7,
+     "probability": 0.998109370470047
+    },
+    {
+     "word": " về",
+     "start": 4.7,
+     "end": 4.82,
+     "probability": 0.9375643134117126
+    },
+    {
+     "word": " mỗi",
+     "start": 4.82,
+     "end": 5.0,
+     "probability": 0.9992592334747314
+    },
+    {
+     "word": " tháng.",
+     "start": 5.0,
+     "end": 5.3,
+     "probability": 0.9998851120471954
+    }
+   ]
+  },
+  {
+   "start": 5.58,
+   "end": 10.18,
+   "text": " Vị trí tốt là một lợi thế nhưng mà chất lượng khách hàng cũng như là chi phí vận hành và khả năng lấp đầy",
+   "words": [
+    {
+     "word": " Vị",
+     "start": 5.58,
+     "end": 5.86,
+     "probability": 0.9965901076793671
+    },
+    {
+     "word": " trí",
+     "start": 5.86,
+     "end": 6.02,
+     "probability": 0.9990576207637787
+    },
+    {
+     "word": " tốt",
+     "start": 6.02,
+     "end": 6.24,
+     "probability": 0.9991502165794373
+    },
+    {
+     "word": " là",
+     "start": 6.24,
+     "end": 6.38,
+     "probability": 0.9981461763381958
+    },
+    {
+     "word": " một",
+     "start": 6.38,
+     "end": 6.5,
+     "probability": 0.9911884069442749
+    },
+    {
+     "word": " lợi",
+     "start": 6.5,
+     "end": 6.7,
+     "probability": 0.999737819035848
+    },
+    {
+     "word": " thế",
+     "start": 6.7,
+     "end": 6.9,
+     "probability": 0.999495267868042
+    },
+    {
+     "word": " nhưng",
+     "start": 6.9,
+     "end": 7.06,
+     "probability": 0.9690406322479248
+    },
+    {
+     "word": " mà",
+     "start": 7.06,
+     "end": 7.2,
+     "probability": 0.9351446032524109
+    },
+    {
+     "word": " chất",
+     "start": 7.2,
+     "end": 7.4,
+     "probability": 0.9988668262958527
+    },
+    {
+     "word": " lượng",
+     "start": 7.4,
+     "end": 7.56,
+     "probability": 0.9953137934207916
+    },
+    {
+     "word": " khách",
+     "start": 7.56,
+     "end": 7.76,
+     "probability": 0.9545657634735107
+    },
+    {
+     "word": " hàng",
+     "start": 7.76,
+     "end": 8.04,
+     "probability": 0.9998705387115479
+    },
+    {
+     "word": " cũng",
+     "start": 8.04,
+     "end": 8.2,
+     "probability": 0.9194049835205078
+    },
+    {
+     "word": " như",
+     "start": 8.2,
+     "end": 8.36,
+     "probability": 0.9995445609092712
+    },
+    {
+     "word": " là",
+     "start": 8.36,
+     "end": 8.44,
+     "probability": 0.8237289190292358
+    },
+    {
+     "word": " chi",
+     "start": 8.44,
+     "end": 8.62,
+     "probability": 0.9978679418563843
+    },
+    {
+     "word": " phí",
+     "start": 8.62,
+     "end": 8.84,
+     "probability": 0.9997835755348206
+    },
+    {
+     "word": " vận",
+     "start": 8.84,
+     "end": 9.0,
+     "probability": 0.9995891451835632
+    },
+    {
+     "word": " hành",
+     "start": 9.0,
+     "end": 9.2,
+     "probability": 0.9990358948707581
+    },
+    {
+     "word": " và",
+     "start": 9.2,
+     "end": 9.36,
+     "probability": 0.9992313385009766
+    },
+    {
+     "word": " khả",
+     "start": 9.36,
+     "end": 9.56,
+     "probability": 0.9996002316474915
+    },
+    {
+     "word": " năng",
+     "start": 9.56,
+     "end": 9.74,
+     "probability": 0.9644239544868469
+    },
+    {
+     "word": " lấp",
+     "start": 9.74,
+     "end": 9.92,
+     "probability": 0.9957908987998962
+    },
+    {
+     "word": " đầy",
+     "start": 9.92,
+     "end": 10.18,
+     "probability": 0.9622194170951843
+    }
+   ]
+  },
+  {
+   "start": 10.18,
+   "end": 14.38,
+   "text": " cùng những yếu tố xung quanh sẽ ảnh hưởng đến việc bài toán kinh doanh đấy của chúng ta có hiệu quả hay không.",
+   "words": [
+    {
+     "word": " cùng",
+     "start": 10.18,
+     "end": 10.6,
+     "probability": 0.8572933077812195
+    },
+    {
+     "word": " những",
+     "start": 10.6,
+     "end": 10.78,
+     "probability": 0.9979661703109741
+    },
+    {
+     "word": " yếu",
+     "start": 10.78,
+     "end": 11.0,
+     "probability": 0.9996256232261658
+    },
+    {
+     "word": " tố",
+     "start": 11.0,
+     "end": 11.16,
+     "probability": 0.999771773815155
+    },
+    {
+     "word": " xung",
+     "start": 11.16,
+     "end": 11.36,
+     "probability": 0.998417317867279
+    },
+    {
+     "word": " quanh",
+     "start": 11.36,
+     "end": 11.54,
+     "probability": 0.9991296231746674
+    },
+    {
+     "word": " sẽ",
+     "start": 11.54,
+     "end": 11.66,
+     "probability": 0.9987737536430359
+    },
+    {
+     "word": " ảnh",
+     "start": 11.66,
+     "end": 11.86,
+     "probability": 0.9989604552586874
+    },
+    {
+     "word": " hưởng",
+     "start": 11.86,
+     "end": 12.06,
+     "probability": 0.9996873736381531
+    },
+    {
+     "word": " đến",
+     "start": 12.06,
+     "end": 12.18,
+     "probability": 0.9935122132301331
+    },
+    {
+     "word": " việc",
+     "start": 12.18,
+     "end": 12.38,
+     "probability": 0.9982888102531433
+    },
+    {
+     "word": " bài",
+     "start": 12.38,
+     "end": 12.56,
+     "probability": 0.993986040353775
+    },
+    {
+     "word": " toán",
+     "start": 12.56,
+     "end": 12.7,
+     "probability": 0.9988168478012085
+    },
+    {
+     "word": " kinh",
+     "start": 12.7,
+     "end": 12.88,
+     "probability": 0.9990134537220001
+    },
+    {
+     "word": " doanh",
+     "start": 12.88,
+     "end": 13.02,
+     "probability": 0.9998166859149933
+    },
+    {
+     "word": " đấy",
+     "start": 13.02,
+     "end": 13.14,
+     "probability": 0.5655437707901001
+    },
+    {
+     "word": " của",
+     "start": 13.14,
+     "end": 13.24,
+     "probability": 0.9995887875556946
+    },
+    {
+     "word": " chúng",
+     "start": 13.24,
+     "end": 13.44,
+     "probability": 0.999852180480957
+    },
+    {
+     "word": " ta",
+     "start": 13.44,
+     "end": 13.56,
+     "probability": 0.9997726082801819
+    },
+    {
+     "word": " có",
+     "start": 13.56,
+     "end": 13.7,
+     "probability": 0.9994776844978333
+    },
+    {
+     "word": " hiệu",
+     "start": 13.7,
+     "end": 13.88,
+     "probability": 0.9992895126342773
+    },
+    {
+     "word": " quả",
+     "start": 13.88,
+     "end": 14.06,
+     "probability": 0.9998233020305634
+    },
+    {
+     "word": " hay",
+     "start": 14.06,
+     "end": 14.18,
+     "probability": 0.9980292916297913
+    },
+    {
+     "word": " không.",
+     "start": 14.18,
+     "end": 14.38,
+     "probability": 0.9999179840087891
+    }
+   ]
+  }
+ ],
+ "c18": [
+  {
+   "start": 0.0,
+   "end": 3.38,
+   "text": " Nếu anh chị đang quan tâm mô hình đầu tư cân hộ cho tuê tại Đà Nẵng,",
+   "words": [
+    {
+     "word": " Nếu",
+     "start": 0.0,
+     "end": 0.64,
+     "probability": 0.9771992564201355
+    },
+    {
+     "word": " anh",
+     "start": 0.64,
+     "end": 0.76,
+     "probability": 0.9948644042015076
+    },
+    {
+     "word": " chị",
+     "start": 0.76,
+     "end": 0.88,
+     "probability": 0.999014139175415
+    },
+    {
+     "word": " đang",
+     "start": 0.88,
+     "end": 1.02,
+     "probability": 0.9987818598747253
+    },
+    {
+     "word": " quan",
+     "start": 1.02,
+     "end": 1.2,
+     "probability": 0.9999796152114868
+    },
+    {
+     "word": " tâm",
+     "start": 1.2,
+     "end": 1.46,
+     "probability": 0.9998325407505035
+    },
+    {
+     "word": " mô",
+     "start": 1.46,
+     "end": 1.62,
+     "probability": 0.990711510181427
+    },
+    {
+     "word": " hình",
+     "start": 1.62,
+     "end": 1.76,
+     "probability": 0.9996318519115448
+    },
+    {
+     "word": " đầu",
+     "start": 1.76,
+     "end": 1.92,
+     "probability": 0.9991764426231384
+    },
+    {
+     "word": " tư",
+     "start": 1.92,
+     "end": 2.14,
+     "probability": 0.9994908571243286
+    },
+    {
+     "word": " cân",
+     "start": 2.14,
+     "end": 2.28,
+     "probability": 0.9088446199893951
+    },
+    {
+     "word": " hộ",
+     "start": 2.28,
+     "end": 2.42,
+     "probability": 0.9905700981616974
+    },
+    {
+     "word": " cho",
+     "start": 2.42,
+     "end": 2.56,
+     "probability": 0.87782222032547
+    },
+    {
+     "word": " tuê",
+     "start": 2.56,
+     "end": 2.8,
+     "probability": 0.8810302019119263
+    },
+    {
+     "word": " tại",
+     "start": 2.8,
+     "end": 3.0,
+     "probability": 0.9979581832885742
+    },
+    {
+     "word": " Đà",
+     "start": 3.0,
+     "end": 3.16,
+     "probability": 0.9957903325557709
+    },
+    {
+     "word": " Nẵng,",
+     "start": 3.16,
+     "end": 3.38,
+     "probability": 0.9925821125507355
+    }
+   ]
+  },
+  {
+   "start": 3.58,
+   "end": 9.18,
+   "text": " thì nghĩ rằng anh chị lên đi khảo sát thực địa, tìm hiểu cách vận hành và kiểm tra xem bài toán dòng tiền có hiệu quả hay không.",
+   "words": [
+    {
+     "word": " thì",
+     "start": 3.58,
+     "end": 3.7,
+     "probability": 0.7627203464508057
+    },
+    {
+     "word": " nghĩ",
+     "start": 3.7,
+     "end": 3.84,
+     "probability": 0.7259401082992554
+    },
+    {
+     "word": " rằng",
+     "start": 3.84,
+     "end": 4.02,
+     "probability": 0.9780098795890808
+    },
+    {
+     "word": " anh",
+     "start": 4.02,
+     "end": 4.18,
+     "probability": 0.9997184872627258
+    },
+    {
+     "word": " chị",
+     "start": 4.18,
+     "end": 4.3,
+     "probability": 0.9999147653579712
+    },
+    {
+     "word": " lên",
+     "start": 4.3,
+     "end": 4.48,
+     "probability": 0.9857263565063477
+    },
+    {
+     "word": " đi",
+     "start": 4.48,
+     "end": 4.64,
+     "probability": 0.9952976107597351
+    },
+    {
+     "word": " khảo",
+     "start": 4.64,
+     "end": 4.82,
+     "probability": 0.9471861124038696
+    },
+    {
+     "word": " sát",
+     "start": 4.82,
+     "end": 5.0,
+     "probability": 0.9878821969032288
+    },
+    {
+     "word": " thực",
+     "start": 5.0,
+     "end": 5.16,
+     "probability": 0.9967477321624756
+    },
+    {
+     "word": " địa,",
+     "start": 5.16,
+     "end": 5.42,
+     "probability": 0.8242166936397552
+    },
+    {
+     "word": " tìm",
+     "start": 5.72,
+     "end": 6.08,
+     "probability": 0.9998488823572794
+    },
+    {
+     "word": " hiểu",
+     "start": 6.08,
+     "end": 6.22,
+     "probability": 0.9996534287929535
+    },
+    {
+     "word": " cách",
+     "start": 6.22,
+     "end": 6.38,
+     "probability": 0.9997825026512146
+    },
+    {
+     "word": " vận",
+     "start": 6.38,
+     "end": 6.56,
+     "probability": 0.9753072261810303
+    },
+    {
+     "word": " hành",
+     "start": 6.56,
+     "end": 6.78,
+     "probability": 0.9993757903575897
+    },
+    {
+     "word": " và",
+     "start": 6.78,
+     "end": 6.94,
+     "probability": 0.9999419450759888
+    },
+    {
+     "word": " kiểm",
+     "start": 6.94,
+     "end": 7.22,
+     "probability": 0.999853253364563
+    },
+    {
+     "word": " tra",
+     "start": 7.22,
+     "end": 7.44,
+     "probability": 0.9995355606079102
+    },
+    {
+     "word": " xem",
+     "start": 7.44,
+     "end": 7.66,
+     "probability": 0.9983482360839844
+    },
+    {
+     "word": " bài",
+     "start": 7.66,
+     "end": 7.84,
+     "probability": 0.9979006052017212
+    },
+    {
+     "word": " toán",
+     "start": 7.84,
+     "end": 8.02,
+     "probability": 0.9991269707679749
+    },
+    {
+     "word": " dòng",
+     "start": 8.02,
+     "end": 8.18,
+     "probability": 0.9969324171543121
+    },
+    {
+     "word": " tiền",
+     "start": 8.18,
+     "end": 8.38,
+     "probability": 0.9990981221199036
+    },
+    {
+     "word": " có",
+     "start": 8.38,
+     "end": 8.54,
+     "probability": 0.9999443292617798
+    },
+    {
+     "word": " hiệu",
+     "start": 8.54,
+     "end": 8.7,
+     "probability": 0.9996397793292999
+    },
+    {
+     "word": " quả",
+     "start": 8.7,
+     "end": 8.84,
+     "probability": 0.9998162090778351
+    },
+    {
+     "word": " hay",
+     "start": 8.84,
+     "end": 8.98,
+     "probability": 0.9998645782470703
+    },
+    {
+     "word": " không.",
+     "start": 8.98,
+     "end": 9.18,
+     "probability": 0.9999752044677734
+    }
+   ]
+  },
+  {
+   "start": 9.58,
+   "end": 12.74,
+   "text": " Bởi vì một bất động sản tốt thì không chỉ đơn giản là có vị trí đẹp,",
+   "words": [
+    {
+     "word": " Bởi",
+     "start": 9.58,
+     "end": 9.94,
+     "probability": 0.9970521330833435
+    },
+    {
+     "word": " vì",
+     "start": 9.94,
+     "end": 10.02,
+     "probability": 0.9999415874481201
+    },
+    {
+     "word": " một",
+     "start": 10.02,
+     "end": 10.12,
+     "probability": 0.9237738847732544
+    },
+    {
+     "word": " bất",
+     "start": 10.12,
+     "end": 10.26,
+     "probability": 0.9763837456703186
+    },
+    {
+     "word": " động",
+     "start": 10.26,
+     "end": 10.28,
+     "probability": 0.94016432762146
+    },
+    {
+     "word": " sản",
+     "start": 10.28,
+     "end": 10.52,
+     "probability": 0.9981385767459869
+    },
+    {
+     "word": " tốt",
+     "start": 10.52,
+     "end": 10.82,
+     "probability": 0.9998160004615784
+    },
+    {
+     "word": " thì",
+     "start": 10.82,
+     "end": 10.98,
+     "probability": 0.9972621202468872
+    },
+    {
+     "word": " không",
+     "start": 10.98,
+     "end": 11.16,
+     "probability": 0.9999114274978638
+    },
+    {
+     "word": " chỉ",
+     "start": 11.16,
+     "end": 11.34,
+     "probability": 0.9999438524246216
+    },
+    {
+     "word": " đơn",
+     "start": 11.34,
+     "end": 11.56,
+     "probability": 0.9998570680618286
+    },
+    {
+     "word": " giản",
+     "start": 11.56,
+     "end": 11.82,
+     "probability": 0.9992090463638306
+    },
+    {
+     "word": " là",
+     "start": 11.82,
+     "end": 11.98,
+     "probability": 0.995334804058075
+    },
+    {
+     "word": " có",
+     "start": 11.98,
+     "end": 12.1,
+     "probability": 0.9999353885650635
+    },
+    {
+     "word": " vị",
+     "start": 12.1,
+     "end": 12.28,
+     "probability": 0.9999068975448608
+    },
+    {
+     "word": " trí",
+     "start": 12.28,
+     "end": 12.48,
+     "probability": 0.9999592304229736
+    },
+    {
+     "word": " đẹp,",
+     "start": 12.48,
+     "end": 12.74,
+     "probability": 0.9999256531397501
+    }
+   ]
+  },
+  {
+   "start": 12.84,
+   "end": 15.96,
+   "text": " mà còn phải xem cách vận hành và khả năng khai thác có hiệu quả hay không.",
+   "words": [
+    {
+     "word": " mà",
+     "start": 12.84,
+     "end": 12.94,
+     "probability": 0.999880313873291
+    },
+    {
+     "word": " còn",
+     "start": 12.94,
+     "end": 13.14,
+     "probability": 0.999755322933197
+    },
+    {
+     "word": " phải",
+     "start": 13.14,
+     "end": 13.36,
+     "probability": 0.9960111379623413
+    },
+    {
+     "word": " xem",
+     "start": 13.36,
+     "end": 13.68,
+     "probability": 0.9999253749847412
+    },
+    {
+     "word": " cách",
+     "start": 13.68,
+     "end": 13.9,
+     "probability": 0.8559741973876953
+    },
+    {
+     "word": " vận",
+     "start": 13.9,
+     "end": 14.16,
+     "probability": 0.9993996620178223
+    },
+    {
+     "word": " hành",
+     "start": 14.16,
+     "end": 14.38,
+     "probability": 0.999954342842102
+    },
+    {
+     "word": " và",
+     "start": 14.38,
+     "end": 14.5,
+     "probability": 0.9999638795852661
+    },
+    {
+     "word": " khả",
+     "start": 14.5,
+     "end": 14.68,
+     "probability": 0.9997812211513519
+    },
+    {
+     "word": " năng",
+     "start": 14.68,
+     "end": 14.82,
+     "probability": 0.9985108375549316
+    },
+    {
+     "word": " khai",
+     "start": 14.82,
+     "end": 15.0,
+     "probability": 0.834782063961029
+    },
+    {
+     "word": " thác",
+     "start": 15.0,
+     "end": 15.16,
+     "probability": 0.9979049563407898
+    },
+    {
+     "word": " có",
+     "start": 15.16,
+     "end": 15.28,
+     "probability": 0.9998985528945923
+    },
+    {
+     "word": " hiệu",
+     "start": 15.28,
+     "end": 15.46,
+     "probability": 0.9998577535152435
+    },
+    {
+     "word": " quả",
+     "start": 15.46,
+     "end": 15.62,
+     "probability": 0.9999635219573975
+    },
+    {
+     "word": " hay",
+     "start": 15.62,
+     "end": 15.76,
+     "probability": 0.9999290704727173
+    },
+    {
+     "word": " không.",
+     "start": 15.76,
+     "end": 15.96,
+     "probability": 0.9999740123748779
+    }
+   ]
+  },
+  {
+   "start": 16.32,
+   "end": 19.22,
+   "text": " Nếu anh chị đang quan tâm đến một dòng bất động sản dòng tiền tại Đà Nẵng,",
+   "words": [
+    {
+     "word": " Nếu",
+     "start": 16.32,
+     "end": 16.64,
+     "probability": 0.9995977580547333
+    },
+    {
+     "word": " anh",
+     "start": 16.64,
+     "end": 16.72,
+     "probability": 0.9983464479446411
+    },
+    {
+     "word": " chị",
+     "start": 16.72,
+     "end": 16.82,
+     "probability": 0.999823272228241
+    },
+    {
+     "word": " đang",
+     "start": 16.82,
+     "end": 16.96,
+     "probability": 0.9997133612632751
+    },
+    {
+     "word": " quan",
+     "start": 16.96,
+     "end": 17.18,
+     "probability": 0.9999866485595703
+    },
+    {
+     "word": " tâm",
+     "start": 17.18,
+     "end": 17.46,
+     "probability": 0.9999696612358093
+    },
+    {
+     "word": " đến",
+     "start": 17.46,
+     "end": 17.6,
+     "probability": 0.9911976456642151
+    },
+    {
+     "word": " một",
+     "start": 17.6,
+     "end": 17.7,
+     "probability": 0.9904255270957947
+    },
+    {
+     "word": " dòng",
+     "start": 17.7,
+     "end": 17.86,
+     "probability": 0.998680830001831
+    },
+    {
+     "word": " bất",
+     "start": 17.86,
+     "end": 18.0,
+     "probability": 0.9985969066619873
+    },
+    {
+     "word": " động",
+     "start": 18.0,
+     "end": 18.06,
+     "probability": 0.998781144618988
+    },
+    {
+     "word": " sản",
+     "start": 18.06,
+     "end": 18.26,
+     "probability": 0.9999471306800842
+    },
+    {
+     "word": " dòng",
+     "start": 18.26,
+     "end": 18.44,
+     "probability": 0.9992351233959198
+    },
+    {
+     "word": " tiền",
+     "start": 18.44,
+     "end": 18.66,
+     "probability": 0.9998607933521271
+    },
+    {
+     "word": " tại",
+     "start": 18.66,
+     "end": 18.84,
+     "probability": 0.9996949434280396
+    },
+    {
+     "word": " Đà",
+     "start": 18.84,
+     "end": 19.06,
+     "probability": 0.9996687173843384
+    },
+    {
+     "word": " Nẵng,",
+     "start": 19.06,
+     "end": 19.22,
+     "probability": 0.9996486455202103
+    }
+   ]
+  },
+  {
+   "start": 19.36,
+   "end": 21.76,
+   "text": " thì hãy comment xuống bên dưới để chúng có thể hỗ trợ anh chị.",
+   "words": [
+    {
+     "word": " thì",
+     "start": 19.36,
+     "end": 19.44,
+     "probability": 0.9941678047180176
+    },
+    {
+     "word": " hãy",
+     "start": 19.44,
+     "end": 19.56,
+     "probability": 0.99969482421875
+    },
+    {
+     "word": " comment",
+     "start": 19.56,
+     "end": 19.9,
+     "probability": 0.9921048879623413
+    },
+    {
+     "word": " xuống",
+     "start": 19.9,
+     "end": 20.2,
+     "probability": 0.9945028722286224
+    },
+    {
+     "word": " bên",
+     "start": 20.2,
+     "end": 20.34,
+     "probability": 0.9992477893829346
+    },
+    {
+     "word": " dưới",
+     "start": 20.34,
+     "end": 20.62,
+     "probability": 0.9999209642410278
+    },
+    {
+     "word": " để",
+     "start": 20.62,
+     "end": 20.74,
+     "probability": 0.9848517775535583
+    },
+    {
+     "word": " chúng",
+     "start": 20.74,
+     "end": 20.82,
+     "probability": 0.607615053653717
+    },
+    {
+     "word": " có",
+     "start": 20.82,
+     "end": 20.96,
+     "probability": 0.926135241985321
+    },
+    {
+     "word": " thể",
+     "start": 20.96,
+     "end": 21.02,
+     "probability": 0.9997425675392151
+    },
+    {
+     "word": " hỗ",
+     "start": 21.02,
+     "end": 21.24,
+     "probability": 0.9996725022792816
+    },
+    {
+     "word": " trợ",
+     "start": 21.24,
+     "end": 21.42,
+     "probability": 0.9989845156669617
+    },
+    {
+     "word": " anh",
+     "start": 21.42,
+     "end": 21.56,
+     "probability": 0.9992530941963196
+    },
+    {
+     "word": " chị.",
+     "start": 21.56,
+     "end": 21.76,
+     "probability": 0.9999376535415649
+    }
+   ]
+  },
+  {
+   "start": 21.76,
+   "end": 25.66,
+   "text": " Và đừng quên follow kênh của Thúy để cập nhật thêm những thông tin mới nhất về trường bất động sản",
+   "words": [
+    {
+     "word": " Và",
+     "start": 21.76,
+     "end": 22.36,
+     "probability": 0.7895830869674683
+    },
+    {
+     "word": " đừng",
+     "start": 22.36,
+     "end": 22.54,
+     "probability": 0.9995811879634857
+    },
+    {
+     "word": " quên",
+     "start": 22.54,
+     "end": 22.8,
+     "probability": 0.9995435178279877
+    },
+    {
+     "word": " follow",
+     "start": 22.8,
+     "end": 23.0,
+     "probability": 0.9605310559272766
+    },
+    {
+     "word": " kênh",
+     "start": 23.0,
+     "end": 23.26,
+     "probability": 0.9987905422846476
+    },
+    {
+     "word": " của",
+     "start": 23.26,
+     "end": 23.34,
+     "probability": 0.718349277973175
+    },
+    {
+     "word": " Thúy",
+     "start": 23.34,
+     "end": 23.54,
+     "probability": 0.9928626219431559
+    },
+    {
+     "word": " để",
+     "start": 23.54,
+     "end": 23.66,
+     "probability": 0.9819275736808777
+    },
+    {
+     "word": " cập",
+     "start": 23.66,
+     "end": 23.8,
+     "probability": 0.8489975929260254
+    },
+    {
+     "word": " nhật",
+     "start": 23.8,
+     "end": 23.9,
+     "probability": 0.7010092735290527
+    },
+    {
+     "word": " thêm",
+     "start": 23.9,
+     "end": 24.06,
+     "probability": 0.9965664744377136
+    },
+    {
+     "word": " những",
+     "start": 24.06,
+     "end": 24.16,
+     "probability": 0.9839687347412109
+    },
+    {
+     "word": " thông",
+     "start": 24.16,
+     "end": 24.34,
+     "probability": 0.9991543591022491
+    },
+    {
+     "word": " tin",
+     "start": 24.34,
+     "end": 24.46,
+     "probability": 0.999921441078186
+    },
+    {
+     "word": " mới",
+     "start": 24.46,
+     "end": 24.7,
+     "probability": 0.9995811581611633
+    },
+    {
+     "word": " nhất",
+     "start": 24.7,
+     "end": 24.88,
+     "probability": 0.9999326467514038
+    },
+    {
+     "word": " về",
+     "start": 24.88,
+     "end": 24.96,
+     "probability": 0.9906402826309204
+    },
+    {
+     "word": " trường",
+     "start": 24.96,
+     "end": 25.16,
+     "probability": 0.9725207984447479
+    },
+    {
+     "word": " bất",
+     "start": 25.16,
+     "end": 25.3,
+     "probability": 0.8696561455726624
+    },
+    {
+     "word": " động",
+     "start": 25.3,
+     "end": 25.4,
+     "probability": 0.9837247133255005
+    },
+    {
+     "word": " sản",
+     "start": 25.4,
+     "end": 25.66,
+     "probability": 0.9974988996982574
+    }
+   ]
+  },
+  {
+   "start": 26.1,
+   "end": 28.18,
+   "text": " Nguyễn Thúy, bất động sản dòng tiền tại Đà Nẵng",
+   "words": [
+    {
+     "word": " Nguyễn",
+     "start": 26.1,
+     "end": 26.46,
+     "probability": 0.8714569509029388
+    },
+    {
+     "word": " Thúy,",
+     "start": 26.46,
+     "end": 26.72,
+     "probability": 0.9998908241589864
+    },
+    {
+     "word": " bất",
+     "start": 26.84,
+     "end": 26.9,
+     "probability": 0.886321634054184
+    },
+    {
+     "word": " động",
+     "start": 26.9,
+     "end": 27.0,
+     "probability": 0.9996947050094604
+    },
+    {
+     "word": " sản",
+     "start": 27.0,
+     "end": 27.18,
+     "probability": 0.9999637007713318
+    },
+    {
+     "word": " dòng",
+     "start": 27.18,
+     "end": 27.38,
+     "probability": 0.9864250421524048
+    },
+    {
+     "word": " tiền",
+     "start": 27.38,
+     "end": 27.62,
+     "probability": 0.9990274310112
+    },
+    {
+     "word": " tại",
+     "start": 27.62,
+     "end": 27.82,
+     "probability": 0.9983671307563782
+    },
+    {
+     "word": " Đà",
+     "start": 27.82,
+     "end": 28.04,
+     "probability": 0.9925694167613983
+    },
+    {
+     "word": " Nẵng",
+     "start": 28.04,
+     "end": 28.18,
+     "probability": 0.9886399060487747
+    }
+   ]
+  }
+ ]
+}

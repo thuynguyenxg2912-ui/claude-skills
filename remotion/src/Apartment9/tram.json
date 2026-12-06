@@ -1,0 +1,263 @@
+[
+ {
+  "ten": "t01-toa-nha",
+  "clip": "c4",
+  "tuGoc": 4.0,
+  "toc": 1.0,
+  "tu": 0.0,
+  "den": 1.35,
+  "dai": 1.35
+ },
+ {
+  "ten": "t02-loi-vao",
+  "clip": "c2",
+  "tuGoc": 2.0,
+  "toc": 1.0,
+  "tu": 8.12,
+  "den": 10.42,
+  "dai": 2.3
+ },
+ {
+  "ten": "t03-phong-ngu",
+  "clip": "c8",
+  "tuGoc": 1.0,
+  "toc": 1.0,
+  "tu": 17.1,
+  "den": 20.1,
+  "dai": 3.0
+ },
+ {
+  "ten": "t04-phong-ngu-2",
+  "clip": "c7",
+  "tuGoc": 0.5,
+  "toc": 1.0,
+  "tu": 20.1,
+  "den": 22.9,
+  "dai": 2.8
+ },
+ {
+  "ten": "t05-phong-ngu-3",
+  "clip": "c8",
+  "tuGoc": 9.0,
+  "toc": 1.0,
+  "tu": 22.9,
+  "den": 25.37,
+  "dai": 2.47
+ },
+ {
+  "ten": "t06-bep",
+  "clip": "c6",
+  "tuGoc": 4.3,
+  "toc": 1.0,
+  "tu": 25.37,
+  "den": 28.97,
+  "dai": 3.6
+ },
+ {
+  "ten": "t07-tu-lanh",
+  "clip": "c6",
+  "tuGoc": 0.0,
+  "toc": 1.0,
+  "tu": 28.97,
+  "den": 30.32,
+  "dai": 1.35
+ },
+ {
+  "ten": "t08-lo-vi-song",
+  "clip": "c6",
+  "tuGoc": 14.6,
+  "toc": 1.0,
+  "tu": 30.32,
+  "den": 31.72,
+  "dai": 1.4
+ },
+ {
+  "ten": "t09-may-giat",
+  "clip": "c6",
+  "tuGoc": 9.0,
+  "toc": 1.0,
+  "tu": 31.72,
+  "den": 32.77,
+  "dai": 1.05
+ },
+ {
+  "ten": "t10-bep-toan-canh",
+  "clip": "c8",
+  "tuGoc": 37.0,
+  "toc": 1.0,
+  "tu": 32.77,
+  "den": 34.4,
+  "dai": 1.63
+ },
+ {
+  "ten": "t11-pho-ngay",
+  "clip": "c5",
+  "tuGoc": 0.3,
+  "toc": 1.0,
+  "tu": 34.4,
+  "den": 38.4,
+  "dai": 4.0
+ },
+ {
+  "ten": "t12-via-he",
+  "clip": "c14",
+  "tuGoc": 1.8,
+  "toc": 1.0,
+  "tu": 38.4,
+  "den": 41.6,
+  "dai": 3.2
+ },
+ {
+  "ten": "t13-toa-nha-dem",
+  "clip": "c16",
+  "tuGoc": 1.8,
+  "toc": 1.0,
+  "tu": 41.6,
+  "den": 43.6,
+  "dai": 2.0
+ },
+ {
+  "ten": "t14-cong-trinh",
+  "clip": "c3",
+  "tuGoc": 5.0,
+  "toc": 1.0,
+  "tu": 43.6,
+  "den": 45.4,
+  "dai": 1.8
+ },
+ {
+  "ten": "t15-can-cau",
+  "clip": "c16",
+  "tuGoc": 5.5,
+  "toc": 1.0,
+  "tu": 45.4,
+  "den": 48.07,
+  "dai": 2.67
+ },
+ {
+  "ten": "t16-luoi-xanh",
+  "clip": "c3",
+  "tuGoc": 11.0,
+  "toc": 1.0,
+  "tu": 48.07,
+  "den": 50.07,
+  "dai": 2.0
+ },
+ {
+  "ten": "t17-cong-trinh-2",
+  "clip": "c4",
+  "tuGoc": 8.6,
+  "toc": 1.0,
+  "tu": 50.07,
+  "den": 52.07,
+  "dai": 2.0
+ },
+ {
+  "ten": "t18-phong-gia",
+  "clip": "c8",
+  "tuGoc": 0.0,
+  "toc": 1.0,
+  "tu": 54.17,
+  "den": 59.52,
+  "dai": 5.35
+ },
+ {
+  "ten": "t19-phong-doanh-thu",
+  "clip": "c7",
+  "tuGoc": 2.0,
+  "toc": 1.0,
+  "tu": 59.52,
+  "den": 65.67,
+  "dai": 6.15
+ },
+ {
+  "ten": "t20-phong-khach",
+  "clip": "c8",
+  "tuGoc": 16.5,
+  "toc": 1.0,
+  "tu": 65.67,
+  "den": 68.47,
+  "dai": 2.8
+ },
+ {
+  "ten": "t21-hanh-lang",
+  "clip": "c8",
+  "tuGoc": 27.5,
+  "toc": 1.0,
+  "tu": 68.47,
+  "den": 72.27,
+  "dai": 3.8
+ },
+ {
+  "ten": "t22-phong-cao-diem",
+  "clip": "c7",
+  "tuGoc": 9.0,
+  "toc": 1.0,
+  "tu": 72.27,
+  "den": 76.7,
+  "dai": 4.43
+ },
+ {
+  "ten": "t23-loi-di",
+  "clip": "c8",
+  "tuGoc": 31.0,
+  "toc": 1.0,
+  "tu": 76.7,
+  "den": 79.23,
+  "dai": 2.53
+ },
+ {
+  "ten": "t24-phong-don",
+  "clip": "c8",
+  "tuGoc": 21.0,
+  "toc": 1.0,
+  "tu": 79.23,
+  "den": 83.83,
+  "dai": 4.6
+ },
+ {
+  "ten": "t25-giat-say",
+  "clip": "c6",
+  "tuGoc": 8.6,
+  "toc": 1.0,
+  "tu": 83.83,
+  "den": 85.83,
+  "dai": 2.0
+ },
+ {
+  "ten": "t26-phong-11tr",
+  "clip": "c7",
+  "tuGoc": 0.0,
+  "toc": 1.0,
+  "tu": 85.83,
+  "den": 90.93,
+  "dai": 5.1
+ },
+ {
+  "ten": "t27-chi-mua-toa-nha",
+  "clip": "c2",
+  "tuGoc": 4.4,
+  "toc": 1.0,
+  "tu": 102.82,
+  "den": 104.62,
+  "dai": 1.8
+ },
+ {
+  "ten": "t28-vi-tri",
+  "clip": "c5",
+  "tuGoc": 5.5,
+  "toc": 1.0,
+  "tu": 104.82,
+  "den": 106.22,
+  "dai": 1.4
+ },
+ {
+  "ten": "t29-khao-sat",
+  "clip": "c3",
+  "tuGoc": 26.0,
+  "toc": 1.0,
+  "tu": 117.32,
+  "den": 119.22,
+  "dai": 1.9
+ }
+]

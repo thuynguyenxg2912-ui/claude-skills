@@ -6,6 +6,7 @@ import { KeywordKitCompositions } from "./keyword-kit/Compositions";
 import { FPS as GDTV_FPS, GoiDienTuVan, TONG_FRAME as GDTV_FRAMES } from "./GoiDienTuVan/GoiDienTuVan";
 import { FPS as HADL_FPS, HoiAnDenLong, HoiAnDenLongKhongNhac, TONG_FRAME as HADL_FRAMES } from "./HoiAnDenLong/HoiAnDenLong";
 import { FPS as FMS_FPS, FuramaMegaSale, FuramaMegaSaleKhongNhac, TONG_FRAME as FMS_FRAMES } from "./FuramaMegaSale/FuramaMegaSale";
+import { Apartment9, Apartment9KhongNhac, FPS as A9_FPS, TONG_FRAME as A9_FRAMES } from "./Apartment9/Apartment9";
 import { FPS as SC_FPS, SunCosta, SunCostaKhongNhac, TONG_FRAME as SC_FRAMES } from "./SunCosta/SunCosta";
 import { BST_FPS, BST_FRAMES, BoSuuTapPhongCach } from "./keyword-mix/BoSuuTap";
 
@@ -13,6 +14,8 @@ import { BST_FPS, BST_FRAMES, BoSuuTapPhongCach } from "./keyword-mix/BoSuuTap";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="Apartment9" component={Apartment9} durationInFrames={A9_FRAMES} fps={A9_FPS} width={1080} height={1920} />
+      <Composition id="Apartment9-KhongNhac" component={Apartment9KhongNhac} durationInFrames={A9_FRAMES} fps={A9_FPS} width={1080} height={1920} />
       <Composition id="SunCosta" component={SunCosta} durationInFrames={SC_FRAMES} fps={SC_FPS} width={1080} height={1920} />
       <Composition id="SunCosta-KhongNhac" component={SunCostaKhongNhac} durationInFrames={SC_FRAMES} fps={SC_FPS} width={1080} height={1920} />
       <Composition id="FuramaMegaSale" component={FuramaMegaSale} durationInFrames={FMS_FRAMES} fps={FMS_FPS} width={1080} height={1920} />

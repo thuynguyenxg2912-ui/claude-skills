@@ -1,0 +1,827 @@
+{
+ "doan": [
+  {
+   "clip": "c9",
+   "tu": 0.0,
+   "den": 7.57
+  },
+  {
+   "clip": "c10",
+   "tu": 7.57,
+   "den": 17.1
+  },
+  {
+   "clip": "c6",
+   "tu": 17.1,
+   "den": 25.37
+  },
+  {
+   "clip": "c6",
+   "tu": 25.37,
+   "den": 34.4
+  },
+  {
+   "clip": "c14",
+   "tu": 34.4,
+   "den": 41.6
+  },
+  {
+   "clip": "c16",
+   "tu": 41.6,
+   "den": 48.07
+  },
+  {
+   "clip": "c16",
+   "tu": 48.07,
+   "den": 52.07
+  },
+  {
+   "clip": "c17",
+   "tu": 52.07,
+   "den": 54.17
+  },
+  {
+   "clip": "c8",
+   "tu": 54.17,
+   "den": 68.47
+  },
+  {
+   "clip": "c8",
+   "tu": 68.47,
+   "den": 76.7
+  },
+  {
+   "clip": "c8",
+   "tu": 76.7,
+   "den": 79.23
+  },
+  {
+   "clip": "c8",
+   "tu": 79.23,
+   "den": 90.93
+  },
+  {
+   "clip": "c11",
+   "tu": 90.93,
+   "den": 100.27
+  },
+  {
+   "clip": "c13",
+   "tu": 100.27,
+   "den": 113.77
+  },
+  {
+   "clip": "c18",
+   "tu": 113.77,
+   "den": 142.17
+  }
+ ],
+ "tong": 142.17,
+ "phuDe": [
+  {
+   "chu": "Tòa apartment với",
+   "tu": 0.14,
+   "den": 1.36
+  },
+  {
+   "chu": "9 phòng studio",
+   "tu": 1.36,
+   "den": 2.47
+  },
+  {
+   "chu": "Mỗi 1 tháng thu về",
+   "tu": 2.9,
+   "den": 4.04
+  },
+  {
+   "chu": "Khoảng 85 triệu",
+   "tu": 4.04,
+   "den": 5.21
+  },
+  {
+   "chu": "Vậy thực tế chủ nhà",
+   "tu": 5.4,
+   "den": 6.56
+  },
+  {
+   "chu": "Còn lại bao nhiêu?",
+   "tu": 6.56,
+   "den": 7.55
+  },
+  {
+   "chu": "Đây là",
+   "tu": 7.68,
+   "den": 8.14
+  },
+  {
+   "chu": "Một tòa căn hộ đã",
+   "tu": 8.14,
+   "den": 8.88
+  },
+  {
+   "chu": "Vận hành từ",
+   "tu": 8.88,
+   "den": 9.46
+  },
+  {
+   "chu": "Đầu năm 2024",
+   "tu": 9.46,
+   "den": 10.47
+  },
+  {
+   "chu": "Và ngày hôm nay Thuý",
+   "tu": 10.62,
+   "den": 11.7
+  },
+  {
+   "chu": "Sẽ chia sẻ những con số",
+   "tu": 11.7,
+   "den": 12.7
+  },
+  {
+   "chu": "Thực tế để có thể",
+   "tu": 12.7,
+   "den": 13.6
+  },
+  {
+   "chu": "Thấy rằng là",
+   "tu": 13.6,
+   "den": 14.04
+  },
+  {
+   "chu": "Một tòa căn hộ",
+   "tu": 14.04,
+   "den": 14.7
+  },
+  {
+   "chu": "Vận hành như thế này",
+   "tu": 14.7,
+   "den": 15.36
+  },
+  {
+   "chu": "Thì tổng các chi phí",
+   "tu": 15.36,
+   "den": 16.46
+  },
+  {
+   "chu": "Sẽ như thế nào?",
+   "tu": 16.46,
+   "den": 17.1
+  },
+  {
+   "chu": "Về loại hình căn hộ",
+   "tu": 17.1,
+   "den": 18.4
+  },
+  {
+   "chu": "Ở đây thì các phòng",
+   "tu": 18.4,
+   "den": 19.26
+  },
+  {
+   "chu": "Sẽ được thiết kế đầy",
+   "tu": 19.26,
+   "den": 20.22
+  },
+  {
+   "chu": "Đủ nội thất",
+   "tu": 20.22,
+   "den": 20.99
+  },
+  {
+   "chu": "Phục vụ cho nhu cầu",
+   "tu": 21.02,
+   "den": 22.92
+  },
+  {
+   "chu": "Khách thuê lưu trú",
+   "tu": 22.92,
+   "den": 23.84
+  },
+  {
+   "chu": "Ngắn ngày hoặc là",
+   "tu": 23.84,
+   "den": 24.76
+  },
+  {
+   "chu": "Dài ngày",
+   "tu": 24.76,
+   "den": 25.41
+  },
+  {
+   "chu": "Phần bếp có thể nhìn",
+   "tu": 25.45,
+   "den": 26.83
+  },
+  {
+   "chu": "Thấy là sẽ có bếp",
+   "tu": 26.83,
+   "den": 29.0
+  },
+  {
+   "chu": "Có tủ lạnh",
+   "tu": 29.03,
+   "den": 30.08
+  },
+  {
+   "chu": "Có lò vi sóng",
+   "tu": 30.39,
+   "den": 31.48
+  },
+  {
+   "chu": "Có máy giặt",
+   "tu": 31.75,
+   "den": 32.58
+  },
+  {
+   "chu": "Đầy đủ công năng",
+   "tu": 32.87,
+   "den": 34.4
+  },
+  {
+   "chu": "Điểm thuận lợi của",
+   "tu": 34.4,
+   "den": 35.48
+  },
+  {
+   "chu": "Tòa nhà là vị trí",
+   "tu": 35.48,
+   "den": 36.46
+  },
+  {
+   "chu": "Khá tốt",
+   "tu": 36.46,
+   "den": 37.15
+  },
+  {
+   "chu": "Giao thông thuận tiện",
+   "tu": 37.38,
+   "den": 38.41
+  },
+  {
+   "chu": "Đặc biệt là khu",
+   "tu": 38.44,
+   "den": 39.48
+  },
+  {
+   "chu": "Vỉa hè có thể",
+   "tu": 39.48,
+   "den": 40.64
+  },
+  {
+   "chu": "Tận dụng kinh doanh",
+   "tu": 40.64,
+   "den": 41.6
+  },
+  {
+   "chu": "Tuy nhiên là tòa nhà",
+   "tu": 41.6,
+   "den": 42.58
+  },
+  {
+   "chu": "Có một vấn đề đang",
+   "tu": 42.58,
+   "den": 43.6
+  },
+  {
+   "chu": "Ảnh hưởng trực tiếp đến",
+   "tu": 43.6,
+   "den": 44.52
+  },
+  {
+   "chu": "Hoạt động kinh doanh",
+   "tu": 44.52,
+   "den": 45.42
+  },
+  {
+   "chu": "Đó là tiếng ồn từ",
+   "tu": 45.42,
+   "den": 46.7
+  },
+  {
+   "chu": "Công trình xây dựng",
+   "tu": 46.7,
+   "den": 47.4
+  },
+  {
+   "chu": "Xung quanh",
+   "tu": 47.4,
+   "den": 48.09
+  },
+  {
+   "chu": "Vì vậy nên là",
+   "tu": 48.19,
+   "den": 49.11
+  },
+  {
+   "chu": "Giá thuê ở thời điểm",
+   "tu": 49.11,
+   "den": 50.07
+  },
+  {
+   "chu": "Hiện tại đang thấp hơn",
+   "tu": 50.07,
+   "den": 51.01
+  },
+  {
+   "chu": "So với mặt bằng chung",
+   "tu": 51.01,
+   "den": 52.12
+  },
+  {
+   "chu": "Vậy bài toán kinh doanh",
+   "tu": 52.19,
+   "den": 53.15
+  },
+  {
+   "chu": "Thực tế sẽ",
+   "tu": 53.15,
+   "den": 53.59
+  },
+  {
+   "chu": "Như thế nào?",
+   "tu": 53.59,
+   "den": 54.17
+  },
+  {
+   "chu": "Hiện tại giá cho thuê",
+   "tu": 54.17,
+   "den": 55.63
+  },
+  {
+   "chu": "Trung bình mỗi phòng",
+   "tu": 55.63,
+   "den": 56.49
+  },
+  {
+   "chu": "Dao động khoảng 7,5 đến",
+   "tu": 56.49,
+   "den": 58.09
+  },
+  {
+   "chu": "9,5 triệu đồng mỗi tháng",
+   "tu": 58.09,
+   "den": 59.52
+  },
+  {
+   "chu": "Nếu mà",
+   "tu": 59.83,
+   "den": 60.39
+  },
+  {
+   "chu": "Tính đủ cả 9 phòng",
+   "tu": 60.39,
+   "den": 61.49
+  },
+  {
+   "chu": "Thì doanh thu sẽ đạt",
+   "tu": 61.49,
+   "den": 62.55
+  },
+  {
+   "chu": "Khoảng từ 67,5 cho đến",
+   "tu": 62.55,
+   "den": 64.31
+  },
+  {
+   "chu": "85,5 triệu",
+   "tu": 64.31,
+   "den": 65.64
+  },
+  {
+   "chu": "Khi mà các phòng đều",
+   "tu": 66.13,
+   "den": 67.27
+  },
+  {
+   "chu": "Có khách thuê",
+   "tu": 67.27,
+   "den": 67.77
+  },
+  {
+   "chu": "Đủ cả tháng",
+   "tu": 67.77,
+   "den": 68.52
+  },
+  {
+   "chu": "Một điểm đáng chú ý",
+   "tu": 68.56,
+   "den": 69.66
+  },
+  {
+   "chu": "Là cái mùa cao điểm",
+   "tu": 69.66,
+   "den": 70.64
+  },
+  {
+   "chu": "Thì từ tháng 1 đến",
+   "tu": 70.64,
+   "den": 71.82
+  },
+  {
+   "chu": "Khoảng tháng 8 thì",
+   "tu": 71.82,
+   "den": 72.76
+  },
+  {
+   "chu": "Chi phí vận hành",
+   "tu": 72.76,
+   "den": 73.48
+  },
+  {
+   "chu": "Có thể tăng lên khoảng",
+   "tu": 73.48,
+   "den": 74.46
+  },
+  {
+   "chu": "Từ 12 cho đến",
+   "tu": 74.46,
+   "den": 75.38
+  },
+  {
+   "chu": "14 triệu đồng trong một",
+   "tu": 75.38,
+   "den": 76.38
+  },
+  {
+   "chu": "Tháng",
+   "tu": 76.38,
+   "den": 76.73
+  },
+  {
+   "chu": "Còn về các khoản",
+   "tu": 76.76,
+   "den": 77.72
+  },
+  {
+   "chu": "Chi phí như là",
+   "tu": 77.72,
+   "den": 79.25
+  },
+  {
+   "chu": "Sale, dọn phòng",
+   "tu": 79.32,
+   "den": 80.56
+  },
+  {
+   "chu": "Kỹ thuật Quản lý",
+   "tu": 80.56,
+   "den": 81.66
+  },
+  {
+   "chu": "Tòa nhà",
+   "tu": 81.66,
+   "den": 82.21
+  },
+  {
+   "chu": "Dọn dẹp hay là",
+   "tu": 82.22,
+   "den": 83.56
+  },
+  {
+   "chu": "Giặt sấy Thì nó sẽ",
+   "tu": 83.56,
+   "den": 85.88
+  },
+  {
+   "chu": "Dao động khoảng tầm từ",
+   "tu": 85.88,
+   "den": 86.84
+  },
+  {
+   "chu": "11 triệu Nhưng mà",
+   "tu": 86.84,
+   "den": 88.26
+  },
+  {
+   "chu": "Cái giá này thì chưa",
+   "tu": 88.26,
+   "den": 89.16
+  },
+  {
+   "chu": "Bao gồm điện nước nha",
+   "tu": 89.16,
+   "den": 90.54
+  },
+  {
+   "chu": "Mọi người",
+   "tu": 90.54,
+   "den": 90.93
+  },
+  {
+   "chu": "Như vậy",
+   "tu": 90.93,
+   "den": 91.89
+  },
+  {
+   "chu": "Khi nhìn vào mô hình",
+   "tu": 91.89,
+   "den": 92.57
+  },
+  {
+   "chu": "Này, chúng ta sẽ",
+   "tu": 92.57,
+   "den": 93.33
+  },
+  {
+   "chu": "Không chỉ nhìn vào",
+   "tu": 93.33,
+   "den": 94.23
+  },
+  {
+   "chu": "Doanh thu",
+   "tu": 94.23,
+   "den": 94.84
+  },
+  {
+   "chu": "Mà chúng ta còn phải",
+   "tu": 94.85,
+   "den": 95.83
+  },
+  {
+   "chu": "Tính đến tỷ lệ",
+   "tu": 95.83,
+   "den": 96.93
+  },
+  {
+   "chu": "Lấp đầy",
+   "tu": 96.93,
+   "den": 97.55
+  },
+  {
+   "chu": "Chi phí vận hành và",
+   "tu": 97.55,
+   "den": 98.57
+  },
+  {
+   "chu": "Những yếu tố liên quan",
+   "tu": 98.57,
+   "den": 99.63
+  },
+  {
+   "chu": "Đến giá thuê",
+   "tu": 99.63,
+   "den": 100.3
+  },
+  {
+   "chu": "Đầu tư căn hộ",
+   "tu": 100.41,
+   "den": 101.19
+  },
+  {
+   "chu": "Cho thuê không chỉ",
+   "tu": 101.19,
+   "den": 101.87
+  },
+  {
+   "chu": "Đơn giản là mua",
+   "tu": 101.87,
+   "den": 102.87
+  },
+  {
+   "chu": "Một tòa nhà",
+   "tu": 102.87,
+   "den": 103.33
+  },
+  {
+   "chu": "Rồi chờ tiền về",
+   "tu": 103.33,
+   "den": 104.09
+  },
+  {
+   "chu": "Mỗi tháng",
+   "tu": 104.09,
+   "den": 104.72
+  },
+  {
+   "chu": "Vị trí tốt là một",
+   "tu": 104.85,
+   "den": 105.77
+  },
+  {
+   "chu": "Lợi thế nhưng mà",
+   "tu": 105.77,
+   "den": 106.47
+  },
+  {
+   "chu": "Chất lượng khách hàng cũng",
+   "tu": 106.47,
+   "den": 107.47
+  },
+  {
+   "chu": "Như là chi phí",
+   "tu": 107.47,
+   "den": 108.11
+  },
+  {
+   "chu": "Vận hành và khả năng",
+   "tu": 108.11,
+   "den": 109.01
+  },
+  {
+   "chu": "Lấp đầy cùng những",
+   "tu": 109.01,
+   "den": 110.05
+  },
+  {
+   "chu": "Yếu tố xung quanh sẽ",
+   "tu": 110.05,
+   "den": 110.93
+  },
+  {
+   "chu": "Ảnh hưởng đến việc",
+   "tu": 110.93,
+   "den": 111.65
+  },
+  {
+   "chu": "Bài toán kinh doanh đấy",
+   "tu": 111.65,
+   "den": 112.41
+  },
+  {
+   "chu": "Của chúng ta có",
+   "tu": 112.41,
+   "den": 112.97
+  },
+  {
+   "chu": "Hiệu quả hay không",
+   "tu": 112.97,
+   "den": 113.77
+  },
+  {
+   "chu": "Nếu anh chị đang",
+   "tu": 113.77,
+   "den": 114.79
+  },
+  {
+   "chu": "Quan tâm mô hình",
+   "tu": 114.79,
+   "den": 115.53
+  },
+  {
+   "chu": "Đầu tư căn hộ",
+   "tu": 115.53,
+   "den": 116.19
+  },
+  {
+   "chu": "Cho thuê tại Đà Nẵng",
+   "tu": 116.19,
+   "den": 117.3
+  },
+  {
+   "chu": "Thuý nghĩ rằng anh chị",
+   "tu": 117.35,
+   "den": 118.07
+  },
+  {
+   "chu": "Nên đi khảo sát",
+   "tu": 118.07,
+   "den": 118.77
+  },
+  {
+   "chu": "Thực địa",
+   "tu": 118.77,
+   "den": 119.34
+  },
+  {
+   "chu": "Tìm hiểu cách vận hành",
+   "tu": 119.49,
+   "den": 120.55
+  },
+  {
+   "chu": "Và kiểm tra xem",
+   "tu": 120.55,
+   "den": 121.43
+  },
+  {
+   "chu": "Bài toán dòng tiền có",
+   "tu": 121.43,
+   "den": 122.31
+  },
+  {
+   "chu": "Hiệu quả hay không",
+   "tu": 122.31,
+   "den": 123.1
+  },
+  {
+   "chu": "Bởi vì một",
+   "tu": 123.35,
+   "den": 123.89
+  },
+  {
+   "chu": "Bất động sản tốt thì",
+   "tu": 123.89,
+   "den": 124.75
+  },
+  {
+   "chu": "Không chỉ đơn giản là",
+   "tu": 124.75,
+   "den": 125.75
+  },
+  {
+   "chu": "Có vị trí đẹp",
+   "tu": 125.75,
+   "den": 126.61
+  },
+  {
+   "chu": "Mà còn phải xem cách",
+   "tu": 126.61,
+   "den": 127.67
+  },
+  {
+   "chu": "Vận hành và khả năng",
+   "tu": 127.67,
+   "den": 128.59
+  },
+  {
+   "chu": "Khai thác có hiệu quả",
+   "tu": 128.59,
+   "den": 129.39
+  },
+  {
+   "chu": "Hay không",
+   "tu": 129.39,
+   "den": 129.88
+  },
+  {
+   "chu": "Nếu anh chị đang",
+   "tu": 130.09,
+   "den": 130.73
+  },
+  {
+   "chu": "Quan tâm đến một",
+   "tu": 130.73,
+   "den": 131.47
+  },
+  {
+   "chu": "Dòng bất động sản dòng",
+   "tu": 131.47,
+   "den": 132.21
+  },
+  {
+   "chu": "Tiền tại Đà Nẵng",
+   "tu": 132.21,
+   "den": 133.13
+  },
+  {
+   "chu": "Thì hãy",
+   "tu": 133.13,
+   "den": 133.33
+  },
+  {
+   "chu": "Comment xuống bên dưới để",
+   "tu": 133.33,
+   "den": 134.51
+  },
+  {
+   "chu": "Thuý có thể hỗ trợ",
+   "tu": 134.51,
+   "den": 135.19
+  },
+  {
+   "chu": "Anh chị",
+   "tu": 135.19,
+   "den": 135.53
+  },
+  {
+   "chu": "Và đừng quên follow kênh",
+   "tu": 135.53,
+   "den": 137.03
+  },
+  {
+   "chu": "Của Thuý để cập nhật",
+   "tu": 137.03,
+   "den": 137.67
+  },
+  {
+   "chu": "Thêm những thông tin",
+   "tu": 137.67,
+   "den": 138.23
+  },
+  {
+   "chu": "Mới nhất về thị trường",
+   "tu": 138.23,
+   "den": 138.93
+  },
+  {
+   "chu": "Bất động sản",
+   "tu": 138.93,
+   "den": 139.58
+  },
+  {
+   "chu": "Nguyễn Thuý",
+   "tu": 139.87,
+   "den": 140.61
+  },
+  {
+   "chu": "Bất động sản dòng tiền",
+   "tu": 140.61,
+   "den": 141.39
+  },
+  {
+   "chu": "Tại Đà Nẵng",
+   "tu": 141.39,
+   "den": 142.1
+  }
+ ]
+}
