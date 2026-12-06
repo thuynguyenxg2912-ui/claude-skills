@@ -1,4 +1,4 @@
-# Video "Tòa apartment 9 phòng studio — thu gần 85 triệu/tháng, chủ nhà còn lại bao nhiêu?" — ghi chú dựng (v1, 06/12/2026)
+# Video "Tòa apartment 9 phòng studio — thu gần 85 triệu/tháng, chủ nhà còn lại bao nhiêu?" — ghi chú dựng (v2, 06/12/2026)
 
 **Nguồn:** thư mục Drive người dùng gửi (id 1mzZzNFR0OL-gOgX9WcAm0pajVIHX_2yA): 18 clip DJI dọc 1728×3072, 60 fps. Danh sách id: `public/nguon/apartment-9/ten.tsv`.
 - Nói trước máy: c9 (hook), c10 (vận hành từ đầu 2024), c17 (bài toán kinh doanh), c11 (không chỉ nhìn doanh thu), c13 (đầu tư không đơn giản), c18 (kêu gọi + ký tên).
@@ -31,3 +31,7 @@ python scripts/nhac/tao-nhac-nen.py public/nguon/apartment-9/nhac-nen.wav 150 92
 node scripts/xuat.mjs Apartment9 out/apartment-9-v1.mp4 --lufs -14
 ```
 (Máy cloud: REMOTION_BROWSER=/opt/pw-browsers/chromium-1243/chrome-linux64/chrome.)
+
+## v2 (người dùng góp ý v1)
+- **Lệch tiếng–hình nửa sau video:** đoạn chỉ giọng lấy hình đệm từ c10-on (10,7 s) nhưng đoạn c8 dài 14,3 s / 11,7 s → ffmpeg trim hụt 4,5 s, hình trôi sớm dần so với tiếng. Sửa: hình đệm từ c18-on (28,9 s), cắt theo số khung (start_frame/end_frame) + tpad chốt đúng độ dài từng đoạn → lam-viec.mp4 đúng 4265 khung = độ dài tiếng.
+- **Chữ che mặt đoạn đầu:** mặt ở c9 nằm thấp (y 1226–1394) đúng chỗ phụ đề y 1290 → phụ đề đoạn c9 xuống y 1465. Đo mặt mọi clip A-roll, dời các khung PC22/PC28/PC33/PC34/keyword ra khỏi vùng mặt; đẩy cận giữ mặt tại chỗ (dich = mat).

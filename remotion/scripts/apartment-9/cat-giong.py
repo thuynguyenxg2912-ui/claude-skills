@@ -114,11 +114,12 @@ def sua_tu(tu):
 # 1) hình: A-roll đã trang điểm cN-on.mp4; đoạn chỉ giọng lấy hình đệm từ c10-on (bị cảnh trám che hết)
 vf, ins = "", []
 for i, (c, a, b) in enumerate(DOAN):
-    if c not in AROLL:
-        c, a, b = "c10", 0.0, b - a
+    if c not in AROLL:  # hình đệm phải dài hơn đoạn dài nhất (c8 14,3 s) — c18-on dài 28,9 s
+        c, a, b = "c18", 0.0, b - a
     ten = c + "-on.mp4"
     if ten not in ins: ins.append(ten)
-    vf += f"[{ins.index(ten)}:v]trim={a}:{b},setpts=PTS-STARTPTS[v{i}];"
+    d = b - a  # chốt đúng độ dài từng đoạn (tpad nếu nguồn hụt) để hình không trôi so với tiếng
+    vf += f"[{ins.index(ten)}:v]trim=start_frame={round(a * 30)}:end_frame={round(b * 30)},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=2,trim=end_frame={round(d * 30)}[v{i}];"
 vf += "".join(f"[v{i}]" for i in range(len(DOAN))) + f"concat=n={len(DOAN)}:v=1:a=0[v]"
 if "--khong-hinh" not in sys.argv:
     cmd = ["ffmpeg", "-v", "error", "-y"]
