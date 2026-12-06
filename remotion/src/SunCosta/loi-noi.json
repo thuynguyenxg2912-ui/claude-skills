@@ -31,27 +31,22 @@
    "den": 45.63
   },
   {
-   "clip": null,
-   "tu": 45.63,
-   "den": 50.23
-  },
-  {
    "clip": "c16",
-   "tu": 50.23,
-   "den": 56.2
+   "tu": 45.63,
+   "den": 51.6
   },
   {
    "clip": "c15",
-   "tu": 56.2,
-   "den": 60.2
+   "tu": 51.6,
+   "den": 55.6
   },
   {
    "clip": null,
-   "tu": 60.2,
-   "den": 63.0
+   "tu": 55.6,
+   "den": 56.8
   }
  ],
- "tong": 63.0,
+ "tong": 56.8,
  "phuDe": [
   {
    "chu": "Chỉ cách biển Mỹ Khê",
@@ -220,43 +215,43 @@
   },
   {
    "chu": "Với quỹ đất mặt biển khan hiếm",
-   "tu": 50.23,
-   "den": 51.83
+   "tu": 45.63,
+   "den": 47.23
   },
   {
    "chu": "Thuý nhận thấy đây là dự án đáng tiền",
-   "tu": 51.83,
-   "den": 53.97
+   "tu": 47.23,
+   "den": 49.37
   },
   {
    "chu": "sản sinh dòng tiền đều đặn",
-   "tu": 53.97,
-   "den": 55.23
+   "tu": 49.37,
+   "den": 50.63
   },
   {
    "chu": "cho các quý nhà đầu tư",
-   "tu": 55.23,
-   "den": 56.19
+   "tu": 50.63,
+   "den": 51.59
   },
   {
    "chu": "Nếu anh chị đang quan tâm",
-   "tu": 56.35,
-   "den": 57.45
+   "tu": 51.75,
+   "den": 52.85
   },
   {
    "chu": "đến một dòng căn hộ ở mặt biển",
-   "tu": 57.45,
-   "den": 58.61
+   "tu": 52.85,
+   "den": 54.01
   },
   {
    "chu": "để có thể tạo sinh ra dòng tiền",
-   "tu": 58.61,
-   "den": 59.67
+   "tu": 54.01,
+   "den": 55.07
   },
   {
    "chu": "hàng tháng",
-   "tu": 59.67,
-   "den": 60.25
+   "tu": 55.07,
+   "den": 55.65
   }
  ]
 }

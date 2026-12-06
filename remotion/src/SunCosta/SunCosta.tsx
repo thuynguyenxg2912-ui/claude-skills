@@ -4,8 +4,10 @@
 // Nguồn: public/nguon/sun-costa/ — 16 clip DJI người dùng gửi (Drive), lam-viec.mp4 + giong.wav ghép từ c4, c5, c2, c8, c16, c15
 // (scripts/sun-costa/cat-giong.py), giọng tách bằng Demucs → RNNoise; cảnh trám cắt sẵn ở tram/ (scripts/sun-costa/lam-tram.py).
 // 6 ảnh phối cảnh trong thư mục là của dự án "Sun Saphia Residence" (khác dự án) → KHÔNG dùng.
+// v2: mở đầu bằng flycam biển Mỹ Khê người dùng gửi (mo-dau.mov), ảnh bảng giá (bang-gia.jpg) ở đoạn "sold out bảng hàng",
+// bỏ khoảng câm "thời điểm nhận nhà" (không có lần quay), bong bóng comment hiện ngay lúc Thuý đang nói lời kêu gọi.
 import React from "react";
-import { AbsoluteFill, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
 import { NenPunch, type HieuUngNen } from "../keyword-mix/KeywordMix";
 import { layPhongCach } from "../keyword-mix/danh-muc";
@@ -28,7 +30,7 @@ const Y_KEYWORD = 1210;
 
 // ---------- cảnh trám: [tên, đoạn, từ r, đến r] ----------
 const B: [string, number, number, number][] = [
-  ["t01-bien-my-khe-c14", 0, 0, 2.6], // "Chỉ cách biển Mỹ Khê đúng 3 phút"
+  ["t01-flycam-my-khe", 0, 0, 2.6], // "Chỉ cách biển Mỹ Khê đúng 3 phút" — flycam người dùng gửi
   ["t02-thap-c6", 0, 3.9, 99], // "tòa tháp 25 tầng đang chuẩn bị bàn giao"
   ["t03-cat-noc-c10", 1, 1.85, 3.67], // "tới nay đã cất nóc xong xuôi"
   ["t04-du-an-c3", 1, 5.53, 7.17], // "dự án Sun Costa Residence"
@@ -41,14 +43,11 @@ const B: [string, number, number, number][] = [
   ["t10-lap-kinh-c6", 3, 1.85, 3.41], // "hoàn thiện mặt ngoài, lắp kính"
   ["t11-mat-kinh-c11", 3, 3.41, 99], // "thi công nội thất liền tường"
   ["t12-ban-giao-c2", 4, 0, 99], // "kịp lộ trình bàn giao"
-  ["t13-sold-out-c3", 5, 5.4, 7.74], // "sold out bảng hàng sau 2 tuần"
   ["t14-can-ho-bien-c13", 5, 7.96, 10.66], // "căn hộ mặt biển có thời hạn"
-  ["t15-bien-c14", 6, 0, 2.3], // (không lời) thời điểm nhận nhà
-  ["t16-quang-truong-c13", 6, 2.3, 99], // (không lời) tâm điểm du lịch Mỹ Khê
-  ["t17-duong-bien-c12", 7, 0, 1.6], // "quỹ đất mặt biển khan hiếm"
-  ["t18-thap-pho-c11", 7, 1.6, 3.74], // "dự án đáng tiền"
-  ["t19-thap-troi-c1", 7, 3.74, 99], // "sản sinh dòng tiền đều đặn"
-  ["t20-ket-duong-bien-c12", 9, 0, 99], // kết: comment
+  ["t17-flycam-bai-bien", 6, 0, 1.6], // "quỹ đất mặt biển khan hiếm" — flycam bãi biển
+  ["t18-thap-pho-c11", 6, 1.6, 3.74], // "dự án đáng tiền"
+  ["t19-thap-troi-c1", 6, 3.74, 99], // "sản sinh dòng tiền đều đặn"
+  ["t20-flycam-ket", 8, 0, 99], // kết: comment
 ];
 const BROLL = B.map(([ten, d, a, b]) => {
   const tu = s(d, a);
@@ -66,10 +65,30 @@ const CanhTram: React.FC<{ ten: string; dai: number; zoom?: [number, number] }> 
   );
 };
 
+// ---------- ảnh bảng giá (đoạn "sold out bảng hàng sau 2 tuần mở bán") ----------
+// Ảnh ngang 1537×1023 → thẻ kính trên nền chính ảnh đó làm mờ (khuôn "thẻ số liệu kính mờ" của kênh mẫu), trôi zoom nhẹ.
+const ANH_TU = s(5, 5.4);
+const ANH_DEN = s(5, 7.74);
+const AnhBangGia: React.FC<{ dai: number }> = ({ dai }) => {
+  const f = useCurrentFrame();
+  const vao = spring({ frame: f, fps: FPS, config: { damping: 16, stiffness: 140 } });
+  const z = interpolate(f, [0, dai], [1, 1.06]);
+  const anh = staticFile(NGUON + "bang-gia.jpg");
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0b0f14" }}>
+      <Img src={anh} style={{ position: "absolute", inset: -60, width: "calc(100% + 120px)", height: "calc(100% + 120px)", objectFit: "cover", filter: "blur(34px) brightness(0.45)" }} />
+      <div style={{ position: "absolute", left: 30, right: 30, top: 470, transform: `translateY(${(1 - vao) * 80}px) scale(${(0.9 + 0.1 * vao) * z})`, opacity: vao,
+        borderRadius: 26, overflow: "hidden", border: "3px solid rgba(255,255,255,0.55)", boxShadow: "0 30px 80px rgba(0,0,0,0.6)" }}>
+        <Img src={anh} style={{ width: "100%", display: "block" }} />
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 // ---------- keyword ----------
 type Cue =
   | { loai: "nhan"; tu: number; den: number; tren?: string; chinh: string; kieu?: "kem" | "kimloai"; co?: number; y?: number; am?: string }
-  | { loai: "pc"; ma: string; tu: number; den: number; chu: { chinh: string; phu?: string; nhan?: string; so?: number; donVi?: string }; y: number; am?: string };
+  | { loai: "pc"; ma: string; tu: number; den: number; chu: { chinh: string; phu?: string; nhan?: string; so?: number; donVi?: string }; y: number; am?: string; giu?: boolean };
 
 const CUE: Cue[] = [
   // tiêu đề lớn chỉ trong 10 giây đầu
@@ -90,19 +109,16 @@ const CUE: Cue[] = [
   { loai: "pc", ma: "PC05", tu: s(5, 3.3), den: s(5, 5.4), chu: { chinh: "42", nhan: "Sở hữu còn", so: 42, donVi: "năm", phu: "loại hình có thời hạn" }, y: 900, am: "number.reveal" },
   { loai: "nhan", tu: s(5, 5.4), den: s(5, 7.74), tren: "Sau 2 tuần mở bán", chinh: "Sold out", kieu: "kimloai", co: 160, am: "result.positive" },
   { loai: "nhan", tu: s(5, 7.96), den: s(5, 10.66), tren: "Căn hộ mặt biển", chinh: "Có thời hạn", co: 130 },
-  { loai: "pc", ma: "PC39", tu: s(5, 10.7), den: s(6, 0), chu: { chinh: "Tiềm năng?", phu: "có còn với nhà đầu tư" }, y: 1150, am: "keyword.pop" },
-  // đoạn kịch bản không có lần quay → chữ + cảnh
-  { loai: "nhan", tu: s(6, 0.05), den: s(6, 2.3), tren: "Điều khách quan tâm nhất", chinh: "Thời điểm\nnhận nhà", kieu: "kimloai", co: 130, am: "title.major" },
-  { loai: "nhan", tu: s(6, 2.3), den: s(6, 4.6), tren: "Tâm điểm du lịch", chinh: "Mỹ Khê", co: 170, am: "keyword.pop" },
-  { loai: "nhan", tu: s(7, 0.05), den: s(7, 1.6), tren: "Quỹ đất mặt biển", chinh: "Khan hiếm", co: 140 },
-  { loai: "nhan", tu: s(7, 3.74), den: s(7, 5.97), tren: "Sản sinh", chinh: "Dòng tiền\nđều đặn", kieu: "kimloai", co: 130, am: "result.positive" },
-  { loai: "pc", ma: "PC11", tu: s(9, 0), den: s(9, 2.8), chu: { nhan: "Anh chị quan tâm?", chinh: "Comment bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1100, am: "ui.panel" },
+  { loai: "pc", ma: "PC39", tu: s(5, 10.7), den: s(6, 0) - 0.05, chu: { chinh: "Tiềm năng?", phu: "có còn với nhà đầu tư" }, y: 1150, am: "keyword.pop" },
+  { loai: "nhan", tu: s(6, 0.05), den: s(6, 1.6), tren: "Quỹ đất mặt biển", chinh: "Khan hiếm", co: 140 },
+  { loai: "nhan", tu: s(6, 3.74), den: s(6, 5.97), tren: "Sản sinh", chinh: "Dòng tiền\nđều đặn", kieu: "kimloai", co: 130, am: "result.positive" },
+  { loai: "pc", ma: "PC11", tu: s(7, 1.0), den: s(8, 1.2), chu: { nhan: "Anh chị quan tâm?", chinh: "Comment bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1560, am: "ui.panel", giu: true },
 ];
 
 // đẩy cận phần nói trước máy
 const NHIP: [number, number, number][] = [
   [s(1, 3.67), s(1, 5.53), 1.12], [s(1, 9.09), s(2, 0), 1.16], [s(5, 0), s(5, 3.3), 1.08], [s(5, 3.3), s(5, 5.4), 1.16],
-  [s(5, 10.66), s(6, 0), 1.2], [s(8, 0), s(8, 2.0), 1.08], [s(8, 2.0), s(9, 0), 1.16],
+  [s(5, 10.66), s(6, 0), 1.2], [s(7, 0), s(7, 2.0), 1.08], [s(7, 2.0), s(8, 0), 1.16],
 ];
 const HIEU_UNG: HieuUngNen[] = NHIP.map(([a, b, z]) => ({ tu: o(a), den: o(b), zoom: z, mat: MAT, dich: [0.5, 0.34] as [number, number] }));
 
@@ -113,6 +129,7 @@ const catKhoiKeyword = (p: Cum): Cum[] => {
   let doan: Cum[] = [p];
   for (const c of CUE) {
     if (c.loai === "nhan" && (c.y ?? Y_KEYWORD) < 800) continue;
+    if (c.loai === "pc" && c.giu) continue; // đặt dưới phụ đề → giữ phụ đề
     doan = doan.flatMap((d) => (c.den <= d.tu || c.tu >= d.den ? [d] : [
       { ...d, den: c.tu }, { ...d, tu: c.den },
     ].filter((x) => x.den - x.tu >= 0.35)));
@@ -127,12 +144,13 @@ const LopTren: React.FC = () => (
   </AbsoluteFill>
 );
 
-const CAM: [number, number][] = [[s(6, 0), s(6, 4.6)], [s(9, 0), s(9, 2.8)]]; // đoạn không lời → nhạc nâng lên
+const CAM: [number, number][] = [[s(8, 0), s(8, 1.2)]]; // kết không lời → nhạc nâng lên
 
 export const SunCosta: React.FC<{ nhac?: boolean }> = ({ nhac = true }) => {
   const diemAm: DiemAmMau[] = [
     { tai: 1, suKien: "hook.open" },
     ...BROLL.filter((b) => b.tu > 0).map((b): DiemAmMau => ({ tai: o(b.tu) - 1, suKien: "broll.cut", them: -6 })),
+    { tai: o(ANH_TU) - 1, suKien: "photo.cut" },
     ...CUE.map((c): DiemAmMau => ({ tai: o(c.tu) + 3, suKien: c.am ?? "keyword.pop" })),
   ];
   const mocNhac = CAM.flatMap(([a, b]) => [o(a) - 8, o(a) + 4, o(b) - 4, o(b) + 8]);
@@ -147,6 +165,9 @@ export const SunCosta: React.FC<{ nhac?: boolean }> = ({ nhac = true }) => {
           <CanhTram ten={b.ten} dai={o(b.den) - o(b.tu)} />
         </Sequence>
       ))}
+      <Sequence from={o(ANH_TU)} durationInFrames={o(ANH_DEN) - o(ANH_TU)} name="Ảnh bảng giá">
+        <AnhBangGia dai={o(ANH_DEN) - o(ANH_TU)} />
+      </Sequence>
       <LopTren />
 
       {PHU_DE.flatMap(catKhoiKeyword).map((p, i) => (

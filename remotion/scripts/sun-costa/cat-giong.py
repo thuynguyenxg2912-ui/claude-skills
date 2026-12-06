@@ -1,7 +1,8 @@
 # Ghép lời nói video "Sun Costa Residence — tiến độ thực tế" theo kịch bản, từ giọng đã tách
 # (Demucs htdemucs → RNNoise, file cN-giong-tach.wav), sinh phụ đề theo giây đầu ra.
 #   python scripts/sun-costa/cat-giong.py scripts/sun-costa/phien-am.json
-# Đoạn chỉ có giọng (c2, c16 — máy không quay người nói) và đoạn kịch bản không có lần quay → cảnh trám che hết.
+# Đoạn chỉ có giọng (c2, c16 — máy không quay người nói) → cảnh trám che hết. v2: bỏ khoảng câm "thời điểm nhận nhà"
+# (kịch bản có nhưng không có lần quay nào), kết chỉ còn 1,2 s không lời.
 import json, subprocess, sys, re
 
 N = "public/nguon/sun-costa/"
@@ -13,10 +14,9 @@ DOAN = [
     ("c2", 9.97, 14.97),   # 4 chỉ giọng: hoàn thiện mặt ngoài, lắp kính, nội thất
     ("c2", 16.30, 19.13),  # 5 chỉ giọng: kịp lộ trình bàn giao
     ("c8", 1.20, 14.80),   # 6 sold out 2 tuần, sở hữu còn 42 năm, câu hỏi tiềm năng
-    (None, 0, 4.6),        # 7 không có lần quay: thời điểm nhận nhà, tâm điểm du lịch Mỹ Khê
     ("c16", 0.00, 5.97),   # 8 chỉ giọng: quỹ đất mặt biển khan hiếm, dòng tiền
     ("c15", 0.67, 4.67),   # 9 kêu gọi (dừng ở "hàng tháng", phần sau nói dở)
-    (None, 0, 2.8),        # 10 kết: chữ comment
+    (None, 0, 1.2),        # kết: flycam + chữ comment (không lời, nhạc khép lại)
 ]
 DOAN = [(c, round(a * 30) / 30, round(b * 30) / 30) for c, a, b in DOAN]
 TRE_RNNOISE = 0.021
@@ -32,8 +32,8 @@ CUM = {
     5: [("Sun Costa Residence", 2), ("chỉ cách biển Mỹ Khê", 5), ("3 phút đi bộ", 4), ("Với loại hình sở hữu", 5), ("chỉ còn 42 năm", 4),
         ("nhưng đã sold out bảng hàng", 6), ("sau 2 tuần mở bán", 5), ("Với những loại hình căn hộ mặt biển", 8), ("có thời hạn sở hữu như thế này", 8),
         ("thì liệu thực sự có còn tiềm năng", 8), ("để các quý nhà đầu tư quan tâm?", 8)],
-    7: [("Với quỹ đất mặt biển khan hiếm", 7), ("Thuý nhận thấy đây là dự án đáng tiền", 9), ("sản sinh dòng tiền đều đặn", 6), ("cho các quý nhà đầu tư", 6)],
-    8: [("Nếu anh chị đang quan tâm", 6), ("đến một dòng căn hộ ở mặt biển", 8), ("để có thể tạo sinh ra dòng tiền", 8), ("hàng tháng", 2)],
+    6: [("Với quỹ đất mặt biển khan hiếm", 7), ("Thuý nhận thấy đây là dự án đáng tiền", 9), ("sản sinh dòng tiền đều đặn", 6), ("cho các quý nhà đầu tư", 6)],
+    7: [("Nếu anh chị đang quan tâm", 6), ("đến một dòng căn hộ ở mặt biển", 8), ("để có thể tạo sinh ra dòng tiền", 8), ("hàng tháng", 2)],
 }
 
 # 1) hình: A-roll đã chống rung cN-on.mp4; đoạn chỉ giọng / câm lấy hình đệm từ c2-on (bị cảnh trám che hết)
