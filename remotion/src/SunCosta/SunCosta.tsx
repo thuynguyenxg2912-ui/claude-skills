@@ -6,6 +6,8 @@
 // 6 ảnh phối cảnh trong thư mục là của dự án "Sun Saphia Residence" (khác dự án) → KHÔNG dùng.
 // v2: mở đầu bằng flycam biển Mỹ Khê người dùng gửi (mo-dau.mov), ảnh bảng giá (bang-gia.jpg) ở đoạn "sold out bảng hàng",
 // bỏ khoảng câm "thời điểm nhận nhà" (không có lần quay), bong bóng comment hiện ngay lúc Thuý đang nói lời kêu gọi.
+// v3: thêm 2 đoạn ghi âm người dùng gửi: "Thuý nghĩ…" (trám biển đông người: flycam mo-dau + tiktok.mp4 trong Drive) và
+// "Hãy comment xuống bên dưới…" (kết video). Không còn đoạn câm.
 import React from "react";
 import { AbsoluteFill, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import { Audio, Video } from "@remotion/media";
@@ -44,10 +46,17 @@ const B: [string, number, number, number][] = [
   ["t11-mat-kinh-c11", 3, 3.41, 99], // "thi công nội thất liền tường"
   ["t12-ban-giao-c2", 4, 0, 99], // "kịp lộ trình bàn giao"
   ["t14-can-ho-bien-c13", 5, 7.96, 10.66], // "căn hộ mặt biển có thời hạn"
-  ["t17-flycam-bai-bien", 6, 0, 1.6], // "quỹ đất mặt biển khan hiếm" — flycam bãi biển
-  ["t18-thap-pho-c11", 6, 1.6, 3.74], // "dự án đáng tiền"
-  ["t19-thap-troi-c1", 6, 3.74, 99], // "sản sinh dòng tiền đều đặn"
-  ["t20-flycam-ket", 8, 0, 99], // kết: comment
+  // ghi âm "Thuý nghĩ…" (chỉ có giọng) → biển Mỹ Khê đông người
+  ["t21-flycam-du-o-c-modau", 6, 0, 4.62], // "…không chỉ là sự uy tín của chủ đầu tư"
+  ["t22-nhan-nha-c2", 6, 4.62, 6.12], // "mà là thời điểm nhận nhà"
+  ["t23-bien-dong-nguoi-tiktok", 6, 6.12, 8.36], // "tâm điểm du lịch Mỹ Khê"
+  ["t24-dam-dong-tiktok", 6, 8.36, 99], // "khách quốc tế lưu trú kín phòng quanh năm"
+  ["t17-flycam-bai-bien", 7, 0, 1.6], // "quỹ đất mặt biển khan hiếm" — flycam bãi biển
+  ["t18-thap-pho-c11", 7, 1.6, 3.74], // "dự án đáng tiền"
+  ["t19-thap-troi-c1", 7, 3.74, 99],
+  // ghi âm "Hãy comment xuống bên dưới…"
+  ["t25-bien-pho-tiktok", 9, 0, 2.6],
+  ["t26-thap-cao-c13", 9, 2.6, 99], // "sản sinh dòng tiền đều đặn"
 ];
 const BROLL = B.map(([ten, d, a, b]) => {
   const tu = s(d, a);
@@ -110,15 +119,18 @@ const CUE: Cue[] = [
   { loai: "nhan", tu: s(5, 5.4), den: s(5, 7.74), tren: "Sau 2 tuần mở bán", chinh: "Sold out", kieu: "kimloai", co: 160, am: "result.positive" },
   { loai: "nhan", tu: s(5, 7.96), den: s(5, 10.66), tren: "Căn hộ mặt biển", chinh: "Có thời hạn", co: 130 },
   { loai: "pc", ma: "PC39", tu: s(5, 10.7), den: s(6, 0) - 0.05, chu: { chinh: "Tiềm năng?", phu: "có còn với nhà đầu tư" }, y: 1150, am: "keyword.pop" },
-  { loai: "nhan", tu: s(6, 0.05), den: s(6, 1.6), tren: "Quỹ đất mặt biển", chinh: "Khan hiếm", co: 140 },
-  { loai: "nhan", tu: s(6, 3.74), den: s(6, 5.97), tren: "Sản sinh", chinh: "Dòng tiền\nđều đặn", kieu: "kimloai", co: 130, am: "result.positive" },
-  { loai: "pc", ma: "PC11", tu: s(7, 1.0), den: s(8, 1.2), chu: { nhan: "Anh chị quan tâm?", chinh: "Comment bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1560, am: "ui.panel", giu: true },
+  { loai: "nhan", tu: s(6, 4.62), den: s(6, 6.12), tren: "Điều khách quan tâm nhất", chinh: "Thời điểm\nnhận nhà", kieu: "kimloai", co: 130, am: "title.major" },
+  { loai: "nhan", tu: s(6, 6.12), den: s(6, 8.36), tren: "Tâm điểm du lịch", chinh: "Mỹ Khê", co: 170, am: "keyword.pop" },
+  { loai: "nhan", tu: s(6, 8.36), den: s(7, 0) - 0.05, tren: "Khách quốc tế", chinh: "Kín phòng\nquanh năm", co: 130, am: "result.positive" },
+  { loai: "nhan", tu: s(7, 0.05), den: s(7, 1.6), tren: "Quỹ đất mặt biển", chinh: "Khan hiếm", co: 140 },
+  { loai: "nhan", tu: s(7, 3.74), den: s(7, 5.97), tren: "Sản sinh", chinh: "Dòng tiền\nđều đặn", kieu: "kimloai", co: 130, am: "result.positive" },
+  { loai: "pc", ma: "PC11", tu: s(9, 0), den: loiNoi.tong, chu: { nhan: "Anh chị quan tâm?", chinh: "Comment xuống bên dưới để Thuý hỗ trợ chọn căn ưng ý" }, y: 1560, am: "ui.panel", giu: true },
 ];
 
 // đẩy cận phần nói trước máy
 const NHIP: [number, number, number][] = [
   [s(1, 3.67), s(1, 5.53), 1.12], [s(1, 9.09), s(2, 0), 1.16], [s(5, 0), s(5, 3.3), 1.08], [s(5, 3.3), s(5, 5.4), 1.16],
-  [s(5, 10.66), s(6, 0), 1.2], [s(7, 0), s(7, 2.0), 1.08], [s(7, 2.0), s(8, 0), 1.16],
+  [s(5, 10.66), s(6, 0), 1.2], [s(8, 0), s(8, 2.0), 1.08], [s(8, 2.0), s(9, 0), 1.16],
 ];
 const HIEU_UNG: HieuUngNen[] = NHIP.map(([a, b, z]) => ({ tu: o(a), den: o(b), zoom: z, mat: MAT, dich: [0.5, 0.34] as [number, number] }));
 
@@ -144,7 +156,6 @@ const LopTren: React.FC = () => (
   </AbsoluteFill>
 );
 
-const CAM: [number, number][] = [[s(8, 0), s(8, 1.2)]]; // kết không lời → nhạc nâng lên
 
 export const SunCosta: React.FC<{ nhac?: boolean }> = ({ nhac = true }) => {
   const diemAm: DiemAmMau[] = [
@@ -153,8 +164,6 @@ export const SunCosta: React.FC<{ nhac?: boolean }> = ({ nhac = true }) => {
     { tai: o(ANH_TU) - 1, suKien: "photo.cut" },
     ...CUE.map((c): DiemAmMau => ({ tai: o(c.tu) + 3, suKien: c.am ?? "keyword.pop" })),
   ];
-  const mocNhac = CAM.flatMap(([a, b]) => [o(a) - 8, o(a) + 4, o(b) - 4, o(b) + 8]);
-  const dbNhac = CAM.flatMap(() => [-13, -6, -6, -13]);
   return (
     <AbsoluteFill style={{ backgroundColor: "#000" }}>
       <NenPunch hieuUng={HIEU_UNG}>
@@ -197,8 +206,8 @@ export const SunCosta: React.FC<{ nhac?: boolean }> = ({ nhac = true }) => {
       <Audio src={staticFile(NGUON + "giong.wav")} />
       {nhac ? (
         <Audio src={staticFile(NGUON + "nhac-nen.wav")}
-          volume={(f) => 10 ** (interpolate(f, mocNhac, dbNhac, { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) / 20)
-            * interpolate(f, [0, 15, TONG_FRAME - 30, TONG_FRAME], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+          volume={(f) => 10 ** (-13 / 20)
+            * interpolate(f, [0, 15, TONG_FRAME - 12, TONG_FRAME], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       ) : null}
       <AmMau diem={diemAm} fps={FPS} amLuongDb={-4} />
     </AbsoluteFill>

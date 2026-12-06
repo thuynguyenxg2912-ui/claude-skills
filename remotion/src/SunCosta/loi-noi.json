@@ -31,22 +31,27 @@
    "den": 45.63
   },
   {
-   "clip": "c16",
+   "clip": "ghi-am-thuy-nghi",
    "tu": 45.63,
-   "den": 51.6
+   "den": 56.43
+  },
+  {
+   "clip": "c16",
+   "tu": 56.43,
+   "den": 62.4
   },
   {
    "clip": "c15",
-   "tu": 51.6,
-   "den": 55.6
+   "tu": 62.4,
+   "den": 66.4
   },
   {
-   "clip": null,
-   "tu": 55.6,
-   "den": 56.8
+   "clip": "ghi-am-comment",
+   "tu": 66.4,
+   "den": 71.6
   }
  ],
- "tong": 56.8,
+ "tong": 71.6,
  "phuDe": [
   {
    "chu": "Chỉ cách biển Mỹ Khê",
@@ -214,44 +219,99 @@
    "den": 45.61
   },
   {
+   "chu": "Thuý nghĩ điều khiến quý khách hàng",
+   "tu": 45.77,
+   "den": 47.33
+  },
+  {
+   "chu": "quan tâm nhất ở dự án này",
+   "tu": 47.33,
+   "den": 48.49
+  },
+  {
+   "chu": "không chỉ là sự uy tín của chủ đầu tư",
+   "tu": 48.49,
+   "den": 50.25
+  },
+  {
+   "chu": "mà là thời điểm nhận nhà",
+   "tu": 50.25,
+   "den": 51.77
+  },
+  {
+   "chu": "dự án nằm ngay tâm điểm du lịch Mỹ Khê",
+   "tu": 51.81,
+   "den": 53.99
+  },
+  {
+   "chu": "nơi lượng khách quốc tế",
+   "tu": 53.99,
+   "den": 55.03
+  },
+  {
+   "chu": "lưu trú kín phòng quanh năm",
+   "tu": 55.03,
+   "den": 56.19
+  },
+  {
    "chu": "Với quỹ đất mặt biển khan hiếm",
-   "tu": 45.63,
-   "den": 47.23
+   "tu": 56.43,
+   "den": 58.03
   },
   {
    "chu": "Thuý nhận thấy đây là dự án đáng tiền",
-   "tu": 47.23,
-   "den": 49.37
+   "tu": 58.03,
+   "den": 60.17
   },
   {
    "chu": "sản sinh dòng tiền đều đặn",
-   "tu": 49.37,
-   "den": 50.63
+   "tu": 60.17,
+   "den": 61.43
   },
   {
    "chu": "cho các quý nhà đầu tư",
-   "tu": 50.63,
-   "den": 51.59
+   "tu": 61.43,
+   "den": 62.39
   },
   {
    "chu": "Nếu anh chị đang quan tâm",
-   "tu": 51.75,
-   "den": 52.85
+   "tu": 62.55,
+   "den": 63.65
   },
   {
    "chu": "đến một dòng căn hộ ở mặt biển",
-   "tu": 52.85,
-   "den": 54.01
+   "tu": 63.65,
+   "den": 64.81
   },
   {
    "chu": "để có thể tạo sinh ra dòng tiền",
-   "tu": 54.01,
-   "den": 55.07
+   "tu": 64.81,
+   "den": 65.87
   },
   {
    "chu": "hàng tháng",
-   "tu": 55.07,
-   "den": 55.65
+   "tu": 65.87,
+   "den": 66.45
+  },
+  {
+   "chu": "Hãy comment xuống bên dưới",
+   "tu": 66.57,
+   "den": 67.77
+  },
+  {
+   "chu": "để em Thuý có cơ hội",
+   "tu": 67.77,
+   "den": 69.03
+  },
+  {
+   "chu": "được hỗ trợ anh chị",
+   "tu": 69.03,
+   "den": 69.71
+  },
+  {
+   "chu": "lựa chọn dòng sản phẩm ưng ý",
+   "tu": 69.71,
+   "den": 71.39
   }
  ]
 }

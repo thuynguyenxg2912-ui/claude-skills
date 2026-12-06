@@ -127,5 +127,51 @@
   "dai": 1.2,
   "toc": 1.0,
   "rung": false
+ },
+ {
+  "ten": "t21-flycam-du-o-c-modau",
+  "clip": "mo-dau",
+  "tuGoc": 12.0,
+  "dai": 4.62,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t22-nhan-nha-c2",
+  "clip": "c2",
+  "tuGoc": 19.0,
+  "dai": 1.5,
+  "toc": 0.5
+ },
+ {
+  "ten": "t23-bien-dong-nguoi-tiktok",
+  "clip": "tiktok",
+  "tuGoc": 0.0,
+  "dai": 2.24,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t24-dam-dong-tiktok",
+  "clip": "tiktok",
+  "tuGoc": 10.5,
+  "dai": 2.5,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t25-bien-pho-tiktok",
+  "clip": "tiktok",
+  "tuGoc": 7.6,
+  "dai": 2.6,
+  "toc": 1.0,
+  "rung": false
+ },
+ {
+  "ten": "t26-thap-cao-c13",
+  "clip": "c13",
+  "tuGoc": 0.0,
+  "dai": 2.7,
+  "toc": 0.5
  }
 ]
