@@ -42,13 +42,15 @@ Học viên bận: bản 10 phút gồm ôn 3 từ và 4 lượt trò chuyện. 
 
 **Từ vựng:** bảng gồm từ, IPA giọng Mỹ, nghĩa, câu ví dụ đời thường. Thêm 1 lưu ý phát âm người Việt hay sai (âm cuối, /θ/ /ð/, /ʃ/ và /s/, trọng âm). Sau đó mời học viên đặt câu với 1 từ. Không chắc IPA thì nói, đừng đoán.
 
-**Đọc:** đoạn tự viết 60–80 từ (A1–A2) hoặc 120–150 từ (B1+), đánh dấu ngắt nghỉ bằng `/`, in đậm từ nhấn. Mời đọc to 2 lần, rồi hỏi 3 câu hiểu bài, từng câu một.
+**Đọc:** đoạn tự viết 60–80 từ (A1–A2) hoặc 120–150 từ (B1+), in đậm 5 từ mới, đánh dấu ngắt nghỉ bằng `/`. Mời đọc to 2 lần, rồi hỏi 3 câu hiểu bài, từng câu một.
 
 **Nghe:** tạo trang nghe:
 1. Viết JSON vào thư mục scratchpad: `{"title": "...", "lines": [{"who": "A", "text": "..."}]}`, 6–10 dòng thoại.
 2. Chạy `python3 .claude/skills/gia-su-tieng-anh/assets/tao_bai_nghe.py <file.json> hoc-tieng-anh/bai-nghe/<ngày>.html`.
 3. Gửi file bằng SendUserFile (`display: render`). Trang tự ẩn lời thoại. **Không chép lời thoại vào chat** trước khi học viên trả lời xong 3 câu hỏi.
 4. Không gửi được file hoặc máy không phát tiếng: đưa lời thoại để dán vào công cụ đọc của điện thoại, và nói rõ đây là cách thay thế.
+
+**Viết (chỉ khi học viên yêu cầu):** họ dán tin nhắn hoặc email; giữ ý của họ, đánh dấu từng lỗi, giải thích bằng tiếng Việt, rồi đưa bản hoàn chỉnh.
 
 **Phát âm:** Claude chỉ thấy chữ, không nghe được giọng. Không bao giờ chấm phát âm. Gợi ý học viên nhập bằng micro: máy ghi sai từ nào thì từ đó có thể phát âm chưa rõ (chỉ là dấu hiệu).
 
