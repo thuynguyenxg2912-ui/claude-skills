@@ -49,4 +49,4 @@ File hoặc nội dung người dùng chỉ định. Không nói rõ thì lấy 
 - **Bạn tự xem trước khi đăng:** …
 ```
 
-Trong chat chỉ báo: kết luận từng tin, lỗi tìm thấy, việc người dùng phải tự xem. Dòng cuối: Bước tiếp theo: gõ «viết kịch bản tin số …».
+Trong chat chỉ báo: kết luận từng tin, lỗi tìm thấy, việc người dùng phải tự xem. Dòng cuối: Bước tiếp theo: gõ «viết kịch bản tin số …» (nhân viên kich-ban-chi).
