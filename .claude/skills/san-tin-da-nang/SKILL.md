@@ -9,7 +9,7 @@ Nói tiếng Việt dễ hiểu, xưng "mình", gọi người dùng là "bạn"
 
 ## Quy trình
 
-1. **Xác định ngày** theo giờ Việt Nam (`TZ=Asia/Ho_Chi_Minh date +%F`). Đọc 3 bản tin gần nhất trong `ban-tin/` để không lặp tin cũ; tin cũ chỉ đưa lại khi có diễn biến mới, và nói rõ mới ở đâu. Có `ho-so-kenh-*.md` thì đọc để chọn tin hợp người xem.
+1. **Xác định ngày** theo giờ Việt Nam (`TZ=Asia/Ho_Chi_Minh date +%F`). Đọc 3 bản tin gần nhất trong `ban-tin/` (bỏ qua file `*-kiem-chung.md`) để không lặp tin cũ; tin cũ chỉ đưa lại khi có diễn biến mới, và nói rõ mới ở đâu. Có `ho-so-kenh-*.md` thì đọc để chọn tin hợp người xem.
 2. **Tìm tin**, ít nhất một lượt cho mỗi nhóm, kèm tháng/năm hiện tại trong từ khóa:
    - Giá đất, đấu giá, giao dịch, dự án nhà ở, nhà ở xã hội
    - Quy hoạch, hạ tầng, giao thông, giải phóng mặt bằng
@@ -53,4 +53,4 @@ Thứ tự ưu tiên nguồn: danang.gov.vn và văn bản gốc → Báo Đà N
 - (tin + lý do, ngắn)
 ```
 
-Dòng cuối trong chat luôn là: Bước tiếp theo: gõ «viết kịch bản tin số …».
+Dòng cuối trong chat luôn là: Bước tiếp theo: gõ «kiểm chứng bản tin» (nhân viên kiem-chung-tin soát xong mới viết kịch bản).
