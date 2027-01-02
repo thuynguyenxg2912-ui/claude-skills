@@ -34,7 +34,7 @@ Mỗi cụm tối đa 1–2 lần một video. Giữ tinh thần, không nhại 
 
 ## Nên gọt khi viết
 - "một cái", "những cái", "rất là", "thì", "nhưng tuy nhiên" lặp nhiều.
-- Nói lại một ý nhiều lần. Video mẫu dài 2,5–4 phút; bản viết nhắm 60–90 giây, trừ khi Chí muốn dài.
+- Nói lại một ý nhiều lần. Video mẫu dài 2,5–4 phút; bản viết dài **90–150 giây** theo yêu cầu của Chí, dài nhờ thêm kiến thức, không nhờ lặp ý.
 - Tốc độ: khoảng 3,2 từ/giây; video đọc nhanh nhất khoảng 4,1. Tính độ dài theo 3,2.
 
 ## Quan điểm (được dùng làm lập trường)

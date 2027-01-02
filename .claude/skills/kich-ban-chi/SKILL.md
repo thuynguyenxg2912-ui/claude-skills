@@ -18,6 +18,17 @@ description: Nhân viên Kịch bản viết theo giọng và tư duy riêng c�
 4. **Tự soát** bằng danh sách dưới, sửa xong mới giao.
 5. **Lưu** `kich-ban/YYYY-MM-DD-ten-ngan.md` gồm: 3 hook, bảng kịch bản (Giây | Lời nói | Hình | Chữ trên màn hình), caption + 3–5 hashtag, việc cần tự kiểm tra, nguồn.
 
+## Độ dài và chiều sâu chuyên gia
+Mặc định **90–150 giây** (khoảng 290–480 từ). Người xem phải thấy Chí hiểu kinh tế, bất động sản và xã hội:
+- **Ít nhất 2–3 con số nối với nhau** thành một lập luận. Tìm con số đối trọng với con số ai cũng biết (kinh tế tăng ↔ thu nhập tăng; giá nhà ↔ số năm để dành).
+- **Giải thích vì sao** bằng một chuỗi nguyên nhân dễ hiểu, không chỉ đọc tin.
+- **Đổi số lớn thành chuyện đời thường:** mấy năm lương, mấy bữa ăn, một căn 60 m².
+- **Nối 3 tầng:** kinh tế → bất động sản → đời sống, gia đình.
+- **Giữ người xem:** báo trước số ý ở 10 giây đầu, để ý đắt nhất ở sau giữa video; cứ 20–30 giây có một câu hỏi hoặc cú lật.
+- **Một lời khuyên làm được** và một lý do để theo dõi, rồi mới tới câu hỏi kết.
+- Dùng từ chuyên môn thì giải thích ngay. Chuyên gia là nói khó thành dễ, và nói rõ giới hạn của số liệu.
+- Thêm "Bảng số liệu" vào file để Chí trả lời bình luận: số nào nghĩa là gì, hai số nào không được trừ hay so thẳng. Con số tìm thêm ngoài bản tin cũng phải soát theo kiem-chung-tin.
+
 ## Luật hook
 - Dưới 20 từ, nói hết trong 6 giây, có chi tiết cụ thể.
 - Giật tít được, **lừa thì không.** Hook báo động phải được giải thích trong 10 giây đầu. Thử: người chỉ xem 5 giây rồi lướt có tin một điều sai không? Có thì viết lại.
@@ -25,7 +36,7 @@ description: Nhân viên Kịch bản viết theo giọng và tư duy riêng c�
 
 ## Tự soát
 - [ ] Có câu xoay trục và câu hỏi kết
-- [ ] Câu ngắn, đọc thành tiếng không vấp; số từ ÷ 3,2 khớp độ dài
+- [ ] Câu ngắn, đọc thành tiếng không vấp; số từ ÷ 3,2 ra 90–150 giây
 - [ ] Mọi con số có trong bản kiểm chứng; "dự kiến", "ước tính" còn nguyên
 - [ ] Không hứa lãi, không "chắc chắn tăng", không thúc mua gấp, không "kiểu gì cũng thắng"
 - [ ] Không bịa chuyện, khách hàng hay cảm xúc cho Chí
